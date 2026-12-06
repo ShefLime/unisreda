@@ -18,7 +18,7 @@ export const LanguagePicker = ({
   iconOnly?: boolean;
   icon?: TIconName;
 }) => (
-  <Menu position="bottom-start" withinPortal>
+  <Menu position="bottom-start" withinPortal transitionProps={{ exitDuration: 0 }}>
     <Menu.Target>
       <Button
         tone={iconOnly ? 'quiet' : 'secondary'}
