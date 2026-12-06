@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { ICourse } from '@/entities/course';
-import { CourseCover } from '@/entities/course';
+import { CourseCover, CourseCoverGallery } from '@/entities/course';
 import { readText } from '@/shared/lib/data';
 import { useCoverCopy, useLocale } from '@/shared/project';
 import { Button, CoverEditor, Dialog, FormActions, Stack } from '@/shared/ui';
@@ -17,12 +17,14 @@ export const CourseCoverDialog = ({
   const { t, locale } = useLocale();
   const copy = useCoverCopy();
   const [coverImage, setCoverImage] = useState(course.coverImage ?? '');
+  const [coverStyle, setCoverStyle] = useState(course.coverStyle ?? '');
   const [busy, setBusy] = useState(false);
   const [pending, setPending] = useState(false);
   const save = async () => {
     setBusy(true);
     try {
-      if (await ctx.run(() => ctx.data.course.save({ ...course, coverImage }))) onClose();
+      if (await ctx.run(() => ctx.data.course.save({ ...course, coverImage, coverStyle })))
+        onClose();
     } finally {
       setBusy(false);
     }
@@ -35,12 +37,31 @@ export const CourseCoverDialog = ({
       onClose={onClose}
     >
       <Stack>
+        <CourseCoverGallery
+          id={course.id}
+          title={readText(course.title, locale)}
+          value={coverImage ? 'custom' : coverStyle}
+          disabled={busy || pending}
+          onChange={(value) => {
+            setCoverImage('');
+            setCoverStyle(value);
+          }}
+        />
         <CoverEditor
           value={coverImage}
-          onChange={setCoverImage}
+          onChange={(value) => {
+            setCoverImage(value);
+            setCoverStyle('');
+          }}
           onPendingChange={setPending}
           copy={copy}
-          fallback={<CourseCover id={course.id} title={readText(course.title, locale)} />}
+          fallback={
+            <CourseCover
+              id={course.id}
+              title={readText(course.title, locale)}
+              variant={coverStyle}
+            />
+          }
         />
         <FormActions>
           <Button tone="quiet" disabled={busy} onClick={onClose}>

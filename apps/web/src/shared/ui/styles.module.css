@@ -653,6 +653,7 @@
   isolation: isolate;
   overflow: hidden;
   min-block-size: 7.5rem;
+  aspect-ratio: 8 / 3;
   border-radius: var(--ui-radius);
   padding: var(--ui-space-4);
   display: flex;
@@ -1847,4 +1848,89 @@
 .illustratedCover[data-tone='warning'] {
   background: var(--ui-color-warning-soft);
   color: var(--ui-color-warning);
+}
+
+.sceneIllustration {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  min-inline-size: 0;
+  min-block-size: 7.5rem;
+  aspect-ratio: 8 / 3;
+  border-radius: var(--ui-radius);
+  background: var(--ui-color-accent-soft);
+  color: var(--ui-color-accent);
+}
+.sceneIllustration svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.sceneIllustration[data-tone='positive'] {
+  background: var(--ui-color-positive-soft);
+  color: var(--ui-color-positive);
+}
+.sceneIllustration[data-tone='warning'] {
+  background: var(--ui-color-warning-soft);
+  color: var(--ui-color-warning);
+}
+.scenePaper {
+  fill: var(--ui-color-surface);
+  stroke: currentColor;
+  stroke-opacity: 0.4;
+}
+.scenePoint {
+  fill: currentColor;
+  stroke: var(--ui-color-surface);
+}
+.sceneCompact,
+.coverCompact {
+  min-block-size: 0;
+  aspect-ratio: 8 / 3;
+}
+.coverCompact {
+  padding: var(--ui-space-2);
+}
+.coverCompact .coverLabel {
+  display: none;
+}
+.coverCompact .coverMark {
+  font-size: 1.5rem;
+}
+.visualChoice {
+  display: grid;
+  align-content: start;
+  inline-size: 100%;
+  min-inline-size: 0;
+  gap: var(--ui-space-2);
+  padding: var(--ui-space-2);
+  border: 1px solid var(--ui-color-border);
+  border-radius: var(--ui-radius);
+  background: var(--ui-color-surface);
+  color: var(--ui-color-text);
+}
+.visualChoice[aria-pressed='true'] {
+  border-color: var(--ui-color-accent);
+  background: var(--ui-color-accent-soft);
+}
+.visualChoice:focus-visible {
+  outline: var(--ui-focus-width) solid var(--ui-color-accent);
+  outline-offset: var(--ui-focus-offset);
+}
+.visualChoice:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.visualChoiceLabel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ui-space-2);
+  font-size: var(--ui-type-caption);
+  line-height: 1.5;
+  font-weight: 600;
+  min-block-size: 2.75rem;
+}
+.visualChoiceLabel svg {
+  flex-shrink: 0;
 }

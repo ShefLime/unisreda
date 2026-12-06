@@ -24,6 +24,7 @@ const isModule = (value: unknown): value is ICourseModule =>
   value.topics.every(isTopic);
 export interface ICourse {
   coverImage?: string;
+  coverStyle?: string;
   program?: ICourseModule[];
   id: string;
   title: ILocalizedText;
@@ -37,6 +38,7 @@ export interface ICourse {
 export const isCourse = (value: unknown): value is ICourse =>
   isRecord(value) &&
   (value.coverImage === undefined || typeof value.coverImage === 'string') &&
+  (value.coverStyle === undefined || typeof value.coverStyle === 'string') &&
   (value.program === undefined ||
     (Array.isArray(value.program) && value.program.every(isModule))) &&
   typeof value.id === 'string' &&

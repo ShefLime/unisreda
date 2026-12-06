@@ -35,7 +35,12 @@ export const CourseTile = ({
       kind={context}
       footer={footer}
       visual={
-        <CourseCover id={item.id} title={readText(item.title, locale)} image={item.coverImage} />
+        <CourseCover
+          id={item.id}
+          title={readText(item.title, locale)}
+          image={item.coverImage}
+          variant={item.coverStyle}
+        />
       }
       actions={
         <>

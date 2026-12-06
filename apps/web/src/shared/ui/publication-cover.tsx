@@ -4,13 +4,17 @@ export const PublicationCover = ({
   mark,
   motif = 'orbit',
   image,
+  compact = false,
 }: {
   label: string;
   mark: string;
   motif?: 'orbit' | 'grid' | 'waves';
   image?: string | undefined;
+  compact?: boolean;
 }) => (
-  <div className={[s.publicationCover, s[`cover-${motif}`]].join(' ')}>
+  <div
+    className={[s.publicationCover, s[`cover-${motif}`], compact ? s.coverCompact : ''].join(' ')}
+  >
     {image?.startsWith('data:image/') ? (
       <img className={s.coverImage} src={image} alt={label} />
     ) : (

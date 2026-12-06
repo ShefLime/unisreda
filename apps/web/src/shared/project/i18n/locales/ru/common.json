@@ -663,5 +663,13 @@
   "artworkFollowUp": "Follow up",
   "translationExample": "Пример перевода",
   "hideTranslation": "Скрыть перевод",
-  "messageTranslationUnavailable": "Для этого сообщения пока нет перевода. Он станет доступен после подключения сервиса."
+  "messageTranslationUnavailable": "Для этого сообщения пока нет перевода. Он станет доступен после подключения сервиса.",
+  "readyCovers": "Готовые обложки",
+  "coverAbstract": "Абстрактная",
+  "coverTreaties": "Договоры и документы",
+  "coverInstitutions": "Правовые институты",
+  "coverFunctions": "Функции и графики",
+  "coverGeometry": "Геометрия",
+  "coverDialogue": "Диалог",
+  "coverInternational": "Международное общение"
 }

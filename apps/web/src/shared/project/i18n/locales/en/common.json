@@ -663,5 +663,13 @@
   "artworkFollowUp": "Follow up",
   "translationExample": "Example translation",
   "hideTranslation": "Hide translation",
-  "messageTranslationUnavailable": "No translation is available for this message yet. It will be available when the translation service is connected."
+  "messageTranslationUnavailable": "No translation is available for this message yet. It will be available when the translation service is connected.",
+  "readyCovers": "Ready-made covers",
+  "coverAbstract": "Abstract",
+  "coverTreaties": "Treaties and documents",
+  "coverInstitutions": "Legal institutions",
+  "coverFunctions": "Functions and graphs",
+  "coverGeometry": "Geometry",
+  "coverDialogue": "Dialogue",
+  "coverInternational": "International communication"
 }
