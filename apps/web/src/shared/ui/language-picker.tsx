@@ -10,6 +10,7 @@ export const LanguagePicker = ({
   onChange,
   iconOnly = false,
   icon = 'globe',
+  triggerLabel,
 }: {
   label: string;
   value: string;
@@ -17,6 +18,7 @@ export const LanguagePicker = ({
   onChange: (value: string) => void;
   iconOnly?: boolean;
   icon?: TIconName;
+  triggerLabel?: string;
 }) => (
   <Menu position="bottom-start" withinPortal transitionProps={{ exitDuration: 0 }}>
     <Menu.Target>
@@ -26,7 +28,7 @@ export const LanguagePicker = ({
         {...(iconOnly ? {} : { leadingIcon: icon })}
         tooltip={iconOnly ? label : undefined}
         ariaLabel={
-          iconOnly
+          iconOnly || !value
             ? label
             : `${label}: ${options.find((item) => item.value === value)?.label ?? value}`
         }
@@ -34,7 +36,7 @@ export const LanguagePicker = ({
         {iconOnly ? (
           <Icon name={icon} />
         ) : (
-          (options.find((item) => item.value === value)?.label ?? value)
+          (triggerLabel ?? options.find((item) => item.value === value)?.label ?? value)
         )}
       </Button>
     </Menu.Target>

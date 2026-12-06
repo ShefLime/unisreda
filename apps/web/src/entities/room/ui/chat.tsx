@@ -2,11 +2,16 @@ import { useState } from 'react';
 import type { ReactNode } from 'react';
 import s from './styles.module.css';
 import { RoomMessage } from './message';
+import { messageTranslation } from '../model/message-translation';
 import { useLocale } from '@/shared/project';
 import {
   Card,
   ContentSection,
   EmptyState,
+  Button,
+  LanguagePicker,
+  Row,
+  Text,
   MessageComposer,
   Stack,
   ScrollRegion,
@@ -29,6 +34,25 @@ export const RoomChat = ({
   const { t } = useLocale();
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
+  const [targets, setTargets] = useState<Record<number, string>>({});
+  const [bulkLanguage, setBulkLanguage] = useState('');
+  const translationOptions = [
+    { value: 'RU', label: t('languageRussian') },
+    { value: 'EN', label: t('languageEnglish') },
+    { value: 'FR', label: t('languageFrench') },
+  ];
+  const hasTranslations = Object.values(targets).some(Boolean);
+  const translateAll = (target: string) => {
+    setBulkLanguage(target);
+    setTargets(
+      Object.fromEntries(
+        messages.map((message, index) => [
+          index,
+          (messageTranslation(message).source ?? language) === target ? '' : target,
+        ]),
+      ),
+    );
+  };
   const send = async () => {
     if (!message.trim() || readOnly || busy) return;
     setBusy(true);
@@ -41,14 +65,56 @@ export const RoomChat = ({
   return (
     <Card className={s.chatPanel}>
       {header}
-      <ContentSection title={t('chat')}>
+      <ContentSection
+        title={t('chat')}
+        actions={
+          messages.length > 0 && (
+            <Row>
+              <LanguagePicker
+                label={t('translateAllMessages')}
+                triggerLabel={t('translateAllMessages')}
+                icon="translate"
+                value={bulkLanguage}
+                options={translationOptions}
+                onChange={translateAll}
+              />
+              {hasTranslations && (
+                <Button
+                  tone="quiet"
+                  onClick={() => {
+                    setTargets({});
+                    setBulkLanguage('');
+                  }}
+                >
+                  {t('hideAllTranslations')}
+                </Button>
+              )}
+            </Row>
+          )
+        }
+      >
+        {bulkLanguage && !hasTranslations && (
+          <Text size="sm" tone="muted">
+            {t('messagesAlreadyInLanguage')}
+          </Text>
+        )}
         <ScrollRegion vertical label={t('chat')} scrollToEndKey={messages.length}>
           <Stack compact>
             {!messages.length && (
               <EmptyState title={t('emptyChat')} description={t('emptyChatHint')} />
             )}
             {messages.map((message, index) => (
-              <RoomMessage key={index} message={message} author={author} language={language} />
+              <RoomMessage
+                key={index}
+                message={message}
+                author={author}
+                language={language}
+                target={targets[index] ?? ''}
+                onTargetChange={(value) => {
+                  setBulkLanguage('');
+                  setTargets((current) => ({ ...current, [index]: value }));
+                }}
+              />
             ))}
           </Stack>
         </ScrollRegion>

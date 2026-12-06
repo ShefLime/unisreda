@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { useLocale } from '@/shared/project';
 import { IconButton, LanguagePicker, MessageRow, Text } from '@/shared/ui';
 import { messageParts, messageTranslation } from '../model/message-translation';
@@ -7,13 +6,16 @@ export const RoomMessage = ({
   message,
   author,
   language,
+  target,
+  onTargetChange,
 }: {
   message: string;
   author: string;
   language: string;
+  target: string;
+  onTargetChange: (value: string) => void;
 }) => {
   const { t } = useLocale();
-  const [target, setTarget] = useState('');
   const original = messageParts(message, t('participant'));
   const translation = messageTranslation(message);
   const source = translation.source ?? language;
@@ -36,7 +38,7 @@ export const RoomMessage = ({
           label={t('translateMessage')}
           value={target}
           options={options.filter((option) => option.value !== source)}
-          onChange={setTarget}
+          onChange={onTargetChange}
         />
       }
       translation={
@@ -46,7 +48,11 @@ export const RoomMessage = ({
               <Text size="sm" tone="muted">
                 {targetLabel}
               </Text>
-              <IconButton icon="close" label={t('hideTranslation')} onClick={() => setTarget('')} />
+              <IconButton
+                icon="close"
+                label={t('hideTranslation')}
+                onClick={() => onTargetChange('')}
+              />
             </div>
             <Text>
               {translated ? messageParts(translated, '').body : t('messageTranslationUnavailable')}

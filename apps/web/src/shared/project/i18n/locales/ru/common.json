@@ -671,5 +671,8 @@
   "coverFunctions": "Функции и графики",
   "coverGeometry": "Геометрия",
   "coverDialogue": "Диалог",
-  "coverInternational": "Международное общение"
+  "coverInternational": "Международное общение",
+  "translateAllMessages": "Перевести все сообщения",
+  "hideAllTranslations": "Скрыть все переводы",
+  "messagesAlreadyInLanguage": "Все сообщения уже на выбранном языке."
 }

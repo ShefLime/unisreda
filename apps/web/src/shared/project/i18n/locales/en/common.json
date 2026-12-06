@@ -671,5 +671,8 @@
   "coverFunctions": "Functions and graphs",
   "coverGeometry": "Geometry",
   "coverDialogue": "Dialogue",
-  "coverInternational": "International communication"
+  "coverInternational": "International communication",
+  "translateAllMessages": "Translate all messages",
+  "hideAllTranslations": "Hide all translations",
+  "messagesAlreadyInLanguage": "All messages are already in the selected language."
 }

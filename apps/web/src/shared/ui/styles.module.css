@@ -1969,3 +1969,14 @@
     align-self: flex-start;
   }
 }
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--ui-space-3);
+}
+.sectionHeader > :last-child {
+  margin-inline-start: auto;
+}

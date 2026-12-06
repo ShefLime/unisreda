@@ -10,14 +10,16 @@ export const ContentSection = ({
   level = 2,
   icon,
   accent = false,
+  actions,
 }: {
   title: string;
   children: ReactNode;
   level?: 2 | 3;
   icon?: TIconName;
   accent?: boolean;
-}) => (
-  <section aria-label={title} className={s.stack}>
+  actions?: ReactNode;
+}) => {
+  const heading = (
     <Heading
       level={level}
       size="sm"
@@ -26,9 +28,21 @@ export const ContentSection = ({
       {icon && <Icon name={icon} />}
       {title}
     </Heading>
-    {children}
-  </section>
-);
+  );
+  return (
+    <section aria-label={title} className={s.stack}>
+      {actions ? (
+        <div className={s.sectionHeader}>
+          {heading}
+          {actions}
+        </div>
+      ) : (
+        heading
+      )}
+      {children}
+    </section>
+  );
+};
 
 export const Disclosure = ({
   title,
