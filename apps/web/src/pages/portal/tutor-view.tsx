@@ -70,7 +70,12 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
           {goals.map((row) => (
             <Row key={row.id}>
               <Checkbox
-                label={`${formatDate(row.day, locale, false)} · ${typeof row.title === 'string' ? row.title : readText(row.title, locale)}`}
+                prefix={
+                  <Badge icon="calendar" tone="accent">
+                    {formatDate(row.day, locale, false)}
+                  </Badge>
+                }
+                label={typeof row.title === 'string' ? row.title : readText(row.title, locale)}
                 checked={row.done}
                 onChange={(done) => {
                   void ctx.run(() => ctx.data.goal.save({ ...row, done }));

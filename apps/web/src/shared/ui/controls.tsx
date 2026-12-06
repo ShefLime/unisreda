@@ -4,6 +4,7 @@ import {
   Textarea as MantineTextarea,
   TextInput as MantineTextInput,
 } from '@mantine/core';
+import type { ReactNode } from 'react';
 
 import { Icon } from './icon';
 import type { ITextareaProps, ISelectProps, ITextInputProps } from './types';
@@ -66,17 +67,28 @@ export const Select = ({
 
 export const Checkbox = ({
   label,
+  prefix,
   checked,
   onChange,
   disabled = false,
 }: {
   label: string;
+  prefix?: ReactNode;
   checked: boolean;
   onChange: (checked: boolean) => void;
   disabled?: boolean;
 }) => (
   <MantineCheckbox
-    label={label}
+    label={
+      prefix ? (
+        <span className={s.checkboxContent}>
+          {prefix}
+          <span>{label}</span>
+        </span>
+      ) : (
+        label
+      )
+    }
     checked={checked}
     disabled={disabled}
     onChange={(event) => onChange(event.currentTarget.checked)}
