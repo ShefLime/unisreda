@@ -1,4 +1,5 @@
 import { SubmissionReview } from '@/entities/submission';
+import { assignmentTitle } from '@/entities/assignment';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
 import { Button, EmptyState, Row, Stack, Heading, Badge, Text } from '@/shared/ui';
@@ -29,6 +30,7 @@ export const ReviewView = ({ ctx }: { ctx: IPortalContext }) => {
   };
   return (
     <Stack>
+      <Heading level={2}>{assignmentTitle(assignment, locale)}</Heading>
       <Row justify="between">
         <Row>
           <Heading level={2} size="sm">

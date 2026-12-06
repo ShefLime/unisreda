@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Card, Text } from './primitives';
 import { Heading } from './heading';
 import { ResourceCover } from './resource-cover';
+import { Link } from './link';
 import s from './styles.module.css';
 export const ResourceCard = ({
   title,
@@ -22,6 +23,7 @@ export const ResourceCard = ({
   overlayTitle = true,
   centerBody = false,
   footerActionsFirst = false,
+  titleHref,
 }: {
   title: string;
   description?: string | undefined;
@@ -41,6 +43,7 @@ export const ResourceCard = ({
   overlayTitle?: boolean;
   centerBody?: boolean;
   footerActionsFirst?: boolean;
+  titleHref?: string;
 }) => {
   const overlay = Boolean(visual && visualPlacement === 'top' && overlayTitle);
   const actionContent = actions && <div className={s.resourceActions}>{actions}</div>;
@@ -79,7 +82,13 @@ export const ResourceCard = ({
             >
               {kind}
               <Heading level={2} size={titleSize}>
-                {title}
+                {titleHref ? (
+                  <Link href={titleHref} selectable onNavigate={onOpen}>
+                    {title}
+                  </Link>
+                ) : (
+                  title
+                )}
               </Heading>
             </div>
             {(!visual || visualPlacement === 'aside') && meta && (

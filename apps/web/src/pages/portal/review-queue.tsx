@@ -1,4 +1,5 @@
 import { reviewContext, reviewRows } from './review-context';
+import { routePath } from './route';
 import { formatDate } from '@/shared/lib/date';
 import { assignmentTitle } from '@/entities/assignment';
 import { readText } from '@/shared/lib/data';
@@ -97,6 +98,7 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
                 onOpen={openReview}
                 key={row.id}
                 title={student ? readText(student.name, locale) : row.studentId}
+                titleHref={`#${routePath(ctx.role, 'review-work', assignment?.courseId ?? 'law', row.id)}`}
                 kind={
                   course && (
                     <Text size="sm" tone="muted">

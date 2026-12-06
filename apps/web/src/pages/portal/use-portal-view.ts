@@ -143,7 +143,9 @@ export const usePortalView = (data: IPortalData) => {
         )
       : undefined;
   const title = assignment
-    ? `${assignmentTitle(assignment, locale)}${reviewStudent ? ` · ${readText(reviewStudent.name, locale)}` : ''}`
+    ? reviewStudent
+      ? readText(reviewStudent.name, locale)
+      : assignmentTitle(assignment, locale)
     : room
       ? roomName === readText(course?.title ?? { ru: '', en: '' }, locale)
         ? t('room')

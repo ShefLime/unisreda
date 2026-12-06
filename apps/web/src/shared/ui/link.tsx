@@ -9,6 +9,7 @@ interface ILinkProps {
   selectable?: boolean;
   disabled?: boolean;
   disabledHint?: string;
+  onNavigate?: (() => void) | undefined;
 }
 export const Link = ({
   href,
@@ -18,6 +19,7 @@ export const Link = ({
   selectable = false,
   disabled = false,
   disabledHint,
+  onNavigate,
 }: ILinkProps) => {
   if (disabled) {
     const content = (
@@ -43,7 +45,21 @@ export const Link = ({
       href={href}
       aria-label={ariaLabel}
       draggable={selectable ? false : undefined}
-      onClick={selectable ? preserveSelection : undefined}
+      onClick={(event) => {
+        if (selectable) preserveSelection(event);
+        if (
+          event.defaultPrevented ||
+          !onNavigate ||
+          event.button !== 0 ||
+          event.ctrlKey ||
+          event.metaKey ||
+          event.shiftKey ||
+          event.altKey
+        )
+          return;
+        event.preventDefault();
+        onNavigate();
+      }}
       className={[
         s.link,
         variant === 'card' ? s.card : '',
