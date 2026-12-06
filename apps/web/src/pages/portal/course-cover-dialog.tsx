@@ -2,8 +2,8 @@ import { useState } from 'react';
 import type { ICourse } from '@/entities/course';
 import { CourseCover, CourseCoverGallery } from '@/entities/course';
 import { readText } from '@/shared/lib/data';
-import { useCoverCopy, useLocale } from '@/shared/project';
-import { Button, CoverEditor, Dialog, FormActions, Stack } from '@/shared/ui';
+import { useCoverCopy, useCoverPrompt, useLocale } from '@/shared/project';
+import { Button, CoverEditor, CoverPrompt, Dialog, FormActions, Stack } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export const CourseCoverDialog = ({
   ctx,
@@ -16,6 +16,7 @@ export const CourseCoverDialog = ({
 }) => {
   const { t, locale } = useLocale();
   const copy = useCoverCopy();
+  const generator = useCoverPrompt();
   const [coverImage, setCoverImage] = useState(course.coverImage ?? '');
   const [coverStyle, setCoverStyle] = useState(course.coverStyle ?? '');
   const [busy, setBusy] = useState(false);
@@ -45,6 +46,16 @@ export const CourseCoverDialog = ({
           onChange={(value) => {
             setCoverImage('');
             setCoverStyle(value);
+          }}
+        />
+        <CoverPrompt
+          initialPrompt={readText(course.title, locale)}
+          disabled={busy || pending}
+          copy={generator.copy}
+          createExample={generator.createExample}
+          onApply={(image) => {
+            setCoverImage(image);
+            setCoverStyle('');
           }}
         />
         <CoverEditor

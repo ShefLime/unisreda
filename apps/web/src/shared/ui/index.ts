@@ -3,6 +3,7 @@ export { TextAction } from './text-action';
 export { AnswerGuard } from './answer-guard';
 export { FileInput } from './file-input';
 export { CoverEditor } from './cover-editor';
+export { CoverPrompt } from './cover-prompt';
 export { DateInput } from './date-input';
 export { MessageComposer } from './message-composer';
 export { Heading } from './heading';

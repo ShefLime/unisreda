@@ -693,5 +693,12 @@
   "deadlineSoon": "Due in 2 days",
   "lastOpened": "Last opened",
   "lessonDate": "Lesson date",
-  "latestMessage": "Latest message"
+  "latestMessage": "Latest message",
+  "coverAiTrigger": "Create a cover with AI",
+  "coverPrompt": "Cover description",
+  "coverPromptHint": "Subject, mood, objects and composition…",
+  "coverDemo": "Demonstration mode",
+  "coverDemoHint": "The prompt is not sent to an AI service yet. This shows a local demonstration cover. Real generation requires a connected service. Save the course or lesson after applying a cover.",
+  "coverDemoPreview": "Show demo cover",
+  "coverDemoApply": "Use this cover"
 }

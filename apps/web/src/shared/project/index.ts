@@ -10,5 +10,6 @@ export { AppearanceToggle } from './appearance-toggle';
 export { DateField } from './date-field';
 export { LanguageToggle } from './language-toggle';
 export { useCoverCopy } from './cover-copy';
+export { useCoverPrompt } from './cover-prompt';
 export { workspaceIdentity } from './config/identity';
 export type { IWorkspaceIdentity } from './config/identity';

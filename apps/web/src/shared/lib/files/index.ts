@@ -23,3 +23,4 @@ export const downloadFile = (data: string, name: string): void => {
   anchor.click();
 };
 export { readImage, cropImage } from './image';
+export { createCoverSample } from './cover-sample';

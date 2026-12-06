@@ -1,9 +1,10 @@
 import { useState } from 'react';
 import { createId, localText, readText } from '@/shared/lib/data';
-import { DateField, useCoverCopy, useLocale } from '@/shared/project';
+import { DateField, useCoverCopy, useCoverPrompt, useLocale } from '@/shared/project';
 import {
   Button,
   CoverEditor,
+  CoverPrompt,
   Checkbox,
   ContentSection,
   Disclosure,
@@ -34,6 +35,7 @@ export const LessonEditor = ({
 }) => {
   const { t, locale } = useLocale();
   const coverCopy = useCoverCopy();
+  const generator = useCoverPrompt();
   const [coverImage, setCoverImage] = useState(initial?.coverImage ?? '');
   const [coverPending, setCoverPending] = useState(false);
   const [title, setTitle] = useState(initial ? readText(initial.title, locale) : '');
@@ -90,6 +92,13 @@ export const LessonEditor = ({
   return (
     <Stack>
       <TextInput label={t('title')} value={title} onChange={setTitle} required />
+      <CoverPrompt
+        initialPrompt={title}
+        disabled={coverPending}
+        copy={generator.copy}
+        createExample={generator.createExample}
+        onApply={setCoverImage}
+      />
       <CoverEditor
         value={coverImage}
         onChange={setCoverImage}
