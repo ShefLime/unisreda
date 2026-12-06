@@ -702,5 +702,9 @@
   "coverDemoPreview": "Показать демо-обложку",
   "coverDemoApply": "Использовать эту обложку",
   "coverageHint": "Охват: сколько студентов имеют результаты по теме. Это не оценка качества ответов.",
-  "mgimoProject": "Проект МГИМО"
+  "mgimoProject": "Проект МГИМО",
+  "messageDateUnknown": "Дата не сохранена",
+  "roomRecentlyActive": "Общались недавно",
+  "roomActiveWeek": "Общались на этой неделе",
+  "roomQuiet": "Давно без сообщений"
 }

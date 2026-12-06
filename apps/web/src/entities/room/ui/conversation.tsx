@@ -50,7 +50,13 @@ export const RoomConversation = ({
               author={author}
               language={row.language}
               readOnly={teacher && observer}
-              onSend={(body) => onSave({ ...row, messages: [...row.messages, body] })}
+              onSend={(body) =>
+                onSave({
+                  ...row,
+                  messages: [...row.messages, body],
+                  lastMessageAt: new Date().toISOString(),
+                })
+              }
             />
             <Grid columns={2} align="start">
               <Card>

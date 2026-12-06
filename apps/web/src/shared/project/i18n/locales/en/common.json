@@ -702,5 +702,9 @@
   "coverDemoPreview": "Show demo cover",
   "coverDemoApply": "Use this cover",
   "coverageHint": "Coverage: students with results for this topic. This is not a measure of answer quality.",
-  "mgimoProject": "A MGIMO project"
+  "mgimoProject": "A MGIMO project",
+  "messageDateUnknown": "Date not recorded",
+  "roomRecentlyActive": "Recently active",
+  "roomActiveWeek": "Active this week",
+  "roomQuiet": "No recent messages"
 }

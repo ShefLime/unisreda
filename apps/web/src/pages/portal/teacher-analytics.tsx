@@ -1,10 +1,12 @@
+import { RoomActivity } from '@/entities/room';
+import { routePath } from './route';
 import { useState } from 'react';
 import { PracticeGenerator, usePracticeCopy } from '@/entities/practice';
 import type { IPracticeGenerationApi } from '@/entities/practice';
 import type { ILearningInsight } from '@/entities/learning';
 import { localText, readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
-import { Card, Disclosure, EmptyState, Grid, Stack, Table, ScrollRegion } from '@/shared/ui';
+import { LanguageMarker, useLocale } from '@/shared/project';
+import { Card, Disclosure, Link, EmptyState, Grid, Stack, Table, ScrollRegion } from '@/shared/ui';
 import { learningInsights } from './learning-insights';
 import { practiceRequest } from './practice-request';
 import { InsightCard } from './insight-card';
@@ -118,12 +120,25 @@ const AnalyticsContent = ({
         <Card>
           <Table
             label={t('rooms')}
-            headers={[t('rooms'), t('language'), t('members'), t('messagesCount')]}
+            headers={[
+              t('rooms'),
+              t('language'),
+              t('members'),
+              t('messagesCount'),
+              t('latestMessage'),
+            ]}
             rows={rooms.map((row) => [
-              readText(row.title, locale),
-              row.language,
+              <Link
+                key={row.id}
+                href={`/portal#${routePath(ctx.role, 'room', row.courseId, row.id)}`}
+                variant="emphasis"
+              >
+                {readText(row.title, locale)}
+              </Link>,
+              <LanguageMarker key={row.id} code={row.language} />,
               row.members.length,
               row.messages.length,
+              <RoomActivity key={row.id} row={row} />,
             ])}
           />
         </Card>
