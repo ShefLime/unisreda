@@ -1563,6 +1563,20 @@
 .keyFacts [data-tone='warning'] {
   color: var(--ui-color-warning);
 }
+.keyFacts [data-tone='danger'] {
+  color: var(--ui-color-danger);
+}
+.keyFacts [data-tone='accent'] {
+  color: var(--ui-color-accent);
+}
+.keyFacts [data-tone] dd {
+  color: inherit;
+}
+.keyFacts [data-tone='positive'],
+.keyFacts [data-tone='warning'],
+.keyFacts [data-tone='danger'] {
+  border-color: color-mix(in srgb, currentColor 32%, var(--ui-color-border));
+}
 .keyFactsCompact > div {
   padding: var(--ui-space-2) var(--ui-space-3);
 }

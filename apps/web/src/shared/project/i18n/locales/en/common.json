@@ -700,5 +700,6 @@
   "coverDemo": "Demonstration mode",
   "coverDemoHint": "The prompt is not sent to an AI service yet. This shows a local demonstration cover. Real generation requires a connected service. Save the course or lesson after applying a cover.",
   "coverDemoPreview": "Show demo cover",
-  "coverDemoApply": "Use this cover"
+  "coverDemoApply": "Use this cover",
+  "coverageHint": "Coverage: students with results for this topic. This is not a measure of answer quality."
 }

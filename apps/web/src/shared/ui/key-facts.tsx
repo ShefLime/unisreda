@@ -7,7 +7,7 @@ export interface IKeyFact {
   label: string;
   value: ReactNode;
   icon?: TIconName;
-  tone?: 'neutral' | 'accent' | 'positive' | 'warning';
+  tone?: 'neutral' | 'accent' | 'positive' | 'warning' | 'danger';
 }
 export const KeyFacts = ({
   items,
