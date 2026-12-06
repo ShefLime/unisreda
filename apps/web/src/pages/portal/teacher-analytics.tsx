@@ -1,4 +1,4 @@
-import { RoomActivity } from '@/entities/room';
+import { RoomActivity, roomTitle } from '@/entities/room';
 import { routePath } from './route';
 import { useState } from 'react';
 import { PracticeGenerator, usePracticeCopy } from '@/entities/practice';
@@ -133,7 +133,7 @@ const AnalyticsContent = ({
                 href={`/portal#${routePath(ctx.role, 'room', row.courseId, row.id)}`}
                 variant="emphasis"
               >
-                {readText(row.title, locale)}
+                {roomTitle(row, locale)}
               </Link>,
               <LanguageMarker key={row.id} code={row.language} />,
               row.members.length,
