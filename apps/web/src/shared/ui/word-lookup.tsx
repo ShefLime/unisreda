@@ -42,7 +42,11 @@ const LookupWord = ({
           {word}
         </UnstyledButton>
       </Popover.Target>
-      <Popover.Dropdown className={s.wordDefinition} role={popupRole} aria-label={`${label}: ${word}`}>
+      <Popover.Dropdown
+        className={s.wordDefinition}
+        role={popupRole}
+        aria-label={`${label}: ${word}`}
+      >
         <div className={s.translationHeading}>
           <Heading level={3}>{word}</Heading>
           <IconButton icon="close" label={closeLabel} onClick={() => setOpened(false)} />
