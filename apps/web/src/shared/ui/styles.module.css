@@ -1535,6 +1535,12 @@
   font-weight: 400;
   padding-block: var(--ui-space-2);
 }
+.linkEmphasis {
+  color: var(--ui-color-accent);
+  font-size: var(--ui-type-body);
+  font-weight: 600;
+  min-block-size: 2.75rem;
+}
 .linkRow > span {
   min-inline-size: 0;
 }

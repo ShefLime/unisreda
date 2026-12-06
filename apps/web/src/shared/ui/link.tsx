@@ -5,7 +5,7 @@ interface ILinkProps {
   href: string;
   children: ReactNode;
   ariaLabel?: string;
-  variant?: 'text' | 'brand' | 'card' | 'row';
+  variant?: 'text' | 'brand' | 'card' | 'row' | 'emphasis';
   selectable?: boolean;
   disabled?: boolean;
   disabledHint?: string;
@@ -66,6 +66,7 @@ export const Link = ({
         variant === 'card' ? s.linkCard : '',
         variant === 'brand' ? s.linkBrand : '',
         variant === 'row' ? s.linkRow : '',
+        variant === 'emphasis' ? s.linkEmphasis : '',
       ].join(' ')}
     >
       {children}

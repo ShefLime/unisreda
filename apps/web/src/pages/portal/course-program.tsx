@@ -1,6 +1,6 @@
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { Link, Icon, Disclosure, Stack, Text } from '@/shared/ui';
+import { Link, Disclosure, Stack, Text } from '@/shared/ui';
 import { routePath } from './route';
 import type { IPortalContext } from './types';
 export const CourseProgram = ({ ctx }: { ctx: IPortalContext }) => {
@@ -31,12 +31,11 @@ export const CourseProgram = ({ ctx }: { ctx: IPortalContext }) => {
                     lessons.map((lesson) => (
                       <Link
                         key={lesson.id}
-                        variant="row"
+                        variant="emphasis"
                         selectable
                         href={`/portal#${routePath(ctx.role, 'lesson', lesson.courseId, lesson.id)}`}
                       >
                         <span>{readText(lesson.title, locale)}</span>
-                        <Icon name="chevron" />
                       </Link>
                     ))
                   ) : (
