@@ -35,6 +35,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
         (row.published || ('ownerId' in row && row.ownerId === ctx.identity.userId)) &&
         (!('studentAllowed' in row) || row.studentAllowed !== false),
     );
+  const targetFormat = target && 'kind' in target ? target.kind : 'quiz';
   const showLast = target && (!assignment || target.id !== assignment.id);
   const lastDate =
     target && 'due' in target
@@ -105,7 +106,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
             <ActivityArtwork
               kind={last.kind}
               courseId={last.courseId}
-              format={'kind' in target ? target.kind : 'quiz'}
+              format={targetFormat}
               sameTopic={Boolean(
                 assignment &&
                 assignmentTitle(assignment, locale) ===
