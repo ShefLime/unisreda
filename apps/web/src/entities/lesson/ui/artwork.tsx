@@ -4,13 +4,21 @@ import { lessonArtwork } from '../model/artwork';
 import { MathArtwork } from './math-artwork';
 import { LawArtwork } from './law-artwork';
 import { LanguageArtwork } from './language-artwork';
-export const LessonArtwork = ({ title, image }: { title: string; image?: string | undefined }) => {
+export const LessonArtwork = ({
+  title,
+  image,
+  banner = false,
+}: {
+  title: string;
+  image?: string | undefined;
+  banner?: boolean;
+}) => {
   const { t } = useLocale();
   if (image) return <PublicationCover label={title} mark="" image={image} />;
   const kind = lessonArtwork(title);
   if (kind === 'chain' || kind === 'product' || kind === 'function')
     return (
-      <IllustratedCover>
+      <IllustratedCover banner={banner}>
         <MathArtwork kind={kind} />
       </IllustratedCover>
     );
@@ -22,7 +30,7 @@ export const LessonArtwork = ({ title, image }: { title: string; image?: string 
           ? [t('artworkEvidence'), t('artworkArgument'), t('artworkConclusion')]
           : [t('artworkQuestion'), t('artworkReasons'), t('artworkConclusion')];
     return (
-      <IllustratedCover tone="positive">
+      <IllustratedCover tone="positive" banner={banner}>
         <LawArtwork kind={kind} labels={labels} />
       </IllustratedCover>
     );
@@ -35,7 +43,7 @@ export const LessonArtwork = ({ title, image }: { title: string; image?: string 
           ? [t('artworkUnderstand'), t('artworkWhatIf'), t('artworkAgreement')]
           : [t('artworkAgree'), t('artworkRecord'), t('artworkFollowUp')];
     return (
-      <IllustratedCover tone="warning">
+      <IllustratedCover tone="warning" banner={banner}>
         <LanguageArtwork kind={kind} labels={labels} />
       </IllustratedCover>
     );

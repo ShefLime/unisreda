@@ -47,7 +47,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
         <ResourceCard
           onOpen={() => ctx.go('assignment', assignment.id, assignment.courseId)}
           emphasis
-          visual={<LessonArtwork title={assignmentTitle(assignment, locale)} />}
+          visual={<LessonArtwork title={assignmentTitle(assignment, locale)} banner />}
           title={assignmentTitle(assignment, locale)}
           kind={<Text size="sm">{course(assignment.courseId)}</Text>}
           meta={
@@ -83,6 +83,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
           meta={<Badge>{t('lastActivity')}</Badge>}
           visual={
             <LessonArtwork
+              banner
               title={
                 'maxPoints' in target
                   ? assignmentTitle(target, locale)
