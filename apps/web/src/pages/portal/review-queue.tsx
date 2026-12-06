@@ -132,7 +132,7 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
                 footer={
                   <Text size="sm" tone="muted">
                     {t(row.status === 'submitted' ? 'sentAt' : 'updatedAt')}:{' '}
-                    {formatDate(row.updatedAt, locale)} Â· {t('attempt')}: {row.attempt}
+                    {formatDate(row.updatedAt, locale)} · {t('attempt')}: {row.attempt}
                   </Text>
                 }
                 actions={

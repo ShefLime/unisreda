@@ -64,7 +64,7 @@ export const RoomTile = ({
           {actions}
           <IconButton
             icon="chevron"
-            label={openLabel ?? `${t('openRoom')}: ${roomTitle(item, locale)} Â· ${item.language}`}
+            label={openLabel ?? `${t('openRoom')}: ${roomTitle(item, locale)} · ${item.language}`}
             onClick={onOpen}
           />
         </>
