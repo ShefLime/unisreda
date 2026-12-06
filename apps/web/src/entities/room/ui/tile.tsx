@@ -4,7 +4,7 @@ import s from './styles.module.css';
 import type { ReactNode } from 'react';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { Badge, IconButton, ResourceCard, Row, Text } from '@/shared/ui';
+import { Badge, Icon, IconButton, ResourceCard, Row, Text } from '@/shared/ui';
 import type { IRoom } from '../data/types';
 export const RoomTile = ({
   item,
@@ -66,6 +66,12 @@ export const RoomTile = ({
         </>
       }
     >
+      <Row>
+        <Icon name="message" size={16} />
+        <Text size="sm" tone="muted">
+          {t('messagesCount')}: {item.messages.length}
+        </Text>
+      </Row>
       {children}
     </ResourceCard>
   );
