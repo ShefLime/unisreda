@@ -53,7 +53,7 @@ export const CoverEditor = ({
       setZoom(1);
     } catch {
       setError(true);
-      onPendingChange(false);
+      onPendingChange(Boolean(source));
     } finally {
       setBusy(false);
     }
@@ -63,6 +63,7 @@ export const CoverEditor = ({
     try {
       onChange(await cropImage(source, x, y, zoom));
       setSource('');
+      setError(false);
       onPendingChange(false);
     } catch {
       setError(true);
