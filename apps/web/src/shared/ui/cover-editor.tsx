@@ -159,7 +159,11 @@ export const CoverEditor = ({
           )}
         </>
       )}
-      {error && <Text>{copy.error}</Text>}
+      {error && (
+        <div role="alert">
+          <Text>{copy.error}</Text>
+        </div>
+      )}
     </Stack>
   );
 };
