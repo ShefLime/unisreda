@@ -2,6 +2,7 @@ export { LessonScope } from './ui/scope';
 export type { TLessonScopeModel } from './ui/scope';
 export type { ILesson } from './data/types';
 export { LessonTile } from './ui/tile';
+export { LessonArtwork } from './ui/artwork';
 export { LessonEditor } from './ui/editor';
 export { nextLesson } from './model/schedule';
 export { LessonGenerator } from './ui/generator';

@@ -1,8 +1,9 @@
 import { assignmentTitle, nextAssignment } from '@/entities/assignment';
+import { LessonArtwork } from '@/entities/lesson';
 import { readText } from '@/shared/lib/data';
 import { formatDate } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
-import { Badge, Button, Grid, ResourceCard, SceneIllustration, Text } from '@/shared/ui';
+import { Badge, Button, Grid, ResourceCard, Text } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
   const { t, locale } = useLocale();
@@ -46,8 +47,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
         <ResourceCard
           onOpen={() => ctx.go('assignment', assignment.id, assignment.courseId)}
           emphasis
-          visual={<SceneIllustration scene="study" />}
-          visualPlacement="aside"
+          visual={<LessonArtwork title={assignmentTitle(assignment, locale)} />}
           title={assignmentTitle(assignment, locale)}
           kind={<Text size="sm">{course(assignment.courseId)}</Text>}
           meta={
@@ -81,8 +81,16 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
             'maxPoints' in target ? assignmentTitle(target, locale) : readText(target.title, locale)
           }
           meta={<Badge>{t('lastActivity')}</Badge>}
-          visual={!assignment ? <SceneIllustration scene="study" /> : undefined}
-          visualPlacement="aside"
+          visual={
+            <LessonArtwork
+              title={
+                'maxPoints' in target
+                  ? assignmentTitle(target, locale)
+                  : readText(target.title, locale)
+              }
+              image={'coverImage' in target ? target.coverImage : undefined}
+            />
+          }
           footer={
             <Text size="sm" tone="muted">
               {course(last.courseId)}
