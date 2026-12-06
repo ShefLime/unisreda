@@ -17,6 +17,7 @@ export const HomePage = () => {
       </header>
       <section className={s.greeting}>
         <Heading className={s.title}>{t('brandName')}</Heading>
+        <Text strong>{t('mgimoProject')}</Text>
         <Text tone="muted" size="lg">
           {t('welcomeDescription')}
         </Text>
