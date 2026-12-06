@@ -26,6 +26,7 @@ export const LessonTile = ({
   const { t, locale } = useLocale();
   return (
     <ResourceCard
+      alignActionsToLastLine
       onOpen={actions ? undefined : onOpen}
       title={readText(item.title, locale)}
       visual={<LessonArtwork title={readText(item.title, locale)} image={item.coverImage} />}

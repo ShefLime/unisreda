@@ -2123,3 +2123,26 @@
 .sectionHeader > :last-child {
   margin-inline-start: auto;
 }
+
+.resourceFooterContent .text-sm {
+  font-size: var(--ui-type-body);
+}
+.resourceFooterLastLine {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  row-gap: var(--ui-space-1);
+}
+.resourceFooterLastLine .resourceFooterContent,
+.resourceFooterLastLine .resourceFooterContent > .stack {
+  display: contents;
+}
+.resourceFooterLastLine .resourceFooterContent > .stack > :first-child {
+  grid-area: 1 / 1;
+}
+.resourceFooterLastLine .resourceFooterContent > .stack > :last-child {
+  grid-area: 2 / 1;
+}
+.resourceFooterLastLine .resourceActions {
+  grid-area: 2 / 2;
+  align-self: center;
+}

@@ -24,6 +24,7 @@ export const ResourceCard = ({
   centerBody = false,
   footerActionsFirst = false,
   titleHref,
+  alignActionsToLastLine = false,
 }: {
   title: string;
   description?: string | undefined;
@@ -44,6 +45,7 @@ export const ResourceCard = ({
   centerBody?: boolean;
   footerActionsFirst?: boolean;
   titleHref?: string;
+  alignActionsToLastLine?: boolean;
 }) => {
   const overlay = Boolean(visual && visualPlacement === 'top' && overlayTitle);
   const actionContent = actions && <div className={s.resourceActions}>{actions}</div>;
@@ -108,9 +110,11 @@ export const ResourceCard = ({
         )}
         {(footer || actions) && (
           <div
-            className={[s.resourceFooter, footerActionsFirst ? s.resourceFooterStacked : ''].join(
-              ' ',
-            )}
+            className={[
+              s.resourceFooter,
+              footerActionsFirst ? s.resourceFooterStacked : '',
+              alignActionsToLastLine ? s.resourceFooterLastLine : '',
+            ].join(' ')}
           >
             {footerActionsFirst && actionContent}
             <div className={s.resourceFooterContent}>{footer}</div>
