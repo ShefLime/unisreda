@@ -60,7 +60,7 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
             </>
           }
         >
-          {ctx.role === 'teacher' && (
+          {ctx.role === 'teacher' && (rows.length > 0 || searching) && (
             <Button leadingIcon="plus" onClick={openNewMaterial}>
               {t('newMaterial')}
             </Button>
@@ -118,11 +118,6 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
             />
           ))}
         </Grid>
-        {ctx.role === 'teacher' && (
-          <Button tone="quiet" onClick={() => ctx.go('translations')}>
-            {t('translations')}
-          </Button>
-        )}
         {!rows.length && (
           <EmptyState
             visual={!searching && <SceneIllustration scene="library" compact />}
@@ -145,6 +140,11 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
                   : () => ctx.go('course', 'overview', ctx.courseId)
             }
           />
+        )}
+        {ctx.role === 'teacher' && (
+          <Button tone="quiet" onClick={() => ctx.go('translations')}>
+            {t('translations')}
+          </Button>
         )}
         <Dialog
           opened={opened}

@@ -42,7 +42,11 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
     });
   const rows = reviewRows(ctx, filter, ctx.courseId, search, locale);
   const emptyQueue = filter === 'submitted' && !search.trim();
-  const hasWorks = reviewRows(ctx, 'all', ctx.courseId, '', locale).length > 0;
+  const allWorks = reviewRows(ctx, 'all', ctx.courseId, '', locale);
+  const hasWorks = allWorks.length > 0;
+  const hasReviewedWorks = allWorks.some(
+    (row) => row.status === 'accepted' || row.status === 'revision',
+  );
   const nextFilter = emptyQueue ? 'all' : 'submitted';
   return (
     <CollectionPanel
@@ -138,7 +142,7 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
         {!rows.length && (
           <EmptyState
             visual={emptyQueue && <SceneIllustration scene="reviewed" tone="positive" compact />}
-            title={t(emptyQueue ? (hasWorks ? 'reviewAllDone' : 'reviewNoWorks') : 'empty')}
+            title={t(emptyQueue ? (hasReviewedWorks ? 'reviewAllDone' : 'reviewNoWorks') : 'empty')}
             description={t(emptyQueue ? 'reviewEmptyHint' : 'emptyHint')}
             actionLabel={t(
               emptyQueue
