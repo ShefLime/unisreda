@@ -13,3 +13,5 @@ export { useCoverCopy } from './cover-copy';
 export { useCoverPrompt } from './cover-prompt';
 export { workspaceIdentity } from './config/identity';
 export type { IWorkspaceIdentity } from './config/identity';
+
+export { LanguageMarker } from './language-marker';

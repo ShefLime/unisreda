@@ -4,8 +4,8 @@ import s from './styles.module.css';
 import type { ReactNode } from 'react';
 import { readText } from '@/shared/lib/data';
 import { sentencePreview } from '@/shared/lib/text';
-import { useLocale } from '@/shared/project';
-import { Badge, Icon, IconButton, ResourceCard, Row, Stack, Text } from '@/shared/ui';
+import { LanguageMarker, useLocale } from '@/shared/project';
+import { Badge, IconButton, ResourceCard, Row, Stack, Text } from '@/shared/ui';
 import type { IRoom } from '../data/types';
 export const RoomTile = ({
   item,
@@ -15,7 +15,6 @@ export const RoomTile = ({
   actions,
   openLabel,
   currentUserId = '',
-  messagesInHeader = false,
 }: {
   item: IRoom;
   onOpen: () => void;
@@ -24,7 +23,6 @@ export const RoomTile = ({
   actions?: ReactNode;
   openLabel?: string;
   currentUserId?: string;
-  messagesInHeader?: boolean;
 }) => {
   const { t, locale } = useLocale();
   const presence = useRoomPresence(currentUserId);
@@ -41,7 +39,7 @@ export const RoomTile = ({
       meta={
         meta ?? (
           <Row>
-            <Badge tone="accent">{item.language}</Badge>
+            <LanguageMarker code={item.language} />
             <Badge
               icon="users"
               tone={online > 0 ? 'positive' : 'neutral'}
@@ -50,11 +48,9 @@ export const RoomTile = ({
             >
               {known ? `${online}/${item.members.length} ${t('onlineShort')}` : item.members.length}
             </Badge>
-            {messagesInHeader && (
-              <Badge icon="message" ariaLabel={`${t('messagesCount')}: ${item.messages.length}`}>
-                {item.messages.length}
-              </Badge>
-            )}
+            <Badge icon="message" hint={`${t('messagesCount')}: ${item.messages.length}`}>
+              {item.messages.length}
+            </Badge>
           </Row>
         )
       }
@@ -68,21 +64,13 @@ export const RoomTile = ({
           {actions}
           <IconButton
             icon="chevron"
-            label={openLabel ?? `${t('openRoom')}: ${roomTitle(item, locale)} · ${item.language}`}
+            label={openLabel ?? `${t('openRoom')}: ${roomTitle(item, locale)} Â· ${item.language}`}
             onClick={onOpen}
           />
         </>
       }
     >
       {children}
-      {!messagesInHeader && (
-        <Row>
-          <Icon name="message" size={16} />
-          <Text size="sm" tone="muted">
-            {t('messagesCount')}: {item.messages.length}
-          </Text>
-        </Row>
-      )}
       <Stack compact>
         <Text size="sm" tone="muted">
           {t('latestMessage')}
