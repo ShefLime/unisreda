@@ -29,19 +29,7 @@ export const MaterialTile = ({
     <ResourceCard
       onOpen={actions ? undefined : onOpen}
       title={readText(item.title, locale)}
-      footerPlacement="flow"
-      footer={
-        footer ?? (
-          <SourcePreview
-            text={sentencePreview(materialContent(item, locale.toUpperCase()), locale)}
-            fileName={item.fileName}
-            image={item.fileData}
-            tone={
-              item.kind === 'lecture' ? 'neutral' : item.kind === 'guide' ? 'positive' : 'warning'
-            }
-          />
-        )
-      }
+      footer={footer}
       meta={meta}
       kind={context}
       actions={
@@ -56,6 +44,16 @@ export const MaterialTile = ({
         </>
       }
     >
+      {!footer && (
+        <SourcePreview
+          text={sentencePreview(materialContent(item, locale.toUpperCase()), locale)}
+          fileName={item.fileName}
+          image={item.fileData}
+          tone={
+            item.kind === 'lecture' ? 'neutral' : item.kind === 'guide' ? 'positive' : 'warning'
+          }
+        />
+      )}
       {children}
     </ResourceCard>
   );
