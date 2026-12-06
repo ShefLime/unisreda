@@ -17,6 +17,8 @@ export const ParticipantTile = ({
   return (
     <ResourceCard
       title={name}
+      titleAction={onOpen}
+      onOpen={onOpen}
       meta={<Badge>{row.language}</Badge>}
       footer={
         <Row>

@@ -3,6 +3,7 @@ import { Card, Text } from './primitives';
 import { Heading } from './heading';
 import { ResourceCover } from './resource-cover';
 import { Link } from './link';
+import { TextAction } from './text-action';
 import s from './styles.module.css';
 export const ResourceCard = ({
   title,
@@ -24,6 +25,7 @@ export const ResourceCard = ({
   centerBody = false,
   footerActionsFirst = false,
   titleHref,
+  titleAction,
   alignActionsToLastLine = false,
 }: {
   title: string;
@@ -45,6 +47,7 @@ export const ResourceCard = ({
   centerBody?: boolean;
   footerActionsFirst?: boolean;
   titleHref?: string;
+  titleAction?: () => void;
   alignActionsToLastLine?: boolean;
 }) => {
   const overlay = Boolean(visual && visualPlacement === 'top' && overlayTitle);
@@ -88,6 +91,8 @@ export const ResourceCard = ({
                   <Link href={titleHref} selectable onNavigate={onOpen}>
                     {title}
                   </Link>
+                ) : titleAction ? (
+                  <TextAction onClick={titleAction}>{title}</TextAction>
                 ) : (
                   title
                 )}
