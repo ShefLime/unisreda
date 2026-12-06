@@ -55,6 +55,7 @@ export { HintedValue } from './hinted-value';
 
 export { Workspace } from './workspace';
 export { ResourceContext } from './resource-context';
+export { SourcePreview } from './source-preview';
 export { ChoiceOption } from './choice-option';
 
 export { Avatar, AvatarGroup, PersonIdentity } from './person';
