@@ -1934,3 +1934,39 @@
 .visualChoiceLabel svg {
   flex-shrink: 0;
 }
+
+.resourceAside .resource {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(8rem, 0.5fr);
+  grid-template-rows: auto 1fr auto;
+  align-items: start;
+}
+.resourceAside .resourceVisual {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  align-self: center;
+}
+.resourceAside .resourceVisual > .sceneIllustration {
+  min-block-size: 0;
+}
+.resourceAside .resourceHeader {
+  grid-column: 1;
+  grid-row: 1;
+}
+.resourceAside .resourceBody {
+  grid-column: 1;
+  grid-row: 2;
+}
+.resourceAside .resourceFooter {
+  grid-column: 1;
+  grid-row: 3;
+}
+@container (max-width: 34rem) {
+  .resourceAside .resource {
+    display: flex;
+  }
+  .resourceAside .resourceVisual {
+    inline-size: min(100%, 17rem);
+    align-self: flex-start;
+  }
+}

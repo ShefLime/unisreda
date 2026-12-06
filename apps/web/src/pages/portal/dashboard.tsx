@@ -2,7 +2,7 @@ import { CourseSummaryCard } from './course-status';
 import { learningInsights } from './learning-insights';
 
 import { useLocale } from '@/shared/project';
-import { Button, Card, Grid, Heading, Row, Stack, KeyFacts } from '@/shared/ui';
+import { Button, Grid, Row, Stack, KeyFacts, ResourceCard, SceneIllustration } from '@/shared/ui';
 import type { IKeyFact } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export { StudentHome } from './student-home';
@@ -24,10 +24,12 @@ export const TeacherHome = ({ ctx }: { ctx: IPortalContext }) => {
   ];
   return (
     <Stack>
-      <Card>
-        <Stack>
-          <Heading level={2}>{t('attention')}</Heading>
-          <KeyFacts compact items={facts} />
+      <ResourceCard
+        title={t('attention')}
+        titleSize="md"
+        visual={<SceneIllustration scene="study" />}
+        visualPlacement="aside"
+        footer={
           <Row>
             <Button tone={queue ? 'primary' : 'secondary'} onClick={() => ctx.go('review', '', '')}>
               {t('reviewWorks')}
@@ -42,8 +44,10 @@ export const TeacherHome = ({ ctx }: { ctx: IPortalContext }) => {
               </Button>
             )}
           </Row>
-        </Stack>
-      </Card>
+        }
+      >
+        <KeyFacts compact items={facts} />
+      </ResourceCard>
       <Grid columns={2}>
         {ctx.data.course.rows.map((row) => (
           <CourseSummaryCard key={row.id} ctx={ctx} course={row} />

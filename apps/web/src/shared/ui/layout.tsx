@@ -70,6 +70,7 @@ export const ResourceCard = ({
   titleLines = 1,
   titleSize = 'sm',
   descriptionSize = 'sm',
+  visualPlacement = 'top',
 }: {
   title: string;
   description?: string | undefined;
@@ -85,6 +86,7 @@ export const ResourceCard = ({
   titleLines?: 1 | 2;
   titleSize?: 'sm' | 'md';
   descriptionSize?: 'sm' | 'md';
+  visualPlacement?: 'top' | 'aside';
 }) => (
   <Card
     onOpen={onOpen}
@@ -92,6 +94,7 @@ export const ResourceCard = ({
       s.resourceSurface,
       emphasis ? s.resourceEmphasis : '',
       visual ? s.resourceWithVisual : '',
+      visual && visualPlacement === 'aside' ? s.resourceAside : '',
       footerPlacement === 'flow' ? s.resourceFlow : '',
     ].join(' ')}
   >
@@ -99,7 +102,7 @@ export const ResourceCard = ({
       {visual && (
         <div className={s.resourceVisual}>
           {visual}
-          {meta && <div className={s.resourceVisualMeta}>{meta}</div>}
+          {meta && visualPlacement === 'top' && <div className={s.resourceVisualMeta}>{meta}</div>}
         </div>
       )}
       <div className={s.resourceHeader}>
@@ -111,7 +114,9 @@ export const ResourceCard = ({
             {title}
           </Heading>
         </div>
-        {!visual && meta && <div className={s.resourceMeta}>{meta}</div>}
+        {(!visual || visualPlacement === 'aside') && meta && (
+          <div className={s.resourceMeta}>{meta}</div>
+        )}
       </div>
       {(description || children) && (
         <div className={s.resourceBody}>

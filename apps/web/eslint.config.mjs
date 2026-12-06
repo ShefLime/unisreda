@@ -79,6 +79,8 @@ export default tseslint.config(
               'size',
               'titleSize',
               'descriptionSize',
+              'visualPlacement',
+              'scene',
               'icon',
               'leadingIcon',
               'trailingIcon',
