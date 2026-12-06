@@ -12,11 +12,19 @@ export interface IKeyFact {
 export const KeyFacts = ({
   items,
   compact = false,
+  prominent = false,
 }: {
   items: readonly IKeyFact[];
   compact?: boolean;
+  prominent?: boolean;
 }) => (
-  <dl className={[s.keyFacts, compact ? s.keyFactsCompact : ''].join(' ')}>
+  <dl
+    className={[
+      s.keyFacts,
+      compact ? s.keyFactsCompact : '',
+      prominent ? s.keyFactsProminent : '',
+    ].join(' ')}
+  >
     {items.map((item) => (
       <div key={item.label} data-tone={item.tone ?? 'accent'}>
         <dt>

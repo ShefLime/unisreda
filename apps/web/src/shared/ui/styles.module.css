@@ -1551,6 +1551,12 @@
 .keyFactsCompact dd {
   font-size: var(--ui-type-body);
 }
+.keyFactsProminent dt {
+  font-size: var(--ui-type-body);
+}
+.keyFactsProminent dd {
+  font-size: calc(var(--ui-type-title) * 1.25);
+}
 .milestone {
   position: relative;
   overflow: hidden;
