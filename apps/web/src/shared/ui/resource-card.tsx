@@ -24,6 +24,7 @@ export const ResourceCard = ({
   overlayTitle = true,
   centerBody = false,
   footerActionsFirst = false,
+  stackFooter = false,
   titleHref,
   titleAction,
   alignActionsToLastLine = false,
@@ -46,6 +47,7 @@ export const ResourceCard = ({
   overlayTitle?: boolean;
   centerBody?: boolean;
   footerActionsFirst?: boolean;
+  stackFooter?: boolean;
   titleHref?: string;
   titleAction?: () => void;
   alignActionsToLastLine?: boolean;
@@ -117,7 +119,7 @@ export const ResourceCard = ({
           <div
             className={[
               s.resourceFooter,
-              footerActionsFirst ? s.resourceFooterStacked : '',
+              footerActionsFirst || stackFooter ? s.resourceFooterStacked : '',
               alignActionsToLastLine ? s.resourceFooterLastLine : '',
             ].join(' ')}
           >
