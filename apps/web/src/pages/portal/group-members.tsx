@@ -2,7 +2,7 @@ import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
 import { ParticipantTile } from '@/entities/participant';
 import type { IParticipant } from '@/entities/participant';
-import { ResponsiveList, Card, IconButton, Grid, Table, Text } from '@/shared/ui';
+import { ResponsiveList, Card, IconButton, Grid, Table, TextAction } from '@/shared/ui';
 
 export const GroupMembers = ({
   rows,
@@ -42,9 +42,9 @@ export const GroupMembers = ({
               '',
             ]}
             rows={rows.map((row) => [
-              <Text key={row.id} strong>
+              <TextAction key={row.id} onClick={() => onOpen(row.id)}>
                 {readText(row.name, locale)}
-              </Text>,
+              </TextAction>,
               readText(row.region, locale),
               row.language,
               progress[row.id] === undefined ? t('insufficientData') : `${progress[row.id]}%`,
