@@ -1,7 +1,7 @@
 import { CourseCover } from './cover';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { IconButton, ResourceCard } from '@/shared/ui';
+import { IconButton, ResourceCard, Stack } from '@/shared/ui';
 import type { ReactNode } from 'react';
 import type { ICourse } from '../data/types';
 export const CourseTile = ({
@@ -12,6 +12,7 @@ export const CourseTile = ({
   actions,
   openLabel,
   footer,
+  footerDetails,
   context,
 }: {
   item: ICourse;
@@ -21,6 +22,7 @@ export const CourseTile = ({
   actions?: ReactNode;
   openLabel?: string;
   footer?: ReactNode;
+  footerDetails?: ReactNode;
   context?: ReactNode;
 }) => {
   const { t, locale } = useLocale();
@@ -33,7 +35,16 @@ export const CourseTile = ({
       descriptionSize="md"
       meta={meta}
       kind={context}
-      footer={footer}
+      footer={
+        footerDetails ? (
+          <Stack compact>
+            {footerDetails}
+            {footer}
+          </Stack>
+        ) : (
+          footer
+        )
+      }
       visual={
         <CourseCover
           id={item.id}

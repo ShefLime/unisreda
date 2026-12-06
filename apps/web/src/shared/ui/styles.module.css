@@ -1026,6 +1026,9 @@
   flex-shrink: 0;
   margin-inline-start: auto;
 }
+.resourceFooter:has(.progress) .resourceActions {
+  align-self: flex-end;
+}
 .languageOption {
   min-block-size: var(--ui-control-size);
   color: var(--ui-color-text);

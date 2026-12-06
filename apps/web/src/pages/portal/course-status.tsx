@@ -1,10 +1,9 @@
-import { nextAssignment } from '@/entities/assignment';
+import { Deadline, nextAssignment } from '@/entities/assignment';
 import { CourseTile } from '@/entities/course';
 import type { ICourse } from '@/entities/course';
 import { readText } from '@/shared/lib/data';
-import { formatDate } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
-import { Badge, IconButton, Progress, Text } from '@/shared/ui';
+import { Badge, IconButton, Progress, Stack, Text } from '@/shared/ui';
 import { useState } from 'react';
 import { CourseCoverDialog } from './course-cover-dialog';
 import { learningMetrics } from './learning-metrics';
@@ -39,26 +38,27 @@ export const CourseSummaryCard = ({ ctx, course }: { ctx: IPortalContext; course
           </Text>
         }
         footer={
-          ctx.role === 'student' && (
-            <Text size="sm">
-              {next
-                ? `${t('nearestDeadline')}: ${formatDate(next.due, locale)}`
-                : `${t('completedActivities')}: ${metric.completion}%`}
-            </Text>
+          ctx.role === 'student' &&
+          next && (
+            <Stack compact>
+              <Text size="sm" tone="muted">
+                {t('nearestDeadline')}
+              </Text>
+              <Deadline value={next.due} />
+            </Stack>
           )
         }
-      >
-        {ctx.role === 'student' && (
-          <>
-            {next && (
+        footerDetails={
+          ctx.role === 'student' && (
+            <Stack compact>
               <Text size="sm" tone="muted">
                 {t('completedActivities')}: {metric.completion}%
               </Text>
-            )}
-            <Progress value={metric.completion} label={t('completedActivities')} />
-          </>
-        )}
-      </CourseTile>
+              <Progress value={metric.completion} label={t('completedActivities')} />
+            </Stack>
+          )
+        }
+      />
       {editingCover && (
         <CourseCoverDialog ctx={ctx} course={course} onClose={() => setEditingCover(false)} />
       )}
