@@ -27,6 +27,7 @@ export const MaterialTile = ({
   const { t, locale } = useLocale();
   return (
     <ResourceCard
+      centerBody
       onOpen={actions ? undefined : onOpen}
       title={readText(item.title, locale)}
       footer={footer}
