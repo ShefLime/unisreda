@@ -127,10 +127,11 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
         {!rows.length && (
           <EmptyState
             visual={!searching && <SceneIllustration scene="library" compact />}
-            title={t(searching ? 'empty' : 'materialsEmptyTitle')}
+            inlineAction={searching}
+            title={t(searching ? 'searchEmptyTitle' : 'materialsEmptyTitle')}
             description={t(
               searching
-                ? 'emptyHint'
+                ? 'searchEmptyHint'
                 : ctx.role === 'teacher'
                   ? 'materialsEmptyTeacher'
                   : 'materialsEmptyStudent',

@@ -685,5 +685,7 @@
   "reviewNoWorks": "No new submissions yet",
   "reviewEmptyHint": "There are no submissions awaiting review in the selected courses.",
   "reviewAllWorks": "View all submissions",
-  "reviewPending": "Show pending submissions"
+  "reviewPending": "Show pending submissions",
+  "searchEmptyTitle": "No results found",
+  "searchEmptyHint": "Try another search or change the course filter."
 }

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 
 import { Button } from './button';
+import { TextAction } from './text-action';
 import { Heading } from './heading';
 import { Icon } from './icon';
 import { Tooltip } from './tooltip';
@@ -119,12 +120,14 @@ export const EmptyState = ({
   actionLabel,
   onAction,
   visual,
+  inlineAction = false,
 }: {
   title: string;
   description: string;
   actionLabel?: string;
   onAction?: () => void;
   visual?: ReactNode;
+  inlineAction?: boolean;
 }) => (
   <div className={s.empty}>
     {visual ? (
@@ -135,8 +138,13 @@ export const EmptyState = ({
       </span>
     )}
     <Heading level={3}>{title}</Heading>
-    <Text tone="muted">{description}</Text>
-    {actionLabel && onAction && (
+    <div className={s.emptyCopy}>
+      <Text tone="muted">{description}</Text>
+      {inlineAction && actionLabel && onAction && (
+        <TextAction onClick={onAction}>{actionLabel}</TextAction>
+      )}
+    </div>
+    {!inlineAction && actionLabel && onAction && (
       <Button tone="secondary" onClick={onAction}>
         {actionLabel}
       </Button>

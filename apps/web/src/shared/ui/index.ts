@@ -1,4 +1,5 @@
 export { Button } from './button';
+export { TextAction } from './text-action';
 export { AnswerGuard } from './answer-guard';
 export { FileInput } from './file-input';
 export { CoverEditor } from './cover-editor';

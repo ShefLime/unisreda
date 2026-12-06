@@ -231,6 +231,29 @@
 .emptyVisual {
   inline-size: min(100%, 16rem);
 }
+.emptyCopy {
+  display: grid;
+  justify-items: center;
+  gap: var(--ui-space-1);
+}
+.textAction {
+  min-block-size: 2.75rem;
+  padding-inline: var(--ui-space-2);
+  color: var(--ui-color-accent);
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+.textAction:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.textAction:focus-visible {
+  outline: var(--ui-focus-width) solid var(--ui-color-accent);
+  outline-offset: var(--ui-focus-offset);
+  border-radius: var(--ui-radius);
+}
 .link {
   min-inline-size: 0;
   overflow-wrap: anywhere;
