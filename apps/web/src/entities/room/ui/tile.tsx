@@ -66,13 +66,13 @@ export const RoomTile = ({
         </>
       }
     >
+      {children}
       <Row>
         <Icon name="message" size={16} />
         <Text size="sm" tone="muted">
           {t('messagesCount')}: {item.messages.length}
         </Text>
       </Row>
-      {children}
     </ResourceCard>
   );
 };
