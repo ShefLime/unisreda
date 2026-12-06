@@ -1468,9 +1468,11 @@
   padding: var(--ui-space-3) var(--ui-space-4);
   background: var(--ui-color-surface);
   border: 1px solid var(--ui-color-border);
+  text-align: center;
 }
 .keyFacts dt {
   display: flex;
+  justify-content: center;
   align-items: center;
   gap: var(--ui-space-2);
   font-size: var(--ui-type-caption);
