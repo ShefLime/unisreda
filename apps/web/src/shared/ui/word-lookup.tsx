@@ -46,6 +46,12 @@ const LookupWord = ({
         className={s.wordDefinition}
         role={popupRole}
         aria-label={`${label}: ${word}`}
+        onKeyDown={(event) => {
+          if (event.key !== 'Escape') return;
+          event.preventDefault();
+          event.stopPropagation();
+          setOpened(false);
+        }}
       >
         <div className={s.translationHeading}>
           <Heading level={3}>{word}</Heading>
