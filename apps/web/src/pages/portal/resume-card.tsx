@@ -1,9 +1,9 @@
-import { assignmentTitle, nextAssignment } from '@/entities/assignment';
+import { assignmentTitle, nextAssignment, Deadline } from '@/entities/assignment';
 import { LessonArtwork } from '@/entities/lesson';
 import { readText } from '@/shared/lib/data';
 import { formatDate } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
-import { Badge, Button, Grid, ResourceCard, Text } from '@/shared/ui';
+import { Badge, Button, Grid, ResourceCard, Stack, Text } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
   const { t, locale } = useLocale();
@@ -35,6 +35,17 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
         (!('studentAllowed' in row) || row.studentAllowed !== false),
     );
   const showLast = target && (!assignment || target.id !== assignment.id);
+  const lastDate =
+    target && 'due' in target
+      ? target.due
+      : target && 'date' in target
+        ? target.date
+        : last?.updatedAt;
+  const lastDateLabel =
+    target && 'due' in target ? 'due' : target && 'date' in target ? 'lessonDate' : 'lastOpened';
+  const lastWork = ctx.data.submission.rows.find(
+    (row) => row.assignmentId === target?.id && row.studentId === ctx.identity.userId,
+  );
   const course = (id: string) =>
     readText(
       ctx.data.course.rows.find((row) => row.id === id)?.title ?? { ru: '', en: '' },
@@ -55,7 +66,14 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
               {t(work?.status === 'revision' ? 'revision' : 'nearestDeadline')}
             </Badge>
           }
-          footer={<Text size="sm">{formatDate(assignment.due, locale)}</Text>}
+          footer={
+            <Stack compact>
+              <Text size="sm" tone="muted">
+                {t('due')}
+              </Text>
+              <Deadline value={assignment.due} />
+            </Stack>
+          }
           actions={
             <Button
               tone="secondary"
@@ -81,6 +99,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
             'maxPoints' in target ? assignmentTitle(target, locale) : readText(target.title, locale)
           }
           meta={<Badge>{t('lastActivity')}</Badge>}
+          kind={<Text size="sm">{course(last.courseId)}</Text>}
           visual={
             <LessonArtwork
               title={
@@ -92,9 +111,20 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
             />
           }
           footer={
-            <Text size="sm" tone="muted">
-              {course(last.courseId)}
-            </Text>
+            <Stack compact>
+              <Text size="sm" tone="muted">
+                {t(lastDateLabel)}
+              </Text>
+              {lastDate &&
+                (target && 'due' in target ? (
+                  <Deadline
+                    value={lastDate}
+                    active={!lastWork || ['draft', 'revision'].includes(lastWork.status)}
+                  />
+                ) : (
+                  <Text size="sm">{formatDate(lastDate, locale)}</Text>
+                ))}
+            </Stack>
           }
           actions={
             <Button
