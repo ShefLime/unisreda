@@ -42,9 +42,13 @@ a separate action. Inspect the student course sections `course/math/lessons`,
 
 ## Home pages and practice formats
 
-- One study illustration accompanies the priority task on the student home page and the
-  review summary on the teacher home page. Wide layouts put it beside the content; narrow
-  cards place it above the task. Existing actions, counts, and the weekly summary remain.
+- The student's priority assignment and last opened activity both use full-width subject
+  artwork above their content. A custom lesson image takes precedence for the resumed lesson.
+  The teacher's review summary retains its supporting study illustration. Existing actions,
+  counts, and the weekly summary remain.
+- Home recommendations and upcoming lessons use the same subject artwork, including the
+  derivative formula and graph. Banner illustrations stay proportional when a card spans
+  the full row; custom lesson covers keep their image presentation.
 - Quiz, flashcard, case/task, mistake-review, oral, and exam practice have distinct compact
   illustrations. The catalogue and practice introduction use the same format artwork.
   Duration, attempts, AI policy, answer controls, and grading behavior are unchanged.
@@ -61,6 +65,16 @@ Review: `student/home/all/`, `teacher/home/all/`, and `student/course/law/practi
 
 Review: `teacher/knowledge/all/` and `student/course/law/materials`.
 
+## Empty materials and review queues
+
+- A genuinely empty material collection displays a small library illustration and role-specific
+  guidance. Teachers can open the material editor; students can return to the course overview.
+  An unsuccessful search instead offers to clear the search, without claiming the collection is empty.
+- An empty pending-review queue uses a completed-checklist illustration. It reports all work
+  reviewed only when previously reviewed submissions exist in the selected courses. A collection with no
+  submissions has a distinct no-new-work message. Search and other status filters do not imply
+  that grading has been completed. The action opens existing submissions or assignments.
+
 ## Room discussion and translation
 
 - The topic and conversation share one panel, with a message stream and integrated composer.
@@ -71,20 +85,26 @@ Review: `teacher/knowledge/all/` and `student/course/law/materials`.
   its translation directly below the original. Each message can use a different target
   language; changing or hiding a translation leaves the original and other messages intact.
 - Translate all messages explicitly applies a chosen language to the current conversation
-  snapshot. Original messages stay visible. Individual translations can still be changed or
-  hidden; Hide all translations clears them. Newly sent messages are not translated until
-  the action is invoked again. Messages already in the chosen language are not duplicated.
+  snapshot. Its control is replaced in place by Hide all translations. Per-message translation
+  and hide controls are absent in this mode and return after it is disabled. Original messages
+  stay visible. Newly sent messages are not translated automatically; a hint explains how to
+  include them by disabling and enabling the mode again. Messages already in the target
+  language are not duplicated.
 - Inline translation headings show the target language without an example label.
 - Prepared RU, EN, and FR fixture translations demonstrate the interaction. Unknown user
   messages show an explicit unavailable state. The interface does not pretend to call a
   translation service and does not translate the entire conversation automatically.
-- Word-level dictionary interaction is not part of this release.
+- Underlined words in prepared translations open a keyboard-accessible dictionary popover
+  with RU, EN, and FR equivalents and a contextual explanation. Escape closes it and restores
+  focus. The local dictionary covers selected terms; arbitrary words and remote dictionary
+  lookup are not represented as available.
 - Existing message sending, saved notes, observer mode, and meeting-link validation remain.
 
 Review: `student/room/law/room-ru` → translation icon → English or French → inline result
 → change language or Hide translation. Repeat in `student/room/law/room-fr` with Russian.
 Use Translate all messages in the discussion heading to apply one language to all current
-messages, then try an individual override and Hide all translations.
+messages, inspect an underlined word, then use Hide all translations to return to individual
+translation controls.
 
 ## Teacher analytics
 
