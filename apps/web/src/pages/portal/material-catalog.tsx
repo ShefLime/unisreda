@@ -17,6 +17,7 @@ import {
   Row,
   Select,
   Stack,
+  SceneIllustration,
   TextInput,
 } from '@/shared/ui';
 import type { IPortalContext } from './types';
@@ -27,6 +28,12 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
   const [opened, setOpened] = useState(false);
   const [courseId, setCourseId] = useState(ctx.courseId || 'law');
   const [search, setSearch] = useState('');
+  const openNewMaterial = () => {
+    setEditor(undefined);
+    setCourseId(ctx.courseId || 'law');
+    setOpened(true);
+  };
+  const searching = Boolean(search.trim());
   const rows = ctx.data.material.rows.filter(
     (row) =>
       (!ctx.courseId || row.courseId === ctx.courseId) &&
@@ -54,14 +61,7 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
           }
         >
           {ctx.role === 'teacher' && (
-            <Button
-              leadingIcon="plus"
-              onClick={() => {
-                setEditor(undefined);
-                setCourseId(ctx.courseId || 'law');
-                setOpened(true);
-              }}
-            >
+            <Button leadingIcon="plus" onClick={openNewMaterial}>
               {t('newMaterial')}
             </Button>
           )}
@@ -125,10 +125,25 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
         )}
         {!rows.length && (
           <EmptyState
-            title={t('empty')}
-            description={t('emptyHint')}
-            actionLabel={search ? t('clearSearch') : ''}
-            onAction={() => setSearch('')}
+            visual={!searching && <SceneIllustration scene="library" compact />}
+            title={t(searching ? 'empty' : 'materialsEmptyTitle')}
+            description={t(
+              searching
+                ? 'emptyHint'
+                : ctx.role === 'teacher'
+                  ? 'materialsEmptyTeacher'
+                  : 'materialsEmptyStudent',
+            )}
+            actionLabel={t(
+              searching ? 'clearSearch' : ctx.role === 'teacher' ? 'newMaterial' : 'overview',
+            )}
+            onAction={
+              searching
+                ? () => setSearch('')
+                : ctx.role === 'teacher'
+                  ? openNewMaterial
+                  : () => ctx.go('course', 'overview', ctx.courseId)
+            }
           />
         )}
         <Dialog

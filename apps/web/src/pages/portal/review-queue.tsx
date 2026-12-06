@@ -12,6 +12,7 @@ import {
   ResourceCard,
   Select,
   Stack,
+  SceneIllustration,
   Text,
   TextInput,
   Toolbar,
@@ -40,6 +41,9 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
       order: [],
     });
   const rows = reviewRows(ctx, filter, ctx.courseId, search, locale);
+  const emptyQueue = filter === 'submitted' && !search.trim();
+  const hasWorks = reviewRows(ctx, 'all', ctx.courseId, '', locale).length > 0;
+  const nextFilter = emptyQueue ? 'all' : 'submitted';
   return (
     <CollectionPanel
       label={t('review')}
@@ -131,7 +135,27 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
             );
           })}
         </Grid>
-        {!rows.length && <EmptyState title={t('empty')} description={t('emptyHint')} />}
+        {!rows.length && (
+          <EmptyState
+            visual={emptyQueue && <SceneIllustration scene="reviewed" tone="positive" compact />}
+            title={t(emptyQueue ? (hasWorks ? 'reviewAllDone' : 'reviewNoWorks') : 'empty')}
+            description={t(emptyQueue ? 'reviewEmptyHint' : 'emptyHint')}
+            actionLabel={t(
+              emptyQueue
+                ? hasWorks
+                  ? 'reviewAllWorks'
+                  : 'assignments'
+                : search.trim()
+                  ? 'clearSearch'
+                  : 'reviewPending',
+            )}
+            onAction={() => {
+              if (emptyQueue && !hasWorks) ctx.go('assignments', '', ctx.courseId);
+              else if (search.trim()) setSearch('');
+              else setFilter(nextFilter);
+            }}
+          />
+        )}
       </Stack>
     </CollectionPanel>
   );

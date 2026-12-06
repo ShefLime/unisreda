@@ -677,5 +677,13 @@
   "messagesAlreadyInLanguage": "All messages are already in the selected language.",
   "translationNewMessages": "There are new messages. Hide translations and enable them again to include these messages.",
   "wordMeaning": "Word meaning",
-  "wordLookupHint": "Underlined words open a dictionary explanation."
+  "wordLookupHint": "Underlined words open a dictionary explanation.",
+  "materialsEmptyTitle": "No materials yet",
+  "materialsEmptyTeacher": "Add the first material: a lecture, a guide, or a lesson source.",
+  "materialsEmptyStudent": "The teacher has not published any materials yet. Explore other sections in the course overview.",
+  "reviewAllDone": "All submissions reviewed",
+  "reviewNoWorks": "No new submissions yet",
+  "reviewEmptyHint": "There are no submissions awaiting review in the selected courses.",
+  "reviewAllWorks": "View all submissions",
+  "reviewPending": "Show pending submissions"
 }

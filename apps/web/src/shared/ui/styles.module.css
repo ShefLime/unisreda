@@ -228,6 +228,9 @@
   border-radius: 50%;
   background: var(--ui-color-background);
 }
+.emptyVisual {
+  inline-size: min(100%, 16rem);
+}
 .link {
   min-inline-size: 0;
   overflow-wrap: anywhere;

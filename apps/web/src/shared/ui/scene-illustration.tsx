@@ -1,6 +1,14 @@
 import s from './styles.module.css';
 export type TIllustrationScene =
-  'documents' | 'columns' | 'curve' | 'geometry' | 'dialogue' | 'globe' | 'study';
+  | 'documents'
+  | 'columns'
+  | 'curve'
+  | 'geometry'
+  | 'dialogue'
+  | 'globe'
+  | 'study'
+  | 'reviewed'
+  | 'library';
 export const SceneIllustration = ({
   scene,
   tone = 'accent',
@@ -23,7 +31,30 @@ export const SceneIllustration = ({
       strokeLinecap="round"
       strokeLinejoin="round"
     >
-      {scene === 'documents' ? (
+      {scene === 'reviewed' ? (
+        <>
+          <path className={s.scenePaper} d="M208 36h226v198H208zM266 24h110v28H266z" />
+          <path opacity=".35" d="M272 90h126m-126 40h126m-126 40h80" />
+          <path strokeWidth="4" d="m234 85 8 8 16-20m-24 52 8 8 16-20m-24 52 8 8 16-20" />
+          <circle className={s.scenePaper} cx="474" cy="176" r="52" />
+          <path strokeWidth="5" d="m450 175 16 16 32-36" />
+          <path opacity=".35" d="M152 192h26m-13-13v26M542 74h22m-11-11v22" />
+        </>
+      ) : scene === 'library' ? (
+        <>
+          <path
+            className={s.scenePaper}
+            d="M154 202V70h58v132zM216 202V42h66v160zM286 202V88h54v114zM350 202V58h60v144z"
+          />
+          <path className={s.scenePaper} d="m430 76 48-12 36 138-48 12z" />
+          <path
+            opacity=".4"
+            d="M170 92h26m-26 76h26M232 66h34m-34 110h34M302 112h22m-22 64h22M366 82h28m-28 88h28m50-70 22-6m-4 74 22-6"
+          />
+          <path strokeWidth="4" d="M130 218h424" />
+          <path d="M570 106h40m-20-20v40" />
+        </>
+      ) : scene === 'documents' ? (
         <>
           <path
             className={s.scenePaper}

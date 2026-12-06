@@ -118,16 +118,22 @@ export const EmptyState = ({
   description,
   actionLabel,
   onAction,
+  visual,
 }: {
   title: string;
   description: string;
   actionLabel?: string;
   onAction?: () => void;
+  visual?: ReactNode;
 }) => (
   <div className={s.empty}>
-    <span className={s.emptyIcon}>
-      <Icon name="search" size={26} />
-    </span>
+    {visual ? (
+      <div className={s.emptyVisual}>{visual}</div>
+    ) : (
+      <span className={s.emptyIcon}>
+        <Icon name="search" size={26} />
+      </span>
+    )}
     <Heading level={3}>{title}</Heading>
     <Text tone="muted">{description}</Text>
     {actionLabel && onAction && (
