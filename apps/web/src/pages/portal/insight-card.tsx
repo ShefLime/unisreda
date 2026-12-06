@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { ILearningInsight } from '@/entities/learning';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { Badge, Button, Dialog, IconButton, ResourceCard, Row, Text } from '@/shared/ui';
+import { Badge, Button, Dialog, IconButton, KeyFacts, ResourceCard, Row, Text } from '@/shared/ui';
 import { InsightDetails } from './insight-details';
 import type { IPortalContext } from './types';
 export const InsightCard = ({
@@ -38,7 +38,7 @@ export const InsightCard = ({
               icon="users"
               ariaLabel={`${t('observedStudents')}: ${insight.observedStudents}/${insight.studentCount}`}
             >
-              {insight.observedStudents}/{insight.studentCount}
+              {t('observedStudents')}: {insight.observedStudents}/{insight.studentCount}
             </Badge>
             {insight.supportStudents.length > 0 && (
               <Badge tone="warning">
@@ -57,7 +57,7 @@ export const InsightCard = ({
               loading={busy}
               onClick={onReinforce}
             >
-              {t('reinforcement')}
+              {t('prepareReinforcement')}
             </Button>
             <Text size="sm" tone="muted">
               15 {t('minutes')}
@@ -67,6 +67,25 @@ export const InsightCard = ({
         actions={<IconButton icon="chevron" label={t('details')} onClick={() => setOpened(true)} />}
       >
         <Text>{label(`insight-${insight.reason}`)}</Text>
+        {insight.observedStudents > 0 && (
+          <KeyFacts
+            compact
+            items={[
+              {
+                label: t('theory'),
+                value: insight.theory === undefined ? '—' : `${insight.theory}%`,
+              },
+              {
+                label: t('application'),
+                value: insight.application === undefined ? '—' : `${insight.application}%`,
+              },
+              {
+                label: t('problems'),
+                value: insight.problems === undefined ? '—' : `${insight.problems}%`,
+              },
+            ]}
+          />
+        )}
       </ResourceCard>
       <Dialog
         opened={opened}

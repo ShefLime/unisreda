@@ -649,5 +649,6 @@
   "artworkArgument": "Argument",
   "artworkConclusion": "Conclusion",
   "artworkConversation": "Shall we discuss?",
-  "artworkResponse": "Let’s compare."
+  "artworkResponse": "Let’s compare.",
+  "prepareReinforcement": "Prepare practice"
 }

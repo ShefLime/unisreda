@@ -35,9 +35,13 @@ const AnalyticsContent = ({
       ),
     ).values(),
   ];
-  const insights = learningInsights(ctx, group, stream).filter(
-    (row) => support === 'all' || row.supportStudents.length > 0 === (support === 'needed'),
-  );
+  const insights = learningInsights(ctx, group, stream)
+    .filter((row) => support === 'all' || row.supportStudents.length > 0 === (support === 'needed'))
+    .sort(
+      (a, b) =>
+        b.supportStudents.length - a.supportStudents.length ||
+        b.repeated.length - a.repeated.length,
+    );
   const reinforce = async (insight: ILearningInsight) => {
     setBusy(insight.courseId + insight.topic.id);
     try {
