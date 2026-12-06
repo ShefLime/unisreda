@@ -68,6 +68,8 @@ export const ResourceCard = ({
   emphasis = false,
   onOpen,
   titleLines = 1,
+  titleSize = 'sm',
+  descriptionSize = 'sm',
 }: {
   title: string;
   description?: string | undefined;
@@ -81,6 +83,8 @@ export const ResourceCard = ({
   emphasis?: boolean;
   onOpen?: (() => void) | undefined;
   titleLines?: 1 | 2;
+  titleSize?: 'sm' | 'md';
+  descriptionSize?: 'sm' | 'md';
 }) => (
   <Card
     onOpen={onOpen}
@@ -103,7 +107,7 @@ export const ResourceCard = ({
           className={[s.resourceTitle, titleLines === 2 ? s.resourceTitleTwoLines : ''].join(' ')}
         >
           {kind}
-          <Heading level={2} size="sm">
+          <Heading level={2} size={titleSize}>
             {title}
           </Heading>
         </div>
@@ -112,7 +116,7 @@ export const ResourceCard = ({
       {(description || children) && (
         <div className={s.resourceBody}>
           {description && (
-            <Text tone="muted" size="sm">
+            <Text tone="muted" size={descriptionSize}>
               {description}
             </Text>
           )}
