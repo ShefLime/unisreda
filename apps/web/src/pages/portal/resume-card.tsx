@@ -5,6 +5,7 @@ import { formatDate } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
 import { Badge, Button, Grid, ResourceCard, Stack, Text } from '@/shared/ui';
 import type { IPortalContext } from './types';
+import { ActivityArtwork } from './activity-artwork';
 export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
   const { t, locale } = useLocale();
   const last = ctx.data.learning.rows.find((row) => row.userId === ctx.identity.userId);
@@ -101,7 +102,17 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
           meta={<Badge>{t('lastActivity')}</Badge>}
           kind={<Text size="sm">{course(last.courseId)}</Text>}
           visual={
-            <LessonArtwork
+            <ActivityArtwork
+              kind={last.kind}
+              courseId={last.courseId}
+              format={'kind' in target ? target.kind : 'quiz'}
+              sameTopic={Boolean(
+                assignment &&
+                assignmentTitle(assignment, locale) ===
+                  ('maxPoints' in target
+                    ? assignmentTitle(target, locale)
+                    : readText(target.title, locale)),
+              )}
               title={
                 'maxPoints' in target
                   ? assignmentTitle(target, locale)

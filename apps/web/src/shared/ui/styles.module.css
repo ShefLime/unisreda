@@ -830,6 +830,9 @@
   display: grid;
   gap: var(--ui-space-2);
   min-inline-size: 0;
+  background: color-mix(in srgb, var(--ui-color-surface) 94%, transparent);
+  padding: var(--ui-space-2);
+  border-radius: var(--ui-radius);
 }
 .resourceOverlayTitle .heading {
   text-wrap: balance;

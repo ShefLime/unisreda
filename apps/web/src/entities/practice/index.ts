@@ -13,3 +13,4 @@ export { PracticeSessionScope } from './ui/session-scope';
 export { resumableSession } from './model/session';
 
 export { PracticeIntro } from './ui/intro';
+export { PracticeArtwork } from './ui/artwork';
