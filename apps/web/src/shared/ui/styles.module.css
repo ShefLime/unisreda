@@ -145,7 +145,7 @@
   background: var(--ui-color-background);
 }
 .badge-accent {
-  color: var(--ui-color-accent);
+  color: color-mix(in srgb, var(--ui-color-accent) 85%, var(--ui-color-text));
   background: var(--ui-color-accent-soft);
 }
 .badge-assistance {
