@@ -653,7 +653,6 @@
   isolation: isolate;
   overflow: hidden;
   min-block-size: 7.5rem;
-  aspect-ratio: 8 / 3;
   border-radius: var(--ui-radius);
   padding: var(--ui-space-4);
   display: flex;
