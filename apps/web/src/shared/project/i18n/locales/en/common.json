@@ -644,5 +644,10 @@
   "cropVertical": "Vertical position",
   "cropZoom": "Zoom",
   "coverImageError": "Could not open the image. Choose a JPG, PNG or WebP up to 5 MB.",
-  "editCover": "Edit cover"
+  "editCover": "Edit cover",
+  "artworkQuestion": "Question",
+  "artworkArgument": "Argument",
+  "artworkConclusion": "Conclusion",
+  "artworkConversation": "Shall we discuss?",
+  "artworkResponse": "Let’s compare."
 }

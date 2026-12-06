@@ -644,5 +644,10 @@
   "cropVertical": "Положение по вертикали",
   "cropZoom": "Масштаб",
   "coverImageError": "Не удалось открыть изображение. Выберите JPG, PNG или WebP размером до 5 МБ.",
-  "editCover": "Изменить обложку"
+  "editCover": "Изменить обложку",
+  "artworkQuestion": "Вопрос",
+  "artworkArgument": "Аргумент",
+  "artworkConclusion": "Вывод",
+  "artworkConversation": "Shall we discuss?",
+  "artworkResponse": "Let’s compare."
 }

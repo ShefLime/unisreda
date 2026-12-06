@@ -1734,3 +1734,52 @@
   gap: var(--ui-space-2);
   padding-block: var(--ui-space-2);
 }
+
+.learningIllustration {
+  overflow: hidden;
+  border-radius: var(--ui-radius);
+  background: var(--ui-color-accent-soft);
+  color: var(--ui-color-accent);
+  aspect-ratio: 3 / 1;
+}
+.learningIllustration svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+.learningIllustration text {
+  stroke: none;
+  fill: currentColor;
+  font-family: inherit;
+  font-size: 36px;
+  font-weight: 650;
+}
+.learningIllustration .illustrationSecondary {
+  font-size: 25px;
+}
+.learningIllustration .illustrationNode {
+  font-size: 23px;
+}
+.illustrationGuide {
+  opacity: 0.3;
+}
+.illustrationMain {
+  stroke-width: 4;
+}
+.illustrationPoint {
+  fill: currentColor;
+}
+.illustrationSheet {
+  fill: var(--ui-color-surface);
+  stroke: var(--ui-color-border);
+}
+.illustration-reasoning {
+  background: var(--ui-color-positive-soft);
+  color: var(--ui-color-positive);
+}
+.illustration-conversation {
+  background: var(--ui-color-warning-soft);
+  color: var(--ui-color-warning);
+}

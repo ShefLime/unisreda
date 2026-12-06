@@ -40,6 +40,7 @@ export type { IBreadcrumb } from './breadcrumbs';
 export { Stats } from './stats';
 export { Toolbar, DescriptionList } from './toolbar';
 export { PublicationCover } from './publication-cover';
+export { LearningIllustration } from './learning-illustration';
 export { NavigationDrawer } from './navigation-drawer';
 export { SkipToContent } from './skip-to-content';
 export { ReadingWorkspace } from './reading-workspace';

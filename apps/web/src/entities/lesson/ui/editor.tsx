@@ -1,10 +1,9 @@
 import { useState } from 'react';
 import { createId, localText, readText } from '@/shared/lib/data';
-import { DateField, useCoverCopy, useLocale } from '@/shared/project';
+import { DateField, SubjectArtwork, useCoverCopy, useLocale } from '@/shared/project';
 import {
   Button,
   CoverEditor,
-  PublicationCover,
   Checkbox,
   ContentSection,
   Disclosure,
@@ -95,7 +94,7 @@ export const LessonEditor = ({
         onChange={setCoverImage}
         onPendingChange={setCoverPending}
         copy={coverCopy}
-        fallback={<PublicationCover label={t('lesson')} mark={t('lesson')} />}
+        fallback={<SubjectArtwork courseId={courseId} title={title} />}
       />
       <Textarea label={t('goals')} value={goals} onChange={setGoals} required />
       <Textarea label={t('plan')} value={plan} onChange={setPlan} required />
