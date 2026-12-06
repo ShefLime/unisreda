@@ -1,0 +1,103 @@
+import type { ReactNode } from 'react';
+import { Card, Text } from './primitives';
+import { Heading } from './heading';
+import { ResourceCover } from './resource-cover';
+import s from './styles.module.css';
+export const ResourceCard = ({
+  title,
+  description,
+  meta,
+  actions,
+  children,
+  visual,
+  kind,
+  footer,
+  footerPlacement = 'bottom',
+  emphasis = false,
+  onOpen,
+  titleLines = 1,
+  titleSize = 'sm',
+  descriptionSize = 'sm',
+  visualPlacement = 'top',
+  overlayTitle = true,
+}: {
+  title: string;
+  description?: string | undefined;
+  meta?: ReactNode;
+  actions?: ReactNode;
+  children?: ReactNode;
+  visual?: ReactNode;
+  kind?: ReactNode;
+  footer?: ReactNode;
+  footerPlacement?: 'bottom' | 'flow';
+  emphasis?: boolean;
+  onOpen?: (() => void) | undefined;
+  titleLines?: 1 | 2;
+  titleSize?: 'sm' | 'md';
+  descriptionSize?: 'sm' | 'md';
+  visualPlacement?: 'top' | 'aside';
+  overlayTitle?: boolean;
+}) => {
+  const overlay = Boolean(visual && visualPlacement === 'top' && overlayTitle);
+  return (
+    <Card
+      onOpen={onOpen}
+      className={[
+        s.resourceSurface,
+        emphasis ? s.resourceEmphasis : '',
+        visual ? s.resourceWithVisual : '',
+        visual && visualPlacement === 'aside' ? s.resourceAside : '',
+        footerPlacement === 'flow' ? s.resourceFlow : '',
+      ].join(' ')}
+    >
+      <div className={s.resource}>
+        {visual &&
+          (overlay ? (
+            <ResourceCover title={title} context={kind} meta={meta} titleSize={titleSize}>
+              {visual}
+            </ResourceCover>
+          ) : (
+            <div className={s.resourceVisual}>
+              {visual}
+              {meta && visualPlacement === 'top' && (
+                <div className={s.resourceVisualMeta}>{meta}</div>
+              )}
+            </div>
+          ))}
+        {!overlay && (
+          <div className={s.resourceHeader}>
+            <div
+              className={[s.resourceTitle, titleLines === 2 ? s.resourceTitleTwoLines : ''].join(
+                ' ',
+              )}
+            >
+              {kind}
+              <Heading level={2} size={titleSize}>
+                {title}
+              </Heading>
+            </div>
+            {(!visual || visualPlacement === 'aside') && meta && (
+              <div className={s.resourceMeta}>{meta}</div>
+            )}
+          </div>
+        )}
+        {(description || children) && (
+          <div className={s.resourceBody}>
+            {description && (
+              <Text tone="muted" size={descriptionSize}>
+                {description}
+              </Text>
+            )}
+            {children}
+          </div>
+        )}
+        {(footer || actions) && (
+          <div className={s.resourceFooter}>
+            <div className={s.resourceFooterContent}>{footer}</div>
+            {actions && <div className={s.resourceActions}>{actions}</div>}
+          </div>
+        )}
+      </div>
+    </Card>
+  );
+};

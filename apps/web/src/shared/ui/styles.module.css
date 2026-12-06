@@ -774,6 +774,54 @@
 .resourceVisual {
   position: relative;
 }
+.resourceOverlay {
+  display: grid;
+  min-inline-size: 0;
+  border-radius: var(--ui-radius);
+  background: var(--ui-color-surface);
+  isolation: isolate;
+}
+.resourceArtwork {
+  grid-area: 1 / 1;
+  display: grid;
+  min-inline-size: 0;
+  opacity: 0.28;
+  pointer-events: none;
+}
+.resourceArtwork > * {
+  min-block-size: 100%;
+}
+.resourceArtwork .coverLabel,
+.resourceArtwork .coverMark {
+  visibility: hidden;
+}
+.resourceOverlayContent {
+  grid-area: 1 / 1;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--ui-space-3);
+  min-inline-size: 0;
+  padding: var(--ui-space-4);
+}
+.resourceOverlayMeta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-self: flex-end;
+  gap: var(--ui-space-1);
+  max-inline-size: 100%;
+  margin-block-end: auto;
+}
+.resourceOverlayTitle {
+  display: grid;
+  gap: var(--ui-space-2);
+  min-inline-size: 0;
+}
+.resourceOverlayTitle .heading {
+  text-wrap: balance;
+}
 .resourceVisualMeta {
   position: absolute;
   inset-block-start: var(--ui-space-3);

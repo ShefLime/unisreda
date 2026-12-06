@@ -1,8 +1,6 @@
 import { ScrollRegion } from './scroll-region';
 
 import type { ReactNode } from 'react';
-import { Card, Text } from './primitives';
-import { Heading } from './heading';
 import s from './styles.module.css';
 export const Stack = ({
   children,
@@ -55,92 +53,7 @@ export const Grid = ({
 export const FormActions = ({ children }: { children: ReactNode }) => (
   <Row justify="end">{children}</Row>
 );
-export const ResourceCard = ({
-  title,
-  description,
-  meta,
-  actions,
-  children,
-  visual,
-  kind,
-  footer,
-  footerPlacement = 'bottom',
-  emphasis = false,
-  onOpen,
-  titleLines = 1,
-  titleSize = 'sm',
-  descriptionSize = 'sm',
-  visualPlacement = 'top',
-  metaInHeader = false,
-}: {
-  title: string;
-  description?: string | undefined;
-  meta?: ReactNode;
-  actions?: ReactNode;
-  children?: ReactNode;
-  visual?: ReactNode;
-  kind?: ReactNode;
-  footer?: ReactNode;
-  footerPlacement?: 'bottom' | 'flow';
-  emphasis?: boolean;
-  onOpen?: (() => void) | undefined;
-  titleLines?: 1 | 2;
-  titleSize?: 'sm' | 'md';
-  descriptionSize?: 'sm' | 'md';
-  visualPlacement?: 'top' | 'aside';
-  metaInHeader?: boolean;
-}) => (
-  <Card
-    onOpen={onOpen}
-    className={[
-      s.resourceSurface,
-      emphasis ? s.resourceEmphasis : '',
-      visual ? s.resourceWithVisual : '',
-      visual && visualPlacement === 'aside' ? s.resourceAside : '',
-      footerPlacement === 'flow' ? s.resourceFlow : '',
-    ].join(' ')}
-  >
-    <div className={s.resource}>
-      {visual && (
-        <div className={s.resourceVisual}>
-          {visual}
-          {meta && visualPlacement === 'top' && !metaInHeader && (
-            <div className={s.resourceVisualMeta}>{meta}</div>
-          )}
-        </div>
-      )}
-      <div className={s.resourceHeader}>
-        <div
-          className={[s.resourceTitle, titleLines === 2 ? s.resourceTitleTwoLines : ''].join(' ')}
-        >
-          {kind}
-          <Heading level={2} size={titleSize}>
-            {title}
-          </Heading>
-        </div>
-        {(!visual || visualPlacement === 'aside' || metaInHeader) && meta && (
-          <div className={s.resourceMeta}>{meta}</div>
-        )}
-      </div>
-      {(description || children) && (
-        <div className={s.resourceBody}>
-          {description && (
-            <Text tone="muted" size={descriptionSize}>
-              {description}
-            </Text>
-          )}
-          {children}
-        </div>
-      )}
-      {(footer || actions) && (
-        <div className={s.resourceFooter}>
-          <div className={s.resourceFooterContent}>{footer}</div>
-          {actions && <div className={s.resourceActions}>{actions}</div>}
-        </div>
-      )}
-    </div>
-  </Card>
-);
+export { ResourceCard } from './resource-card';
 export { ContentSection, Disclosure } from './content-section';
 export const Table = ({
   headers,
