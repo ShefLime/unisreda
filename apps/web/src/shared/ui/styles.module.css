@@ -1717,6 +1717,11 @@
   object-fit: cover;
   animation: coverReveal 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
+.publicationCover:has(.coverImage) {
+  aspect-ratio: 8 / 3;
+  min-block-size: 0;
+  padding: 0;
+}
 @keyframes coverReveal {
   from {
     opacity: 0.85;
