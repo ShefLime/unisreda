@@ -1843,9 +1843,6 @@
   color: var(--ui-color-accent);
   aspect-ratio: 3 / 1;
 }
-.illustratedBanner {
-  max-block-size: 14rem;
-}
 .illustratedCover[data-tone='positive'] {
   background: var(--ui-color-positive-soft);
   color: var(--ui-color-positive);

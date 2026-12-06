@@ -32,11 +32,7 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
             onOpen={() => ctx.go('lesson', lesson.id, lesson.courseId)}
             title={readText(lesson.title, locale)}
             visual={
-              <LessonArtwork
-                title={readText(lesson.title, locale)}
-                image={lesson.coverImage}
-                banner
-              />
+              <LessonArtwork title={readText(lesson.title, locale)} image={lesson.coverImage} />
             }
             kind={
               <Text size="sm" tone="muted">
@@ -64,7 +60,7 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
           <ResourceCard
             onOpen={() => ctx.go('practice-run', practice.id, practice.courseId)}
             title={readText(practice.title, locale)}
-            visual={<LessonArtwork title={readText(practice.title, locale)} banner />}
+            visual={<LessonArtwork title={readText(practice.title, locale)} />}
             kind={
               <Text size="sm" tone="muted">
                 {t('recommendations')}

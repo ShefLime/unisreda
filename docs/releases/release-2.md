@@ -47,8 +47,9 @@ a separate action. Inspect the student course sections `course/math/lessons`,
   The teacher's review summary retains its supporting study illustration. Existing actions,
   counts, and the weekly summary remain.
 - Home recommendations and upcoming lessons use the same subject artwork, including the
-  derivative formula and graph. Banner illustrations stay proportional when a card spans
-  the full row; custom lesson covers keep their image presentation.
+  derivative formula and graph. Subject illustrations scale to the full card width at their natural
+  aspect ratio, including full-row cards, without a height cap. Custom lesson covers keep
+  their image presentation.
 - Quiz, flashcard, case/task, mistake-review, oral, and exam practice have distinct compact
   illustrations. The catalogue and practice introduction use the same format artwork.
   Duration, attempts, AI policy, answer controls, and grading behavior are unchanged.
