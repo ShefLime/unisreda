@@ -1,4 +1,3 @@
-import { Icon } from './icon';
 import { Text } from './primitives';
 import s from './styles.module.css';
 export const SourcePreview = ({
@@ -18,12 +17,7 @@ export const SourcePreview = ({
       {hasImage ? (
         <img src={image} alt={fileName} loading="lazy" />
       ) : (
-        <div className={s.sourceExcerpt}>
-          <span className={s.sourceIcon}>
-            <Icon name="file" size={24} />
-          </span>
-          {text && <Text>{text}</Text>}
-        </div>
+        <div className={s.sourceExcerpt}>{text && <Text>{text}</Text>}</div>
       )}
       {fileName && (
         <Text size="sm" tone="muted">

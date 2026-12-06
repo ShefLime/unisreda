@@ -83,7 +83,7 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
                       row.kind === 'lecture'
                         ? 'accent'
                         : ['guide', 'method', 'glossary'].includes(row.kind)
-                          ? 'positive'
+                          ? 'assistance'
                           : 'neutral'
                     }
                     icon={row.kind === 'lecture' ? 'book' : 'file'}

@@ -1941,27 +1941,11 @@
 }
 .sourceExcerpt {
   display: flex;
-  gap: var(--ui-space-3);
-  align-items: flex-start;
+  justify-content: center;
+  text-align: center;
   padding: var(--ui-space-4);
   border-radius: var(--ui-radius);
   background: var(--ui-color-background);
-}
-.sourceIcon {
-  display: inline-flex;
-  flex: 0 0 auto;
-  padding: var(--ui-space-2);
-  border-radius: var(--ui-radius);
-  background: var(--ui-color-accent-soft);
-  color: var(--ui-color-accent);
-}
-.sourcePreview[data-tone='positive'] .sourceIcon {
-  background: var(--ui-color-positive-soft);
-  color: var(--ui-color-positive);
-}
-.sourcePreview[data-tone='warning'] .sourceIcon {
-  background: var(--ui-color-warning-soft);
-  color: var(--ui-color-warning);
 }
 .sourceExcerpt .text {
   font-size: var(--ui-type-body);
