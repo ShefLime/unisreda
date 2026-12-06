@@ -7,6 +7,9 @@ flows, and both color schemes. It is prepared for interface review on `ivatra/re
 
 - Course titles and descriptions use larger existing typography sizes on both dashboards
   and in the course catalogue.
+- The cover editor includes the existing abstract artwork and two ready-made subject
+  scenes per discipline. Selecting a preset updates the preview; Save persists the optional
+  `coverStyle` key. Cancel preserves the previous selection. A custom upload remains available.
 - Teachers can upload a JPG, PNG, or WebP cover up to 5 MB, adjust its position and zoom,
   apply the crop, save it, or restore the default abstract artwork.
 - The crop preview and displayed image share an 8:3 ratio. Cancelling the editor preserves
@@ -29,10 +32,24 @@ Open `student/courses/all/` in the same browser origin to inspect the result.
 - A known topic is selected locally from the lesson title in Russian or English.
   Unknown topics receive a neutral initial-based cover; no generated image or remote
   model is claimed. A teacher-uploaded image takes precedence.
+- Lesson lists and detail pages distinguish the duration of the whole lesson from the
+  linked practice duration. Both values come from their own records; a 90-minute lesson
+  can contain a 10- or 12-minute quiz. The fixture durations have not been changed.
 
 Review: `teacher/lessons/all/` → Edit → cover controls → Save draft. Publication remains
 a separate action. Inspect the student course sections `course/math/lessons`,
 `course/law/lessons`, and `course/english/lessons`.
+
+## Home pages and practice formats
+
+- One study illustration accompanies the priority task on the student home page and the
+  review summary on the teacher home page. Wide layouts put it beside the content; narrow
+  cards place it above the task. Existing actions, counts, and the weekly summary remain.
+- Quiz, flashcard, case/task, mistake-review, oral, and exam practice have distinct compact
+  illustrations. The catalogue and practice introduction use the same format artwork.
+  Duration, attempts, AI policy, answer controls, and grading behavior are unchanged.
+
+Review: `student/home/all/`, `teacher/home/all/`, and `student/course/law/practice`.
 
 ## Material cards
 
@@ -53,6 +70,11 @@ Review: `teacher/knowledge/all/` and `student/course/law/materials`.
 - A message's translation icon opens a compact language menu. Selecting a language inserts
   its translation directly below the original. Each message can use a different target
   language; changing or hiding a translation leaves the original and other messages intact.
+- Translate all messages explicitly applies a chosen language to the current conversation
+  snapshot. Original messages stay visible. Individual translations can still be changed or
+  hidden; Hide all translations clears them. Newly sent messages are not translated until
+  the action is invoked again. Messages already in the chosen language are not duplicated.
+- Inline translation headings show the target language without an example label.
 - Prepared RU, EN, and FR fixture translations demonstrate the interaction. Unknown user
   messages show an explicit unavailable state. The interface does not pretend to call a
   translation service and does not translate the entire conversation automatically.
@@ -61,6 +83,8 @@ Review: `teacher/knowledge/all/` and `student/course/law/materials`.
 
 Review: `student/room/law/room-ru` → translation icon → English or French → inline result
 → change language or Hide translation. Repeat in `student/room/law/room-fr` with Russian.
+Use Translate all messages in the discussion heading to apply one language to all current
+messages, then try an individual override and Hide all translations.
 
 ## Teacher analytics
 
