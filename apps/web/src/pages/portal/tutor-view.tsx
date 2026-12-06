@@ -18,6 +18,7 @@ import {
   Grid,
   Heading,
   Row,
+  ResourceCard,
   Select,
   Stack,
   Text,
@@ -88,19 +89,23 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
           {weak.slice(0, 4).map(({ course, topic, metric }) => {
             const value = metric.total;
             return (
-              <Card key={course.id + topic.id}>
-                <Stack>
+              <ResourceCard
+                key={course.id + topic.id}
+                title={readText(topic.title, locale)}
+                kind={
                   <Text size="sm" tone="muted">
                     {readText(course.title, locale)}
                   </Text>
-                  <Heading level={2} size="sm">
-                    {readText(topic.title, locale)}
-                  </Heading>
+                }
+                meta={
                   <Badge
                     tone={value === undefined ? 'neutral' : value >= 80 ? 'positive' : 'warning'}
                   >
                     {value === undefined ? t('unseen') : `${value}%`}
                   </Badge>
+                }
+                onOpen={() => ctx.go('practice', practiceTopicKey(course.id, topic.id), course.id)}
+                actions={
                   <Button
                     tone="secondary"
                     onClick={() =>
@@ -109,8 +114,8 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
                   >
                     {t('startTraining')}
                   </Button>
-                </Stack>
-              </Card>
+                }
+              />
             );
           })}
         </Grid>
