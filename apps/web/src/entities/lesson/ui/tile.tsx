@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { IconButton, ResourceCard } from '@/shared/ui';
+import { IconButton, ResourceCard, PublicationCover } from '@/shared/ui';
 import type { ILesson } from '../data/types';
 export const LessonTile = ({
   item,
@@ -27,6 +27,11 @@ export const LessonTile = ({
     <ResourceCard
       onOpen={actions ? undefined : onOpen}
       title={readText(item.title, locale)}
+      visual={
+        item.coverImage ? (
+          <PublicationCover label={readText(item.title, locale)} mark="" image={item.coverImage} />
+        ) : undefined
+      }
       meta={meta}
       kind={context}
       footer={footer ?? children}

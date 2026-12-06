@@ -1,8 +1,10 @@
 import { useState } from 'react';
 import { createId, localText, readText } from '@/shared/lib/data';
-import { DateField, useLocale } from '@/shared/project';
+import { DateField, useCoverCopy, useLocale } from '@/shared/project';
 import {
   Button,
+  CoverEditor,
+  PublicationCover,
   Checkbox,
   ContentSection,
   Disclosure,
@@ -31,6 +33,9 @@ export const LessonEditor = ({
   onCancel: () => void;
 }) => {
   const { t, locale } = useLocale();
+  const coverCopy = useCoverCopy();
+  const [coverImage, setCoverImage] = useState(initial?.coverImage ?? '');
+  const [coverPending, setCoverPending] = useState(false);
   const [title, setTitle] = useState(initial ? readText(initial.title, locale) : '');
   const [goals, setGoals] = useState(initial ? readText(initial.goals, locale) : '');
   const [plan, setPlan] = useState(initial ? readText(initial.plan, locale) : '');
@@ -63,6 +68,7 @@ export const LessonEditor = ({
     setBusy(true);
     const saved = await onSave({
       ...initial,
+      coverImage,
       cases: localText(cases),
       questions: localText(questions),
       practiceSuggestion: localText(practiceSuggestion),
@@ -84,6 +90,13 @@ export const LessonEditor = ({
   return (
     <Stack>
       <TextInput label={t('title')} value={title} onChange={setTitle} required />
+      <CoverEditor
+        value={coverImage}
+        onChange={setCoverImage}
+        onPendingChange={setCoverPending}
+        copy={coverCopy}
+        fallback={<PublicationCover label={t('lesson')} mark={t('lesson')} />}
+      />
       <Textarea label={t('goals')} value={goals} onChange={setGoals} required />
       <Textarea label={t('plan')} value={plan} onChange={setPlan} required />
       <Disclosure title={t('discussionAndPractice')}>
@@ -134,6 +147,7 @@ export const LessonEditor = ({
         </Button>
         <Button
           loading={busy}
+          disabled={coverPending}
           onClick={() => {
             void save();
           }}

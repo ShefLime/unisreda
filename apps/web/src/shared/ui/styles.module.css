@@ -1708,3 +1708,29 @@
     animation: none;
   }
 }
+
+.coverImage {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.coverCrop {
+  aspect-ratio: 8 / 3;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--ui-radius);
+  background: var(--ui-color-background);
+}
+.coverCrop img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.cropControl {
+  display: grid;
+  gap: var(--ui-space-2);
+  padding-block: var(--ui-space-2);
+}

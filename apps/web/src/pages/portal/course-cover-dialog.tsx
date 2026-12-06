@@ -1,0 +1,61 @@
+import { useState } from 'react';
+import type { ICourse } from '@/entities/course';
+import { readText } from '@/shared/lib/data';
+import { useCoverCopy, useLocale } from '@/shared/project';
+import { Button, CoverEditor, Dialog, FormActions, PublicationCover, Stack } from '@/shared/ui';
+import type { IPortalContext } from './types';
+export const CourseCoverDialog = ({
+  ctx,
+  course,
+  onClose,
+}: {
+  ctx: IPortalContext;
+  course: ICourse;
+  onClose: () => void;
+}) => {
+  const { t, locale } = useLocale();
+  const copy = useCoverCopy();
+  const [coverImage, setCoverImage] = useState(course.coverImage ?? '');
+  const [busy, setBusy] = useState(false);
+  const [pending, setPending] = useState(false);
+  const save = async () => {
+    setBusy(true);
+    try {
+      if (await ctx.run(() => ctx.data.course.save({ ...course, coverImage }))) onClose();
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <Dialog
+      opened
+      title={`${t('coverImage')}: ${readText(course.title, locale)}`}
+      closeLabel={t('close')}
+      onClose={onClose}
+    >
+      <Stack>
+        <CoverEditor
+          value={coverImage}
+          onChange={setCoverImage}
+          onPendingChange={setPending}
+          copy={copy}
+          fallback={<PublicationCover label={t('course')} mark={readText(course.title, locale)} />}
+        />
+        <FormActions>
+          <Button tone="quiet" disabled={busy} onClick={onClose}>
+            {t('cancel')}
+          </Button>
+          <Button
+            loading={busy}
+            disabled={pending}
+            onClick={() => {
+              void save();
+            }}
+          >
+            {t('save')}
+          </Button>
+        </FormActions>
+      </Stack>
+    </Dialog>
+  );
+};

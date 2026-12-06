@@ -22,3 +22,4 @@ export const downloadFile = (data: string, name: string): void => {
   anchor.download = name;
   anchor.click();
 };
+export { readImage, cropImage } from './image';

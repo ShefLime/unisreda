@@ -1,6 +1,7 @@
 import { isRecord, isText, isStrings } from '@/shared/lib/data';
 import type { ILocalizedText } from '@/shared/lib/data';
 export interface ILesson {
+  coverImage?: string;
   cases?: ILocalizedText;
   questions?: ILocalizedText;
   practiceSuggestion?: ILocalizedText;
@@ -19,6 +20,7 @@ export interface ILesson {
 }
 export const isLesson = (value: unknown): value is ILesson =>
   isRecord(value) &&
+  (value.coverImage === undefined || typeof value.coverImage === 'string') &&
   (value.cases === undefined || isText(value.cases)) &&
   (value.questions === undefined || isText(value.questions)) &&
   (value.practiceSuggestion === undefined || isText(value.practiceSuggestion)) &&

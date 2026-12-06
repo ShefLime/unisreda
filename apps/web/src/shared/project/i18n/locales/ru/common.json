@@ -634,5 +634,15 @@
   "roomWordingEnglish": "Could we clarify this idea and explain the reasons for our choice?",
   "roomWordingRussian": "Давайте уточним эту мысль и объясним, почему мы выбрали такой вариант.",
   "wordingSuggestion": "Вариант формулировки",
-  "roomOverviewCounts": "Комнат: {rooms} · Участников: {members} · Регионов: {regions}"
+  "roomOverviewCounts": "Комнат: {rooms} · Участников: {members} · Регионов: {regions}",
+  "coverImage": "Обложка",
+  "chooseCover": "Загрузить изображение",
+  "coverImageHint": "JPG, PNG или WebP до 5 МБ. Выберите кадр и нажмите «Применить кадр».",
+  "resetCover": "Вернуть стандартную обложку",
+  "applyCrop": "Применить кадр",
+  "cropHorizontal": "Положение по горизонтали",
+  "cropVertical": "Положение по вертикали",
+  "cropZoom": "Масштаб",
+  "coverImageError": "Не удалось открыть изображение. Выберите JPG, PNG или WebP размером до 5 МБ.",
+  "editCover": "Изменить обложку"
 }

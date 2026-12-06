@@ -9,6 +9,7 @@ export const FileInput = ({
   emptyLabel,
   fileName = '',
   disabled = false,
+  accept,
   onChange,
 }: {
   label: string;
@@ -16,6 +17,7 @@ export const FileInput = ({
   emptyLabel: string;
   fileName?: string;
   disabled?: boolean;
+  accept?: string;
   onChange: (file: File | undefined) => void;
 }) => {
   const id = useId();
@@ -40,6 +42,7 @@ export const FileInput = ({
         id={id}
         ref={input}
         type="file"
+        accept={accept}
         disabled={disabled}
         hidden
         onChange={(event) => {
