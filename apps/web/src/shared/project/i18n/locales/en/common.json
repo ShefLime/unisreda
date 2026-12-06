@@ -692,5 +692,6 @@
   "deadlineTomorrow": "Tomorrow",
   "deadlineSoon": "Due in 2 days",
   "lastOpened": "Last opened",
-  "lessonDate": "Lesson date"
+  "lessonDate": "Lesson date",
+  "latestMessage": "Latest message"
 }

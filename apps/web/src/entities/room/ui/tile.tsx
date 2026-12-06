@@ -3,8 +3,9 @@ import { useRoomPresence } from '../model/use-room-presence';
 import s from './styles.module.css';
 import type { ReactNode } from 'react';
 import { readText } from '@/shared/lib/data';
+import { sentencePreview } from '@/shared/lib/text';
 import { useLocale } from '@/shared/project';
-import { Badge, Icon, IconButton, ResourceCard, Row, Text } from '@/shared/ui';
+import { Badge, Icon, IconButton, ResourceCard, Row, Stack, Text } from '@/shared/ui';
 import type { IRoom } from '../data/types';
 export const RoomTile = ({
   item,
@@ -14,6 +15,7 @@ export const RoomTile = ({
   actions,
   openLabel,
   currentUserId = '',
+  messagesInHeader = false,
 }: {
   item: IRoom;
   onOpen: () => void;
@@ -22,6 +24,7 @@ export const RoomTile = ({
   actions?: ReactNode;
   openLabel?: string;
   currentUserId?: string;
+  messagesInHeader?: boolean;
 }) => {
   const { t, locale } = useLocale();
   const presence = useRoomPresence(currentUserId);
@@ -47,6 +50,11 @@ export const RoomTile = ({
             >
               {known ? `${online}/${item.members.length} ${t('onlineShort')}` : item.members.length}
             </Badge>
+            {messagesInHeader && (
+              <Badge icon="message" ariaLabel={`${t('messagesCount')}: ${item.messages.length}`}>
+                {item.messages.length}
+              </Badge>
+            )}
           </Row>
         )
       }
@@ -67,12 +75,26 @@ export const RoomTile = ({
       }
     >
       {children}
-      <Row>
-        <Icon name="message" size={16} />
+      {!messagesInHeader && (
+        <Row>
+          <Icon name="message" size={16} />
+          <Text size="sm" tone="muted">
+            {t('messagesCount')}: {item.messages.length}
+          </Text>
+        </Row>
+      )}
+      <Stack compact>
         <Text size="sm" tone="muted">
-          {t('messagesCount')}: {item.messages.length}
+          {t('latestMessage')}
         </Text>
-      </Row>
+        <div className={s.messagePreview}>
+          <Text size="sm">
+            {item.messages.length
+              ? sentencePreview(item.messages.at(-1) ?? '', locale, 1)
+              : t('emptyChat')}
+          </Text>
+        </div>
+      </Stack>
     </ResourceCard>
   );
 };

@@ -3,6 +3,12 @@
   display: flex;
   align-items: center;
 }
+.messagePreview {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
 
 .roomWorkspace {
   display: grid;

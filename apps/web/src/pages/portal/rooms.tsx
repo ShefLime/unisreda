@@ -65,6 +65,7 @@ export const RoomCatalog = ({ ctx }: { ctx: IPortalContext }) => {
             <RoomTile
               key={row.id}
               item={row}
+              messagesInHeader={ctx.role === 'student'}
               currentUserId={ctx.identity.userId}
               onOpen={() => ctx.go('room', row.id, row.courseId)}
               openLabel={`${t(ctx.role === 'teacher' ? 'observe' : 'openRoom')}: ${roomTitle(row, locale)} · ${row.language}`}

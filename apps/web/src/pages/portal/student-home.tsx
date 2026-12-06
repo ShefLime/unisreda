@@ -102,6 +102,7 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
             <RoomTile
               key={row.id}
               item={row}
+              messagesInHeader
               currentUserId={ctx.identity.userId}
               onOpen={() => ctx.go('room', row.id, row.courseId)}
             />

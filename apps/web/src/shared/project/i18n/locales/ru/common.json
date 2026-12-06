@@ -692,5 +692,6 @@
   "deadlineTomorrow": "Завтра",
   "deadlineSoon": "Осталось 2 дня",
   "lastOpened": "Последнее открытие",
-  "lessonDate": "Дата занятия"
+  "lessonDate": "Дата занятия",
+  "latestMessage": "Последнее сообщение"
 }
