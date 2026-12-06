@@ -77,6 +77,8 @@ export default tseslint.config(
               'variant',
               'forceColorScheme',
               'size',
+              'titleSize',
+              'descriptionSize',
               'icon',
               'leadingIcon',
               'trailingIcon',
