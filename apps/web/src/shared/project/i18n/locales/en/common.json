@@ -648,7 +648,17 @@
   "artworkQuestion": "Question",
   "artworkArgument": "Argument",
   "artworkConclusion": "Conclusion",
-  "artworkConversation": "Shall we discuss?",
-  "artworkResponse": "Let’s compare.",
-  "prepareReinforcement": "Prepare practice"
+  "prepareReinforcement": "Prepare practice",
+  "artworkText": "Text",
+  "artworkContext": "Context",
+  "artworkEvidence": "Evidence",
+  "artworkReasons": "Reasons",
+  "artworkSuggest": "I suggest…",
+  "artworkBecause": "Because…",
+  "artworkUnderstand": "I see your point.",
+  "artworkWhatIf": "What if…?",
+  "artworkAgreement": "Agreed.",
+  "artworkAgree": "Agree",
+  "artworkRecord": "Record",
+  "artworkFollowUp": "Follow up"
 }

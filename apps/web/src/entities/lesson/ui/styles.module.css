@@ -1,0 +1,45 @@
+.artwork {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+}
+.artwork text {
+  stroke: none;
+  fill: currentColor;
+  font-family: inherit;
+  font-weight: 650;
+}
+.formula {
+  font-size: 34px;
+}
+.formulaDetail {
+  font-size: 25px;
+}
+.label {
+  font-size: 26px;
+}
+.phrase {
+  font-size: 24px;
+}
+.guide {
+  opacity: 0.3;
+}
+.axis {
+  opacity: 0.65;
+}
+.curve {
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.paper {
+  fill: var(--unis-color-surface);
+  stroke: var(--unis-color-border);
+}
+.point {
+  fill: currentColor;
+  stroke: var(--unis-color-surface);
+}

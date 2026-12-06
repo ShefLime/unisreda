@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { createId, localText, readText } from '@/shared/lib/data';
-import { DateField, SubjectArtwork, useCoverCopy, useLocale } from '@/shared/project';
+import { DateField, useCoverCopy, useLocale } from '@/shared/project';
 import {
   Button,
   CoverEditor,
@@ -15,6 +15,7 @@ import {
   TextInput,
   FormActions,
 } from '@/shared/ui';
+import { LessonArtwork } from './artwork';
 import type { ILesson } from '../data/types';
 export const LessonEditor = ({
   initial,
@@ -94,7 +95,7 @@ export const LessonEditor = ({
         onChange={setCoverImage}
         onPendingChange={setCoverPending}
         copy={coverCopy}
-        fallback={<SubjectArtwork courseId={courseId} title={title} />}
+        fallback={<LessonArtwork title={title} />}
       />
       <Textarea label={t('goals')} value={goals} onChange={setGoals} required />
       <Textarea label={t('plan')} value={plan} onChange={setPlan} required />

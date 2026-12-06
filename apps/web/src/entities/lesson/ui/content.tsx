@@ -1,6 +1,7 @@
 import { readText } from '@/shared/lib/data';
-import { SubjectArtwork, useLocale } from '@/shared/project';
+import { useLocale } from '@/shared/project';
 import { Card, ContentSection, Heading, Stack, Text } from '@/shared/ui';
+import { LessonArtwork } from './artwork';
 import type { ILesson } from '../data/types';
 export const LessonContent = ({ row }: { row: ILesson }) => {
   const { t, locale } = useLocale();
@@ -13,11 +14,7 @@ export const LessonContent = ({ row }: { row: ILesson }) => {
   return (
     <Card>
       <Stack>
-        <SubjectArtwork
-          courseId={row.courseId}
-          title={readText(row.title, locale)}
-          image={row.coverImage}
-        />
+        <LessonArtwork title={readText(row.title, locale)} image={row.coverImage} />
         <Heading level={2} size="sm">
           {t('goals')}
         </Heading>

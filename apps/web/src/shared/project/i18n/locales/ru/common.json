@@ -648,7 +648,17 @@
   "artworkQuestion": "Вопрос",
   "artworkArgument": "Аргумент",
   "artworkConclusion": "Вывод",
-  "artworkConversation": "Shall we discuss?",
-  "artworkResponse": "Let’s compare.",
-  "prepareReinforcement": "Подготовить практику"
+  "prepareReinforcement": "Подготовить практику",
+  "artworkText": "Текст",
+  "artworkContext": "Контекст",
+  "artworkEvidence": "Факты",
+  "artworkReasons": "Основания",
+  "artworkSuggest": "I suggest…",
+  "artworkBecause": "Because…",
+  "artworkUnderstand": "I see your point.",
+  "artworkWhatIf": "What if…?",
+  "artworkAgreement": "Agreed.",
+  "artworkAgree": "Agree",
+  "artworkRecord": "Record",
+  "artworkFollowUp": "Follow up"
 }

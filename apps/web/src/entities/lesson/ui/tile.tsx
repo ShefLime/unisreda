@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react';
 import { readText } from '@/shared/lib/data';
-import { SubjectArtwork, useLocale } from '@/shared/project';
+import { useLocale } from '@/shared/project';
 import { IconButton, ResourceCard } from '@/shared/ui';
+import { LessonArtwork } from './artwork';
 import type { ILesson } from '../data/types';
 export const LessonTile = ({
   item,
@@ -27,13 +28,7 @@ export const LessonTile = ({
     <ResourceCard
       onOpen={actions ? undefined : onOpen}
       title={readText(item.title, locale)}
-      visual={
-        <SubjectArtwork
-          courseId={item.courseId}
-          title={readText(item.title, locale)}
-          image={item.coverImage}
-        />
-      }
+      visual={<LessonArtwork title={readText(item.title, locale)} image={item.coverImage} />}
       meta={meta}
       kind={context}
       footer={footer ?? children}
