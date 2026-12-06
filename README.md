@@ -18,7 +18,7 @@ The application is available at http://localhost:5197.
 Docker Compose runs a prebuilt image without Node.js on the receiving machine:
 
 ```powershell
-docker load --input unisreda-release-1.tar
+docker load --input unisreda-release-2.tar
 docker compose up -d --no-build
 ```
 
@@ -34,7 +34,7 @@ pnpm install --frozen-lockfile
 pnpm build
 docker compose build
 docker compose up -d --no-build
-docker image save --output unisreda-release-1.tar unisreda:release-1
+docker image save --output unisreda-release-2.tar unisreda:release-2
 ```
 
 The Docker build context contains only `apps/web/dist` and the server configuration;

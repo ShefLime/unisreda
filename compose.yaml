@@ -1,6 +1,6 @@
 services:
   web:
-    image: unisreda:release-1
+    image: unisreda:release-2
     build:
       context: .
     ports:
