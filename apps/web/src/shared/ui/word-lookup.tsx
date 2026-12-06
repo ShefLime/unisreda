@@ -29,7 +29,7 @@ const LookupWord = ({
       withinPortal
       trapFocus
       returnFocus
-      transitionProps={{ duration: 0 }}
+      transitionProps={{ duration: 0, exitDuration: 0 }}
     >
       <Popover.Target>
         <UnstyledButton
