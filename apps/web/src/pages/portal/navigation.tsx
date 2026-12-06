@@ -4,7 +4,7 @@ import { courseSection, courseSections } from './course-navigation';
 import type { IPortalContext } from './types';
 import { useMediaQuery } from '@/shared/lib/browser';
 import { useLocale } from '@/shared/project';
-import { Button, NavigationDrawer } from '@/shared/ui';
+import { Button, IconButton, NavigationDrawer } from '@/shared/ui';
 import { readText } from '@/shared/lib/data';
 import s from './styles.module.css';
 import { PortalBrand } from './brand';
@@ -119,15 +119,12 @@ export const PortalNavigation = ({
       </div>
       {content}
       <div className={s.sidebarFooter}>
-        <Button
+        <IconButton
           id={navigationIds.collapse}
-          tone="quiet"
-          leadingIcon="chevron-left"
-          fullWidth
+          icon="chevron-left"
+          label={t('hideMenu')}
           onClick={onHide}
-        >
-          {t('hideMenu')}
-        </Button>
+        />
         {tools}
       </div>
     </aside>
