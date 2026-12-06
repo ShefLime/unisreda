@@ -1,6 +1,7 @@
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
+import { LanguageMarker, useLocale } from '@/shared/project';
 import { Badge, IconButton, Progress, ResourceCard, Row, Text } from '@/shared/ui';
+import { ParticipantResult } from './result-badge';
 import type { IParticipant } from '../data/types';
 
 export const ParticipantTile = ({
@@ -19,11 +20,11 @@ export const ParticipantTile = ({
       title={name}
       titleAction={onOpen}
       onOpen={onOpen}
-      meta={<Badge>{row.language}</Badge>}
+      meta={<LanguageMarker code={row.language} />}
       footer={
         <Row>
           <Text size="sm">{readText(row.region, locale)}</Text>
-          <Badge tone={row.active ? 'positive' : 'neutral'}>
+          <Badge dot tone={row.active ? 'positive' : 'neutral'}>
             {t(row.active ? 'active' : 'inactive')}
           </Badge>
         </Row>
@@ -34,7 +35,7 @@ export const ParticipantTile = ({
     >
       <Row justify="between">
         <Text>{t('averageResult')}</Text>
-        <Text strong>{progress === undefined ? t('insufficientData') : `${progress}%`}</Text>
+        <ParticipantResult value={progress} />
       </Row>
       {progress !== undefined && (
         <Progress value={progress} label={`${t('averageResult')}: ${name}`} />

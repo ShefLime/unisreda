@@ -6,3 +6,5 @@ export type { IParticipantFilters } from './model/filter';
 export { ParticipantProfile } from './ui/profile';
 
 export { ParticipantTile } from './ui/tile';
+
+export { ParticipantResult } from './ui/result-badge';

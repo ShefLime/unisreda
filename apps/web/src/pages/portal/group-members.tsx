@@ -1,8 +1,8 @@
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
-import { ParticipantTile } from '@/entities/participant';
+import { LanguageMarker, useLocale } from '@/shared/project';
+import { ParticipantResult, ParticipantTile } from '@/entities/participant';
 import type { IParticipant } from '@/entities/participant';
-import { ResponsiveList, Card, IconButton, Grid, Table, TextAction } from '@/shared/ui';
+import { ResponsiveList, Badge, Card, IconButton, Grid, Table, TextAction } from '@/shared/ui';
 
 export const GroupMembers = ({
   rows,
@@ -46,9 +46,11 @@ export const GroupMembers = ({
                 {readText(row.name, locale)}
               </TextAction>,
               readText(row.region, locale),
-              row.language,
-              progress[row.id] === undefined ? t('insufficientData') : `${progress[row.id]}%`,
-              t(row.active ? 'active' : 'inactive'),
+              <LanguageMarker key={row.id} code={row.language} />,
+              <ParticipantResult key={row.id} value={progress[row.id]} />,
+              <Badge key={row.id} dot tone={row.active ? 'positive' : 'neutral'}>
+                {t(row.active ? 'active' : 'inactive')}
+              </Badge>,
               <IconButton
                 key={row.id}
                 icon="chevron"
