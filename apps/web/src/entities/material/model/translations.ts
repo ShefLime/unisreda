@@ -1,5 +1,6 @@
 import { readText } from '@/shared/lib/data';
 import type { IMaterial, IMaterialTranslation } from '../data/types';
+export const materialTranslationLanguages = ['EN', 'FR', 'CN', 'RU'];
 export const materialTranslations = (row: IMaterial): IMaterialTranslation[] =>
   row.translations ?? [
     {
