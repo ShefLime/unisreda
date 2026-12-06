@@ -1783,3 +1783,35 @@
   background: var(--ui-color-warning-soft);
   color: var(--ui-color-warning);
 }
+
+.messageStream {
+  background: transparent;
+  border-radius: 0;
+  padding: var(--ui-space-3) 0;
+}
+.messageStream.messageOwn {
+  margin-inline-start: 0;
+  background: transparent;
+}
+.messageStream .avatar {
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  font-size: var(--ui-type-caption);
+}
+.messageStream .messageAuthor {
+  font-size: var(--ui-type-body);
+}
+.composerIntegrated {
+  padding: var(--ui-space-3);
+  border-radius: var(--ui-radius);
+  background: var(--ui-color-background);
+}
+@media (max-width: 480px) {
+  .messageStream {
+    gap: var(--ui-space-2);
+  }
+  .messageStream .avatar {
+    inline-size: 1.75rem;
+    block-size: 1.75rem;
+  }
+}

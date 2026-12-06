@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import type { ReactNode } from 'react';
+import s from './styles.module.css';
 import { useLocale } from '@/shared/project';
 import {
   Card,
@@ -17,6 +19,7 @@ export const RoomChat = ({
   readOnly,
   onSend,
   onTranslate,
+  header,
 }: {
   messages: string[];
   author: string;
@@ -24,6 +27,7 @@ export const RoomChat = ({
   readOnly: boolean;
   onSend: (message: string) => Promise<boolean>;
   onTranslate: (message: string) => void;
+  header: ReactNode;
 }) => {
   const { t } = useLocale();
   const [message, setMessage] = useState('');
@@ -46,13 +50,15 @@ export const RoomChat = ({
     }
   };
   return (
-    <Card>
+    <Card className={s.chatPanel}>
+      {header}
       <ContentSection title={t('chat')}>
         <ScrollRegion vertical label={t('chat')} scrollToEndKey={rows.length}>
           <Stack compact>
             {!rows.length && <EmptyState title={t('emptyChat')} description={t('emptyChatHint')} />}
             {rows.map((row, index) => (
               <MessageRow
+                variant="stream"
                 key={index}
                 author={row.name}
                 own={row.name === author}
@@ -71,6 +77,7 @@ export const RoomChat = ({
         </ScrollRegion>
         {!readOnly && (
           <MessageComposer
+            variant="integrated"
             label={t('message')}
             placeholder={t(
               language === 'FR'

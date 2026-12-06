@@ -150,7 +150,6 @@ export const RoomView = ({ ctx }: { ctx: IPortalContext }) => {
               .filter((item) => row.members.includes(item.id))
               .map((item) => (
                 <PersonIdentity
-                  surface
                   key={item.id}
                   name={readText(item.name, locale)}
                   detail={readText(item.region, locale)}
@@ -160,7 +159,6 @@ export const RoomView = ({ ctx }: { ctx: IPortalContext }) => {
               ))}
             {!row.members.includes(ctx.identity.userId) && (
               <PersonIdentity
-                surface
                 name={
                   ctx.role === 'teacher'
                     ? t('teacher')

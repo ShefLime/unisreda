@@ -7,13 +7,21 @@ export const MessageRow = ({
   action,
   author,
   own = false,
+  variant = 'bubble',
 }: {
   children: ReactNode;
   action?: ReactNode;
   author: string;
   own?: boolean;
+  variant?: 'bubble' | 'stream';
 }) => (
-  <div className={[s.messageRow, own ? s.messageOwn : ''].join(' ')}>
+  <div
+    className={[
+      s.messageRow,
+      own ? s.messageOwn : '',
+      variant === 'stream' ? s.messageStream : '',
+    ].join(' ')}
+  >
     <Avatar name={author} />
     <div className={s.messageContent}>
       <span className={s.messageAuthor}>{author}</span>

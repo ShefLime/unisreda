@@ -3,3 +3,41 @@
   display: flex;
   align-items: center;
 }
+
+.roomWorkspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 21rem);
+  gap: var(--unis-space-lg);
+  align-items: start;
+}
+.roomMain,
+.roomAside {
+  min-inline-size: 0;
+}
+.roomTopic {
+  background: color-mix(in srgb, var(--unis-color-accent-soft) 40%, var(--unis-color-surface));
+  padding: var(--unis-space-lg);
+  border-radius: var(--unis-radius);
+  margin-block-end: var(--unis-space-lg);
+}
+.topicTitle {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.chatPanel {
+  padding: var(--unis-space-md);
+}
+@media (max-width: 1200px) {
+  .roomWorkspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .roomTopic {
+    padding: var(--unis-space-md);
+  }
+  .topicTitle {
+    font-size: 1.25rem;
+  }
+}

@@ -10,6 +10,7 @@ export const MessageComposer = ({
   onSend,
   sendLabel,
   busy = false,
+  variant = 'default',
 }: {
   label: string;
   placeholder: string;
@@ -18,8 +19,11 @@ export const MessageComposer = ({
   onSend: () => void;
   sendLabel: string;
   busy?: boolean;
+  variant?: 'default' | 'integrated';
 }) => (
-  <div className={s.messageComposer}>
+  <div
+    className={[s.messageComposer, variant === 'integrated' ? s.composerIntegrated : ''].join(' ')}
+  >
     <Textarea
       label={label}
       placeholder={placeholder}

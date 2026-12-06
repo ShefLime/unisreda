@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { Button, Card, Dialog, Heading, IconButton, Row, Stack, Text, Textarea } from '@/shared/ui';
+import { Button, Dialog, Heading, IconButton, Row, Stack, Text, Textarea } from '@/shared/ui';
+import s from './styles.module.css';
 import type { IRoom } from '../data/types';
 export const RoomTopic = ({
   row,
@@ -26,13 +27,13 @@ export const RoomTopic = ({
   };
   return (
     <>
-      <Card>
+      <div className={s.roomTopic}>
         <Row justify="between" wrap={false}>
           <Stack compact>
             <Text size="sm" tone="muted">
               {t('roomTopic')}
             </Text>
-            <Heading level={2} size="md">
+            <Heading level={2} size="md" className={s.topicTitle}>
               {readText(row.topic, locale)}
             </Heading>
           </Stack>
@@ -47,7 +48,7 @@ export const RoomTopic = ({
             />
           )}
         </Row>
-      </Card>
+      </div>
       <Dialog
         opened={opened}
         title={t('assignTopic')}
