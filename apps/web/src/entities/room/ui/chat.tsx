@@ -1,13 +1,12 @@
 import { useState } from 'react';
 import type { ReactNode } from 'react';
 import s from './styles.module.css';
+import { RoomMessage } from './message';
 import { useLocale } from '@/shared/project';
 import {
   Card,
   ContentSection,
   EmptyState,
-  IconButton,
-  MessageRow,
   MessageComposer,
   Stack,
   ScrollRegion,
@@ -18,7 +17,6 @@ export const RoomChat = ({
   language,
   readOnly,
   onSend,
-  onTranslate,
   header,
 }: {
   messages: string[];
@@ -26,20 +24,11 @@ export const RoomChat = ({
   language: string;
   readOnly: boolean;
   onSend: (message: string) => Promise<boolean>;
-  onTranslate: (message: string) => void;
   header: ReactNode;
 }) => {
   const { t } = useLocale();
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
-  const rows = messages.map((raw) => {
-    const split = raw.indexOf(':');
-    return {
-      raw,
-      name: split > 0 && split < 80 ? raw.slice(0, split) : t('participant'),
-      body: split > 0 && split < 80 ? raw.slice(split + 1).trimStart() : raw,
-    };
-  });
   const send = async () => {
     if (!message.trim() || readOnly || busy) return;
     setBusy(true);
@@ -53,25 +42,13 @@ export const RoomChat = ({
     <Card className={s.chatPanel}>
       {header}
       <ContentSection title={t('chat')}>
-        <ScrollRegion vertical label={t('chat')} scrollToEndKey={rows.length}>
+        <ScrollRegion vertical label={t('chat')} scrollToEndKey={messages.length}>
           <Stack compact>
-            {!rows.length && <EmptyState title={t('emptyChat')} description={t('emptyChatHint')} />}
-            {rows.map((row, index) => (
-              <MessageRow
-                variant="stream"
-                key={index}
-                author={row.name}
-                own={row.name === author}
-                action={
-                  <IconButton
-                    icon="translate"
-                    label={t('translateMessage')}
-                    onClick={() => onTranslate(row.raw)}
-                  />
-                }
-              >
-                {row.body}
-              </MessageRow>
+            {!messages.length && (
+              <EmptyState title={t('emptyChat')} description={t('emptyChatHint')} />
+            )}
+            {messages.map((message, index) => (
+              <RoomMessage key={index} message={message} author={author} language={language} />
             ))}
           </Stack>
         </ScrollRegion>

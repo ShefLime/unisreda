@@ -8,12 +8,14 @@ export const MessageRow = ({
   author,
   own = false,
   variant = 'bubble',
+  translation,
 }: {
   children: ReactNode;
   action?: ReactNode;
   author: string;
   own?: boolean;
   variant?: 'bubble' | 'stream';
+  translation?: ReactNode;
 }) => (
   <div
     className={[
@@ -24,8 +26,11 @@ export const MessageRow = ({
   >
     <Avatar name={author} />
     <div className={s.messageContent}>
-      <span className={s.messageAuthor}>{author}</span>
-      <Text>{children}</Text>
+      <div className={s.messageBody}>
+        <span className={s.messageAuthor}>{author}</span>
+        <Text>{children}</Text>
+      </div>
+      {translation}
       {action && <div className={s.messageAction}>{action}</div>}
     </div>
   </div>

@@ -4,7 +4,6 @@ import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
 import { Badge, Button, Card, ContentSection, Grid, Row, Stack, Text } from '@/shared/ui';
 import type { IRoom } from '../data/types';
-import { MessageTranslation } from './message-translation';
 import { RoomChat } from './chat';
 import { RoomTopic } from './topic';
 import { RoomTools } from './tools';
@@ -28,7 +27,6 @@ export const RoomConversation = ({
 }) => {
   const { t, locale } = useLocale();
   const [observer, setObserver] = useState(teacher);
-  const [selected, setSelected] = useState('');
   return (
     <Stack>
       {teacher && (
@@ -52,7 +50,6 @@ export const RoomConversation = ({
               author={author}
               language={row.language}
               readOnly={teacher && observer}
-              onTranslate={setSelected}
               onSend={(body) => onSave({ ...row, messages: [...row.messages, body] })}
             />
             <Grid columns={2} align="start">
@@ -79,7 +76,6 @@ export const RoomConversation = ({
           </Stack>
         </div>
       </div>
-      <MessageTranslation message={selected} onClose={() => setSelected('')} />
     </Stack>
   );
 };

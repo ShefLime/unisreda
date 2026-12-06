@@ -41,3 +41,17 @@
     font-size: 1.25rem;
   }
 }
+
+.messageTranslation {
+  margin-block-start: var(--unis-space-sm);
+  padding: var(--unis-space-sm) var(--unis-space-md) var(--unis-space-md);
+  border: 1px solid var(--unis-color-border);
+  border-radius: var(--unis-radius);
+  background: var(--unis-color-background);
+}
+.translationHeading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--unis-space-sm);
+  align-items: center;
+}

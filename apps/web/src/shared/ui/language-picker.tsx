@@ -1,26 +1,41 @@
 import { Menu } from '@mantine/core';
 import { Button } from './button';
 import { Icon } from './icon';
+import type { TIconName } from './icon';
 import s from './styles.module.css';
 export const LanguagePicker = ({
   label,
   value,
   options,
   onChange,
+  iconOnly = false,
+  icon = 'globe',
 }: {
   label: string;
   value: string;
   options: { value: string; label: string }[];
   onChange: (value: string) => void;
+  iconOnly?: boolean;
+  icon?: TIconName;
 }) => (
   <Menu position="bottom-start" withinPortal>
     <Menu.Target>
       <Button
-        tone="secondary"
-        leadingIcon="globe"
-        ariaLabel={`${label}: ${options.find((item) => item.value === value)?.label ?? value}`}
+        tone={iconOnly ? 'quiet' : 'secondary'}
+        square={iconOnly}
+        {...(iconOnly ? {} : { leadingIcon: icon })}
+        tooltip={iconOnly ? label : undefined}
+        ariaLabel={
+          iconOnly
+            ? label
+            : `${label}: ${options.find((item) => item.value === value)?.label ?? value}`
+        }
       >
-        {options.find((item) => item.value === value)?.label ?? value}
+        {iconOnly ? (
+          <Icon name={icon} />
+        ) : (
+          (options.find((item) => item.value === value)?.label ?? value)
+        )}
       </Button>
     </Menu.Target>
     <Menu.Dropdown className={s.dropdown}>

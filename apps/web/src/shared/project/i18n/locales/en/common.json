@@ -660,5 +660,8 @@
   "artworkAgreement": "Agreed.",
   "artworkAgree": "Agree",
   "artworkRecord": "Record",
-  "artworkFollowUp": "Follow up"
+  "artworkFollowUp": "Follow up",
+  "translationExample": "Example translation",
+  "hideTranslation": "Hide translation",
+  "messageTranslationUnavailable": "No translation is available for this message yet. It will be available when the translation service is connected."
 }

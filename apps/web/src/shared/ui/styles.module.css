@@ -1257,6 +1257,8 @@
   flex: 1;
   min-inline-size: 0;
   min-block-size: var(--ui-control-size);
+}
+.messageBody {
   padding-inline-end: calc(var(--ui-control-size) + var(--ui-space-2));
 }
 .messageAuthor {

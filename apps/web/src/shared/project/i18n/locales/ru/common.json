@@ -660,5 +660,8 @@
   "artworkAgreement": "Agreed.",
   "artworkAgree": "Agree",
   "artworkRecord": "Record",
-  "artworkFollowUp": "Follow up"
+  "artworkFollowUp": "Follow up",
+  "translationExample": "Пример перевода",
+  "hideTranslation": "Скрыть перевод",
+  "messageTranslationUnavailable": "Для этого сообщения пока нет перевода. Он станет доступен после подключения сервиса."
 }

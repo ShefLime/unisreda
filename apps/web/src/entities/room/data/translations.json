@@ -23,5 +23,50 @@
     "RU": "Александр: Нужно записать основания и оставшиеся вопросы.",
     "EN": "Alexander: We should record our reasons and the remaining questions.",
     "FR": "Alexander : Notons nos raisons et les questions ouvertes."
+  },
+  "Мария: Предлагаю назвать спорное положение.": {
+    "RU": "Мария: Предлагаю назвать спорное положение.",
+    "EN": "Maria: I suggest identifying the disputed provision.",
+    "FR": "Maria : Je propose d’identifier la disposition contestée."
+  },
+  "Александр: Затем проверим связанный текст и контекст.": {
+    "RU": "Александр: Затем проверим связанный текст и контекст.",
+    "EN": "Alexander: Then let’s examine the related text and context.",
+    "FR": "Alexander : Examinons ensuite le texte associé et le contexte."
+  },
+  "Даниил: Отдельно запишем неизвестные факты.": {
+    "RU": "Даниил: Отдельно запишем неизвестные факты.",
+    "EN": "Daniil: Let’s list the facts we do not know separately.",
+    "FR": "Daniil : Notons séparément les faits que nous ne connaissons pas."
+  },
+  "Анна: Нужно объяснить, почему выбрана эта трактовка.": {
+    "RU": "Анна: Нужно объяснить, почему выбрана эта трактовка.",
+    "EN": "Anna: We need to explain why we chose this interpretation.",
+    "FR": "Anna : Nous devons expliquer pourquoi nous avons retenu cette interprétation."
+  },
+  "Виктория: Можем уточнить главный вопрос?": {
+    "RU": "Виктория: Можем уточнить главный вопрос?",
+    "EN": "Viktoria: Could we clarify the main question?",
+    "FR": "Viktoria : Pouvons-nous préciser la question principale ?"
+  },
+  "Мария: Сравним два предложения, прежде чем принять решение.": {
+    "RU": "Мария: Сравним два предложения, прежде чем принять решение.",
+    "EN": "Maria: Let’s compare the two proposals before deciding.",
+    "FR": "Maria : Comparons les deux propositions avant de décider."
+  },
+  "Александр: Запишем основания нашего выбора и открытые вопросы.": {
+    "RU": "Александр: Запишем основания нашего выбора и открытые вопросы.",
+    "EN": "Alexander: Let’s record the reasons for our choice and the open questions.",
+    "FR": "Alexander : Notons les raisons de notre choix et les points ouverts."
+  },
+  "Александр: Давайте сравним два варианта из материала.": {
+    "RU": "Александр: Давайте сравним два варианта из материала.",
+    "EN": "Alexander: Let us compare two options from the material.",
+    "FR": "Alexander : Comparons deux options du document."
+  },
+  "Виктория: Нужно записать причину нашего выбора.": {
+    "RU": "Виктория: Нужно записать причину нашего выбора.",
+    "EN": "Viktoria: We should record the reason for our choice.",
+    "FR": "Viktoria : Nous devrions noter la raison de notre choix."
   }
 }
