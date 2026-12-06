@@ -45,7 +45,6 @@ export const RoomMessage = ({
             <div className={s.translationHeading}>
               <Text size="sm" tone="muted">
                 {targetLabel}
-                {translated ? ` · ${t('translationExample')}` : ''}
               </Text>
               <IconButton icon="close" label={t('hideTranslation')} onClick={() => setTarget('')} />
             </div>
