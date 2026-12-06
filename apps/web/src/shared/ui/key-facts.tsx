@@ -1,0 +1,30 @@
+import type { ReactNode } from 'react';
+import type { TIconName } from './icon';
+import { Icon } from './icon';
+import s from './styles.module.css';
+
+export interface IKeyFact {
+  label: string;
+  value: ReactNode;
+  icon?: TIconName;
+  tone?: 'neutral' | 'accent' | 'positive' | 'warning';
+}
+export const KeyFacts = ({
+  items,
+  compact = false,
+}: {
+  items: readonly IKeyFact[];
+  compact?: boolean;
+}) => (
+  <dl className={[s.keyFacts, compact ? s.keyFactsCompact : ''].join(' ')}>
+    {items.map((item) => (
+      <div key={item.label} data-tone={item.tone ?? 'accent'}>
+        <dt>
+          {item.icon && <Icon name={item.icon} size={18} />}
+          {item.label}
+        </dt>
+        <dd>{item.value}</dd>
+      </div>
+    ))}
+  </dl>
+);

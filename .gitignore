@@ -1,5 +1,15 @@
 node_modules/
 dist/
+coverage/
+.runtime/
 .env
 .env.*
+!.env.example
+*.local
 *.log
+playwright-report/
+test-results/
+*.tsbuildinfo
+.DS_Store
+/ai_rules/
+/apps/web/eslint.local.mjs

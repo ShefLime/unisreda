@@ -1,0 +1,46 @@
+[
+  {
+    "id": "goal-initial",
+    "studentId": "student-demo",
+    "courseId": "law",
+    "title": {
+      "ru": "Повторить толкование договоров",
+      "en": "Review treaty interpretation"
+    },
+    "day": "2026-11-30",
+    "done": false
+  },
+  {
+    "id": "goal-math-week",
+    "studentId": "student-demo",
+    "courseId": "math",
+    "title": {
+      "ru": "Проверить цепное правило на трёх примерах",
+      "en": "Check the chain rule on three examples"
+    },
+    "day": "2026-12-01",
+    "done": false
+  },
+  {
+    "id": "goal-english-week",
+    "studentId": "student-demo",
+    "courseId": "english",
+    "title": {
+      "ru": "Подготовить две формулировки компромисса",
+      "en": "Prepare two compromise proposals"
+    },
+    "day": "2026-12-02",
+    "done": false
+  },
+  {
+    "id": "goal-law-week",
+    "studentId": "student-demo",
+    "courseId": "law",
+    "title": {
+      "ru": "Исправить разбор срока уведомления",
+      "en": "Revise the notice-period analysis"
+    },
+    "day": "2026-12-03",
+    "done": false
+  }
+]

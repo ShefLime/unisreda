@@ -1,0 +1,48 @@
+:root {
+  --ui-sticky-offset: 0rem;
+  --unis-font-body: var(--ui-font-body);
+  --unis-color-accent: var(--ui-color-accent);
+  --unis-color-accent-soft: var(--ui-color-accent-soft);
+  --unis-color-assistance: var(--ui-color-assistance);
+  --unis-sidebar-background: var(--ui-color-navigation-background);
+  --unis-sidebar-muted: var(--ui-color-navigation-muted);
+  --unis-workspace-background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      color-mix(in srgb, var(--unis-color-accent) 9%, transparent),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 0% 100%,
+      color-mix(in srgb, var(--unis-color-accent) 5%, transparent),
+      transparent 60%
+    );
+  --unis-color-background: var(--ui-color-background);
+  --unis-color-surface: var(--ui-color-surface);
+  --unis-color-text: var(--ui-color-text);
+  --unis-color-muted: var(--ui-color-muted);
+  --unis-color-border: var(--ui-color-border);
+  --unis-color-positive: var(--ui-color-positive);
+  --unis-color-positive-soft: var(--ui-color-positive-soft);
+  --unis-color-warning: var(--ui-color-warning);
+  --unis-color-warning-soft: var(--ui-color-warning-soft);
+  --unis-color-danger: var(--ui-color-danger);
+  --unis-color-danger-soft: var(--ui-color-danger-soft);
+  --unis-space-xs: var(--ui-space-1);
+  --unis-space-sm: var(--ui-space-2);
+  --unis-space-md: var(--ui-space-4);
+  --unis-space-lg: var(--ui-space-6);
+  --unis-space-xl: var(--ui-space-8);
+  --unis-space-2xl: 3rem;
+  --unis-radius: var(--ui-radius);
+  --unis-radius-lg: calc(var(--ui-radius) * 1.5);
+  --unis-type-display: clamp(2rem, 4vw, 3rem);
+  --unis-letter-spacing-display: -0.045em;
+  --unis-shadow-card: 0 6px 24px rgb(30 36 55 / 4%);
+}
+
+@media (max-width: 760px) {
+  :root {
+    --ui-sticky-offset: 4rem;
+  }
+}

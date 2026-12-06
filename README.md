@@ -1,50 +1,89 @@
-# УниСреда — интерактивный прототип
+# Unisreda
 
-Выбранное направление: **2. Рабочий кампус**. Основание — спецификация v3 от 20.09.2026, исходные документы сохранены в `specification/`.
+Learning portal frontend with student and teacher workspaces. The demo supports RU/EN and light/dark appearance. The workspace entry page is available at `/`.
 
-## Открыть
+## Setup
 
-Готовый автономный файл: **УниСреда_прототип.html**. Открывается в современном браузере без установки и без подключения к интернету. Все ресурсы включены в файл. Данные сохраняются в браузере; разные браузеры и адреса имеют отдельные демонстрационные сессии.
-
-Локальный адрес запущенной разработки: **http://127.0.0.1:4173/**.
-
-## Что включено
-
-- Стартовый экран с ролями «Преподаватель» и «Студент».
-- Все 45 экранов S01–S23 и T01–T22. Разделы доступны через боковую навигацию и пространство курса. Полная карта — кнопка «Демо-данные» в верхней панели на десктопе.
-- Материалы и версии, обработка и ошибка индексации, независимые доступы студентам и Course AI, публикация и переводы.
-- Конструкторы занятий и практики с проверкой перед публикацией.
-- Шесть форматов практики, тьютор, микроцели, прогресс и карта тем.
-- Задание → личный черновик → сдача с AI Passport → очередь → AI Review → решение преподавателя → результат у студента.
-- Смешанные группы, профили студентов, аналитика, региональные выборки и переход к дотренировке.
-- Языковые комнаты: сообщения, выборочный перевод, глоссарий, демо-аудио, общие заметки, наблюдение, вмешательство, завершение и summary.
-- Поиск, фильтры, уведомления, экспорт текстов / Passport / аналитики, адаптивная навигация.
-
-## Сценарий показа
-
-1. Войти преподавателем. На главной открыть «Загрузить материалы», добавить название и запустить демо-обработку. Включить доступы и опубликовать.
-2. Через профиль внизу слева вернуться к выбору роли. Войти студентом, открыть материалы курса — опубликованный материал появится в списке.
-3. Перейти в «Задания» → «Анализ выборки» → выполнить. Проверить AI-политику, ввести своё решение, перейти к сдаче, заполнить самооценку и отправить.
-4. Войти преподавателем → «Проверка», найти Александра Морозова, открыть работу и Passport, изменить комментарий/оценку, подтвердить и опубликовать либо вернуть на доработку.
-5. Войти студентом и открыть результат. Пройти квиз и посмотреть обновлённый прогресс.
-6. У преподавателя открыть аналитику → проблемную тему → дотренировку. Создать пакет, обязательно просмотреть глазами студента и опубликовать.
-7. Открыть комнату: отправить учебное сообщение, перевести только выбранное сообщение, изменить общие заметки. В роли преподавателя завершить сессию и показать итоги студенту.
-
-Для нового показа: «Демо-данные» → «Сбросить данные» → подтверждение. При мобильной ширине для смены роли откройте меню и нажмите профиль.
-
-## Границы демонстрации
-
-Это локальный UX-прототип, а не подключённая университетская система. SSO, AI, обработка файлов, перевод, AI Review и аудио показаны сценариями с явными демо-подписями. Нет реального распознавания речи, RAG-сервера, многопользовательского соединения, LMS-интеграции и серверной авторизации. Имена, учебное наполнение и показатели синтетические. Даты для показа фиксированы. Все изменения происходят локально; внешняя публикация не выполнялась.
-
-Личный чат и заметки студента не отображаются в кабинете преподавателя. AI Passport содержит типы помощи и источники, но не полный личный чат. Права в прототипе демонстрируют интерфейсную логику; это не серверная защита доступа.
-
-## Разработка
-
-React + Vite, локальные SVG-иконки Lucide. Исходники разбиты по областям продукта в `src/`. Дизайн и допустимые отличия от растровых макетов описаны в `DESIGN.md`.
+Node.js 22.12–24 and pnpm 10.
 
 ```powershell
-npm install
-npm run dev -- --port 4173 --strictPort
-npm run build
-node scripts/build-offline.mjs
+pnpm install --frozen-lockfile
+pnpm dev
 ```
+
+The application is available at http://localhost:5197.
+
+## Portal demo
+
+Open http://localhost:5197/portal#/student/home/all/ or select a role on the startup page.
+Use the Unisreda sidebar logo to return to the entry page and choose a workspace. Workspace selection is not authentication.
+See the [Russian product overview and module guides](docs/overview.md).
+
+The portal includes course workspaces, material drafts and reviewed translations, lessons,
+assignments and teacher review, six practice formats, rooms, personal learning summaries,
+group filters and topic analytics. Demo records are stored locally in the browser.
+A denied or full browser store falls back to the current session only.
+
+Language-model responses, document processing, speech recognition, real-time collaboration,
+audio and server authorization are not connected. Assistance uses source-grounded local generators and rubric checklists. These are not semantic language-model responses.
+The optional university administration view is outside the current prototype scope.
+
+## UI kit preview
+
+Open http://localhost:5197/ui-kit to review the component catalog and sample course screen.
+See [UI kit](docs/ui-kit.md) for component states and visual references.
+
+## Verification
+
+```powershell
+pnpm verify
+pnpm --filter @unisreda/web exec playwright install chromium
+pnpm test:e2e
+```
+
+`verify` runs type checks, linting, translation validation, formatting checks and a production build.
+The startup e2e runs in headless Chromium on a separate server using port 5198.
+
+## Data integration
+
+`VITE_DATA_SOURCE` defaults to `mock`; `api` selects the API path.
+No remote collection adapters or endpoint URLs have been agreed or implemented.
+Selecting an unconfigured API produces an error rather than a silent mock fallback.
+Source selection can be overridden by domain and operation in application configuration.
+
+Operation adapters are typed and can be injected into the corresponding public components:
+
+| Domain / operation                         | Input                                                                    | Output                                                             |
+| ------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| assistant / reply                          | User, course, topic, activity, policy, progress, errors, allowed sources | Decision, answer, source quotes and versions                       |
+| lesson / generate-draft                    | Course, topic, duration, request, selected sources                       | Editable goals, plan, cases, questions and practice suggestion     |
+| practice / generate-quiz, generate-package | Topic, owner, visibility, policy, language, duration, sources            | New practice records and question identifiers                      |
+| submission / prepare-review                | Answer, assignment instructions, rubric, sources                         | Criterion checklist and editable feedback proposal; no final grade |
+
+Practice sessions retain question position, responses and the original exam start time.
+The attempt identifier is stable when completion is retried. Last learning activity stores
+one current target rather than a visit stream. Submission disclosure stores aggregate
+assistance counters and source references; private dialogue content is never copied into it.
+These records currently use the local collection adapter. A production server must validate
+all generated content, enforce ownership, deduplicate attempts and produce trusted disclosures.
+No endpoint paths or backend release compatibility are assumed.
+
+Before real integration, agree authentication and role access, course/topic identifiers,
+publication and translation approval, file storage, submission versioning, grades,
+practice timing and attempt limits, room synchronization, and private assistance data.
+All access checks and assessment restrictions must be enforced by the server.
+
+## Dependencies
+
+The root package.json contains workspace commands; apps/web/package.json lists application dependencies.
+Direct dependency versions are exact, and pnpm-lock.yaml records the complete dependency tree.
+
+## Releases
+
+Release workflow in `ShefLime/unisreda`: `ivatra/release_N` → pull request into `main`.
+Release numbering in this repository starts at release 1. A separate visual direction belongs
+to a subsequent release branch and must not be mixed into the current release.
+PR title: release N (backend release M) - <summary>.
+Without a backend release binding: release N (no backend release) - <summary>.
+
+Local fixtures include linked topics, published and draft content, question-level attempts and submission states. Fixture revisions upgrade only unchanged defaults, retain edited/custom records and preserve deletions from each known fixture version. Unchanged default course programs can be upgraded independently of an edited title or policy. Collection mutations are serialized during asynchronous initialization. This behavior is specific to the local adapter; it does not define server synchronization.

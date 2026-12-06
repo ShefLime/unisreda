@@ -1,0 +1,55 @@
+import { getWeakTopics } from '@/entities/learning';
+import { learningSnapshot } from './learning-metrics';
+import { readText } from '@/shared/lib/data';
+import { useLocale } from '@/shared/project';
+import { Button, ContentSection, Grid, ResourceCard, Text } from '@/shared/ui';
+import type { IPortalContext } from './types';
+const sessionFormats = [
+  { key: 'quickReview', kind: 'cards' },
+  { key: 'intensive', kind: 'task' },
+  { key: 'examPreparation', kind: 'exam' },
+];
+export const TutorSessions = ({ ctx }: { ctx: IPortalContext }) => {
+  const { t, label, locale } = useLocale();
+  const practices = ctx.data.practice.rows.filter((row) => row.published);
+  const weak = getWeakTopics(learningSnapshot(ctx), ctx.identity.userId);
+  return (
+    <ContentSection title={t('recommendedSession')}>
+      <Grid columns={3}>
+        {sessionFormats.map((session) => {
+          const practice =
+            weak.flatMap((topic) =>
+              practices.filter(
+                (row) =>
+                  row.courseId === topic.course.id &&
+                  (row.topicId ?? '') === topic.topic.id &&
+                  row.kind === session.kind,
+              ),
+            )[0] ?? practices.find((row) => row.kind === session.kind);
+          return practice ? (
+            <ResourceCard
+              key={session.key}
+              title={label(session.key)}
+              onOpen={() => ctx.go('practice-run', practice.id, practice.courseId)}
+              description={readText(practice.title, locale)}
+              footer={
+                <Text>
+                  {practice.minutes} {t('minutes')}
+                </Text>
+              }
+              actions={
+                <Button
+                  tone="secondary"
+                  trailingIcon="arrow"
+                  onClick={() => ctx.go('practice-run', practice.id, practice.courseId)}
+                >
+                  {t('startTraining')}
+                </Button>
+              }
+            />
+          ) : null;
+        })}
+      </Grid>
+    </ContentSection>
+  );
+};

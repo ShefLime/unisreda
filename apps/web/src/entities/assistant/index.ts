@@ -1,0 +1,11 @@
+export type { IAssistantEvent } from './data/types';
+export { allowsAssistance } from './model/policy';
+export { CourseConversation } from './ui/conversation';
+export { PolicySelect, PolicySummary } from './ui/policy';
+export { AssistantScope } from './ui/scope';
+export type { TAssistantScopeModel } from './ui/scope';
+export { AssistantGateway } from './ui/gateway';
+export { AssistantJournal } from './ui/journal';
+export { passportSummary } from './model/passport';
+export type { IAssistantContext, IAssistantApi } from './data/context';
+export type { ICourseSource } from './data/context';
