@@ -687,5 +687,10 @@
   "reviewAllWorks": "View all submissions",
   "reviewPending": "Show pending submissions",
   "searchEmptyTitle": "No results found",
-  "searchEmptyHint": "Try another search or change the course filter."
+  "searchEmptyHint": "Try another search or change the course filter.",
+  "deadlineOverdue": "Past due",
+  "deadlineTomorrow": "Tomorrow",
+  "deadlineSoon": "Due in 2 days",
+  "lastOpened": "Last opened",
+  "lessonDate": "Lesson date"
 }

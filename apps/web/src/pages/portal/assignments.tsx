@@ -4,9 +4,8 @@ import { PublicationActions } from './publication-actions';
 import { ContentSection } from '@/shared/ui';
 import { submissionPassport } from './submission-passport';
 import { TopicPicker } from './topic-picker';
-import { formatDate } from '@/shared/lib/date';
 import { useState } from 'react';
-import { AssignmentEditor } from '@/entities/assignment';
+import { AssignmentEditor, Deadline } from '@/entities/assignment';
 import { PolicySelect } from '@/entities/assistant';
 import { SubmissionEditor, SubmissionPassport } from '@/entities/submission';
 import { readText } from '@/shared/lib/data';
@@ -60,7 +59,16 @@ export const AssignmentView = ({ ctx }: { ctx: IPortalContext }) => {
     (item) => item.assignmentId === row.id && item.studentId === ctx.identity.userId,
   );
   const facts: IKeyFact[] = [
-    { label: t('due'), value: formatDate(row.due, locale), icon: 'calendar' },
+    {
+      label: t('due'),
+      value: (
+        <Deadline
+          value={row.due}
+          active={ctx.role === 'teacher' || !work || ['revision', 'draft'].includes(work.status)}
+        />
+      ),
+      icon: 'calendar',
+    },
     { label: t('maxPoints'), value: row.maxPoints, icon: 'chart' },
   ];
   return (

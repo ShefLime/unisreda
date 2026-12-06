@@ -1,9 +1,8 @@
 import type { IKeyFact } from '@/shared/ui';
-import { AssignmentTile, assignmentTitle } from '@/entities/assignment';
+import { AssignmentTile, assignmentTitle, Deadline } from '@/entities/assignment';
 import { PolicySummary } from '@/entities/assistant';
 import { readText } from '@/shared/lib/data';
 import { sentencePreview } from '@/shared/lib/text';
-import { formatDate } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
 import { Badge, Button, Row, Stack, Text, KeyFacts } from '@/shared/ui';
 import type { IPortalContext } from './types';
@@ -20,7 +19,16 @@ export const AssignmentCard = ({
   const course = ctx.data.course.rows.find((course) => course.id === row.courseId);
   const onOpen = () => ctx.go('assignment', row.id, row.courseId);
   const facts: IKeyFact[] = [
-    { label: t('due'), value: formatDate(row.due, locale), icon: 'calendar' },
+    {
+      label: t('due'),
+      value: (
+        <Deadline
+          value={row.due}
+          active={ctx.role === 'teacher' || ['revision', 'draft', 'notStarted'].includes(state)}
+        />
+      ),
+      icon: 'calendar',
+    },
     {
       label: t(work?.status === 'accepted' ? 'grade' : 'maxPoints'),
       value: work?.status === 'accepted' ? `${work.grade}/${row.maxPoints}` : row.maxPoints,

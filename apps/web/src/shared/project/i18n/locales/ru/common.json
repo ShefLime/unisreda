@@ -687,5 +687,10 @@
   "reviewAllWorks": "Посмотреть все работы",
   "reviewPending": "К работам на проверке",
   "searchEmptyTitle": "Ничего не найдено",
-  "searchEmptyHint": "Попробуйте другой запрос или измените фильтр курса."
+  "searchEmptyHint": "Попробуйте другой запрос или измените фильтр курса.",
+  "deadlineOverdue": "Срок прошёл",
+  "deadlineTomorrow": "Завтра",
+  "deadlineSoon": "Осталось 2 дня",
+  "lastOpened": "Последнее открытие",
+  "lessonDate": "Дата занятия"
 }

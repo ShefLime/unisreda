@@ -1,0 +1,16 @@
+.deadline {
+  display: inline-grid;
+  gap: var(--unis-space-xs);
+  color: var(--unis-color-text);
+  font-variant-numeric: tabular-nums;
+}
+.deadline[data-tone='warning'] {
+  color: var(--unis-color-warning);
+}
+.deadline[data-tone='danger'] {
+  color: var(--unis-color-danger);
+}
+.deadlineHint {
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
