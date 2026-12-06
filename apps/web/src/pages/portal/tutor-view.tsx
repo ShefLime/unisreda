@@ -16,9 +16,9 @@ import {
   Dialog,
   ContentSection,
   Grid,
-  Heading,
   Row,
   ResourceCard,
+  ResourceContext,
   Select,
   Stack,
   Text,
@@ -66,10 +66,7 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
         <TutorDiagnostic ctx={ctx} />
       </Row>
       <Card>
-        <Stack>
-          <Heading level={2} size="sm">
-            {t('weekPlan')}
-          </Heading>
+        <ContentSection title={t('weekPlan')} icon="calendar">
           {goals.map((row) => (
             <Row key={row.id}>
               <Checkbox
@@ -82,9 +79,9 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
             </Row>
           ))}
           {!goals.length && <Text tone="muted">{t('empty')}</Text>}
-        </Stack>
+        </ContentSection>
       </Card>
-      <ContentSection title={t('tutorTopicsTitle')}>
+      <ContentSection title={t('tutorTopicsTitle')} icon="practice">
         <Grid columns={2}>
           {weak.slice(0, 4).map(({ course, topic, metric }) => {
             const value = metric.total;
@@ -93,9 +90,13 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
                 key={course.id + topic.id}
                 title={readText(topic.title, locale)}
                 kind={
-                  <Text size="sm" tone="muted">
-                    {readText(course.title, locale)}
-                  </Text>
+                  <ResourceContext
+                    icon={course.id === 'law' ? 'scale' : course.id === 'math' ? 'chart' : 'globe'}
+                  >
+                    <Text size="sm" tone="muted">
+                      {readText(course.title, locale)}
+                    </Text>
+                  </ResourceContext>
                 }
                 meta={
                   <Badge
