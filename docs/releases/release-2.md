@@ -42,8 +42,8 @@ a separate action. Inspect the student course sections `course/math/lessons`,
 
 ## Home pages and practice formats
 
-- The student's priority assignment and last opened activity both use full-width subject
-  artwork above their content. A custom lesson image takes precedence for the resumed lesson.
+- The student's priority assignment and last opened activity use faded subject artwork with
+  readable title overlays. A custom lesson image takes precedence for the resumed lesson.
   The teacher's review summary retains its supporting study illustration. Existing actions,
   counts, and the weekly summary remain.
 - Home recommendations and upcoming lessons use the same subject artwork, including the
@@ -116,6 +116,55 @@ translation controls.
   generated content or grades. Detailed evidence remains available from the card action.
 
 Review: `teacher/analytics/all/` → Details or Prepare practice.
+
+## Consistent visual hierarchy and card layout
+
+- Resource titles sit over subdued covers with a solid readable backing. Cards retain their
+  actions, metadata, custom uploads, and keyboard behavior. The last activity can use a
+  different illustration from a priority assignment about the same topic.
+- Assignment descriptions sit in the card body. Actions appear above the centered due-date
+  and points facts. Weekly summary facts are centered as well. Larger footer metadata and
+  bottom-aligned lesson actions use shared typography and spacing tokens.
+- Course progress and its next deadline are grouped at the bottom. Deadlines distinguish
+  today, tomorrow, two days away, and overdue with text as well as semantic colors. Submitted
+  and accepted work does not receive an action-required urgency treatment.
+- The last opened card includes the assignment deadline, lesson date, or actual last-opened
+  time as appropriate. Course context occupies the same cover position on both home cards.
+- Tutor sections and discipline captions have distinct icons. Goal dates use calendar badges;
+  topic status stays in the upper right. Answer options alternate subtle backgrounds while
+  retaining the selected state. Sidebar collapse uses an accessible icon-only control.
+- Teacher attention counts and course teacher identity use larger type. Review status is
+  highlighted; student names open their review with a student breadcrumb. Group names open
+  the same profile from both desktop rows and compact cards. Results and activity use
+  consistent semantic indicators. Language flags have full language names on hover/focus.
+- Course program links signal navigation through accent typography without a trailing arrow.
+  Material excerpts are centered and omit a repeated file icon; material type and publication
+  state use different tones.
+- Analytics scores distinguish low, developing, and strong results. Coverage is colored and
+  explicitly described as the number of students with results, separate from answer quality.
+- Room cards use the same upper-right message counter for both roles, with a hover/focus
+  explanation and an actual last-message preview. The Russian presence label is “онлайн”.
+  Analytics room names open the room. New messages save optional `lastMessageAt` timestamps;
+  the activity table shows their date and recency. Older records without a timestamp explicitly
+  say that the date was not recorded. No read/unread state is inferred.
+- The welcome page identifies the product as a MGIMO project.
+
+Review: `student/home/all/`, `student/assignments/all/`, `student/tutor/all/`,
+`teacher/groups/all/`, `teacher/review/all/`, and `teacher/analytics/all/`.
+
+## Material translation and cover prompt prototype
+
+- Each teacher material card has a translation action for that exact material. The editor
+  retains draft and explicit approval behavior and excludes the original language.
+- Empty search results group the explanation and centered accented reset action.
+- Course and lesson cover editors include a prompt prototype. Its visible notice explains
+  that no generation service is connected and the prompt is not sent anywhere. Show demo
+  cover creates a local illustration; Use this cover selects it, and the parent Save persists
+  it. Changing the prompt clears the sample. Cancellation preserves the saved cover.
+
+Review: `teacher/knowledge/all/` → translation action, or search for an absent term → reset.
+For covers use `teacher/courses/all/` → cover editor → Create cover with AI, or open a lesson
+editor. Real model generation remains deferred until backend integration.
 
 ## Motion, compatibility, and delivery
 
