@@ -674,5 +674,6 @@
   "coverInternational": "Международное общение",
   "translateAllMessages": "Перевести все сообщения",
   "hideAllTranslations": "Скрыть все переводы",
-  "messagesAlreadyInLanguage": "Все сообщения уже на выбранном языке."
+  "messagesAlreadyInLanguage": "Все сообщения уже на выбранном языке.",
+  "translationNewMessages": "Есть новые сообщения. Скройте и снова включите общий перевод, чтобы перевести их."
 }

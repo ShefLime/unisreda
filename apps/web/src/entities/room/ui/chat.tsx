@@ -10,7 +10,6 @@ import {
   EmptyState,
   Button,
   LanguagePicker,
-  Row,
   Text,
   MessageComposer,
   Stack,
@@ -68,34 +67,38 @@ export const RoomChat = ({
       <ContentSection
         title={t('chat')}
         actions={
-          messages.length > 0 && (
-            <Row>
-              <LanguagePicker
-                label={t('translateAllMessages')}
-                triggerLabel={t('translateAllMessages')}
-                icon="translate"
-                value={bulkLanguage}
-                options={translationOptions}
-                onChange={translateAll}
-              />
-              {hasTranslations && (
-                <Button
-                  tone="quiet"
-                  onClick={() => {
-                    setTargets({});
-                    setBulkLanguage('');
-                  }}
-                >
-                  {t('hideAllTranslations')}
-                </Button>
-              )}
-            </Row>
-          )
+          messages.length > 0 &&
+          (bulkLanguage ? (
+            <Button
+              tone="secondary"
+              leadingIcon="close"
+              onClick={() => {
+                setTargets({});
+                setBulkLanguage('');
+              }}
+            >
+              {t('hideAllTranslations')}
+            </Button>
+          ) : (
+            <LanguagePicker
+              label={t('translateAllMessages')}
+              triggerLabel={t('translateAllMessages')}
+              icon="translate"
+              value={bulkLanguage}
+              options={translationOptions}
+              onChange={translateAll}
+            />
+          ))
         }
       >
         {bulkLanguage && !hasTranslations && (
           <Text size="sm" tone="muted">
             {t('messagesAlreadyInLanguage')}
+          </Text>
+        )}
+        {bulkLanguage && Object.keys(targets).length < messages.length && (
+          <Text size="sm" tone="muted">
+            {t('translationNewMessages')}
           </Text>
         )}
         <ScrollRegion vertical label={t('chat')} scrollToEndKey={messages.length}>
@@ -110,6 +113,7 @@ export const RoomChat = ({
                 author={author}
                 language={language}
                 target={targets[index] ?? ''}
+                bulk={Boolean(bulkLanguage)}
                 onTargetChange={(value) => {
                   setBulkLanguage('');
                   setTargets((current) => ({ ...current, [index]: value }));

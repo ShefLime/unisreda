@@ -7,12 +7,14 @@ export const RoomMessage = ({
   author,
   language,
   target,
+  bulk,
   onTargetChange,
 }: {
   message: string;
   author: string;
   language: string;
   target: string;
+  bulk: boolean;
   onTargetChange: (value: string) => void;
 }) => {
   const { t } = useLocale();
@@ -32,14 +34,16 @@ export const RoomMessage = ({
       author={original.name}
       own={original.name === author}
       action={
-        <LanguagePicker
-          iconOnly
-          icon="translate"
-          label={t('translateMessage')}
-          value={target}
-          options={options.filter((option) => option.value !== source)}
-          onChange={onTargetChange}
-        />
+        !bulk && (
+          <LanguagePicker
+            iconOnly
+            icon="translate"
+            label={t('translateMessage')}
+            value={target}
+            options={options.filter((option) => option.value !== source)}
+            onChange={onTargetChange}
+          />
+        )
       }
       translation={
         target && (
@@ -48,11 +52,13 @@ export const RoomMessage = ({
               <Text size="sm" tone="muted">
                 {targetLabel}
               </Text>
-              <IconButton
-                icon="close"
-                label={t('hideTranslation')}
-                onClick={() => onTargetChange('')}
-              />
+              {!bulk && (
+                <IconButton
+                  icon="close"
+                  label={t('hideTranslation')}
+                  onClick={() => onTargetChange('')}
+                />
+              )}
             </div>
             <Text>
               {translated ? messageParts(translated, '').body : t('messageTranslationUnavailable')}

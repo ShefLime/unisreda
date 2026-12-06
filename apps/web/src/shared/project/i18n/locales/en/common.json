@@ -674,5 +674,6 @@
   "coverInternational": "International communication",
   "translateAllMessages": "Translate all messages",
   "hideAllTranslations": "Hide all translations",
-  "messagesAlreadyInLanguage": "All messages are already in the selected language."
+  "messagesAlreadyInLanguage": "All messages are already in the selected language.",
+  "translationNewMessages": "There are new messages. Hide translations and enable them again to include these messages."
 }
