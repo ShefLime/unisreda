@@ -31,19 +31,23 @@ export const PersonIdentity = ({
   surface = false,
   presence,
   presenceLabel,
+  prominent = false,
 }: {
   name: string;
   detail?: string;
   surface?: boolean;
   presence?: 'online' | 'offline' | 'unknown';
   presenceLabel?: string;
+  prominent?: boolean;
 }) => (
   <div className={[s.personIdentity, surface ? s.personSurface : ''].join(' ')}>
     <Avatar name={name} presence={presence} />
     <div>
-      <Text strong>{name}</Text>
+      <Text strong size={prominent ? 'lg' : 'md'}>
+        {name}
+      </Text>
       {detail && (
-        <Text size="sm" tone="muted">
+        <Text size={prominent ? 'md' : 'sm'} tone="muted">
           {detail}
         </Text>
       )}

@@ -51,7 +51,7 @@ export const CourseOverview = ({ ctx }: { ctx: IPortalContext }) => {
   return (
     <Stack>
       <Row justify="between">
-        <PersonIdentity name={readText(row.teacher, locale)} detail={t('teacher')} />
+        <PersonIdentity prominent name={readText(row.teacher, locale)} detail={t('teacher')} />
         <Badge>{row.language}</Badge>
       </Row>
       <Text tone="muted">{readText(row.description, locale)}</Text>
