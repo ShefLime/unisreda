@@ -1,7 +1,7 @@
 import { PublicationActions } from './publication-actions';
+import { LessonTiming } from './lesson-timing';
 import { CollectionPanel } from '@/shared/ui';
 import { TopicPicker } from './topic-picker';
-import { formatDate } from '@/shared/lib/date';
 import { useState } from 'react';
 import { LessonContent, LessonEditor, LessonTile } from '@/entities/lesson';
 import type { ILesson } from '@/entities/lesson';
@@ -80,9 +80,7 @@ export const LessonCatalog = ({ ctx }: { ctx: IPortalContext }) => {
                 )
               }
             >
-              <Text size="sm" tone="muted">
-                {formatDate(row.date, locale)} · {row.duration} {t('minutes')}
-              </Text>
+              <LessonTiming ctx={ctx} lesson={row} />
             </LessonTile>
           ))}
         </Grid>
@@ -142,9 +140,7 @@ export const LessonView = ({ ctx }: { ctx: IPortalContext }) => {
   );
   return (
     <Stack>
-      <Text tone="muted">
-        {formatDate(row.date, locale)} · {row.duration} {t('minutes')}
-      </Text>
+      <LessonTiming ctx={ctx} lesson={row} />
       <LessonContent row={row} />
       <Heading level={3}>{t('materials')}</Heading>
       {sources.map((item) => (
