@@ -1,0 +1,362 @@
+[
+  {
+    "id": "student-demo",
+    "name": {
+      "ru": "Александр Морозов",
+      "en": "Alexander Morozov"
+    },
+    "region": {
+      "ru": "Москва",
+      "en": "Moscow"
+    },
+    "language": "RU",
+    "groupId": "group-a",
+    "progress": 84,
+    "active": true,
+    "organization": {
+      "id": "central",
+      "kind": "campus",
+      "title": {
+        "ru": "Основной кампус",
+        "en": "Main campus"
+      }
+    },
+    "stream": {
+      "id": "stream-a",
+      "title": {
+        "ru": "Поток A",
+        "en": "Stream A"
+      }
+    }
+  },
+  {
+    "id": "student-1",
+    "name": {
+      "ru": "Мария Соколова",
+      "en": "Maria Sokolova"
+    },
+    "region": {
+      "ru": "Казань",
+      "en": "Kazan"
+    },
+    "language": "EN",
+    "groupId": "group-a",
+    "progress": 73,
+    "active": true,
+    "organization": {
+      "id": "east",
+      "kind": "branch",
+      "title": {
+        "ru": "Восточный филиал",
+        "en": "Eastern branch"
+      }
+    },
+    "stream": {
+      "id": "stream-b",
+      "title": {
+        "ru": "Поток B",
+        "en": "Stream B"
+      }
+    }
+  },
+  {
+    "id": "student-2",
+    "name": {
+      "ru": "Даниил Волков",
+      "en": "Daniil Volkov"
+    },
+    "region": {
+      "ru": "Владивосток",
+      "en": "Vladivostok"
+    },
+    "language": "RU",
+    "groupId": "group-a",
+    "progress": 62,
+    "active": true,
+    "organization": {
+      "id": "east",
+      "kind": "branch",
+      "title": {
+        "ru": "Восточный филиал",
+        "en": "Eastern branch"
+      }
+    },
+    "stream": {
+      "id": "stream-a",
+      "title": {
+        "ru": "Поток A",
+        "en": "Stream A"
+      }
+    }
+  },
+  {
+    "id": "student-3",
+    "name": {
+      "ru": "Анна Козлова",
+      "en": "Anna Kozlova"
+    },
+    "region": {
+      "ru": "Новосибирск",
+      "en": "Novosibirsk"
+    },
+    "language": "EN",
+    "groupId": "group-a",
+    "progress": 51,
+    "active": true,
+    "organization": {
+      "id": "network",
+      "kind": "partner",
+      "title": {
+        "ru": "Сетевой партнёр",
+        "en": "Network partner"
+      }
+    },
+    "stream": {
+      "id": "stream-b",
+      "title": {
+        "ru": "Поток B",
+        "en": "Stream B"
+      }
+    }
+  },
+  {
+    "id": "student-4",
+    "name": {
+      "ru": "Илья Новиков",
+      "en": "Ilya Novikov"
+    },
+    "region": {
+      "ru": "Тюмень",
+      "en": "Tyumen"
+    },
+    "language": "RU",
+    "groupId": "group-a",
+    "progress": 40,
+    "active": false,
+    "organization": {
+      "id": "remote",
+      "kind": "online",
+      "title": {
+        "ru": "Онлайн-программа",
+        "en": "Online programme"
+      }
+    },
+    "stream": {
+      "id": "stream-a",
+      "title": {
+        "ru": "Поток A",
+        "en": "Stream A"
+      }
+    }
+  },
+  {
+    "id": "student-5",
+    "name": {
+      "ru": "Софья Орлова",
+      "en": "Sofia Orlova"
+    },
+    "region": {
+      "ru": "Екатеринбург",
+      "en": "Yekaterinburg"
+    },
+    "language": "EN",
+    "groupId": "group-a",
+    "progress": 29,
+    "active": true,
+    "organization": {
+      "id": "regional",
+      "kind": "campus",
+      "title": {
+        "ru": "Региональный кампус",
+        "en": "Regional campus"
+      }
+    },
+    "stream": {
+      "id": "stream-b",
+      "title": {
+        "ru": "Поток B",
+        "en": "Stream B"
+      }
+    }
+  },
+  {
+    "id": "student-6",
+    "name": {
+      "ru": "Елена Орлова",
+      "en": "Elena Orlova"
+    },
+    "region": {
+      "ru": "Санкт-Петербург",
+      "en": "Saint Petersburg"
+    },
+    "language": "EN",
+    "groupId": "group-b",
+    "progress": 0,
+    "active": true,
+    "organization": {
+      "id": "site-6",
+      "kind": "campus",
+      "title": {
+        "ru": "Учебная площадка Санкт-Петербург",
+        "en": "Learning site Saint Petersburg"
+      }
+    },
+    "stream": {
+      "id": "stream-c",
+      "title": {
+        "ru": "Поток C",
+        "en": "Stream C"
+      }
+    }
+  },
+  {
+    "id": "student-7",
+    "name": {
+      "ru": "Тимур Сафин",
+      "en": "Timur Safin"
+    },
+    "region": {
+      "ru": "Уфа",
+      "en": "Ufa"
+    },
+    "language": "RU",
+    "groupId": "group-b",
+    "progress": 0,
+    "active": true,
+    "organization": {
+      "id": "site-7",
+      "kind": "branch",
+      "title": {
+        "ru": "Учебная площадка Уфа",
+        "en": "Learning site Ufa"
+      }
+    },
+    "stream": {
+      "id": "stream-c",
+      "title": {
+        "ru": "Поток C",
+        "en": "Stream C"
+      }
+    }
+  },
+  {
+    "id": "student-8",
+    "name": {
+      "ru": "Виктория Белова",
+      "en": "Viktoria Belova"
+    },
+    "region": {
+      "ru": "Пермь",
+      "en": "Perm"
+    },
+    "language": "FR",
+    "groupId": "group-b",
+    "progress": 0,
+    "active": true,
+    "organization": {
+      "id": "site-8",
+      "kind": "partner",
+      "title": {
+        "ru": "Учебная площадка Пермь",
+        "en": "Learning site Perm"
+      }
+    },
+    "stream": {
+      "id": "stream-c",
+      "title": {
+        "ru": "Поток C",
+        "en": "Stream C"
+      }
+    }
+  },
+  {
+    "id": "student-9",
+    "name": {
+      "ru": "Артём Лебедев",
+      "en": "Artem Lebedev"
+    },
+    "region": {
+      "ru": "Омск",
+      "en": "Omsk"
+    },
+    "language": "RU",
+    "groupId": "group-b",
+    "progress": 0,
+    "active": false,
+    "organization": {
+      "id": "site-9",
+      "kind": "online",
+      "title": {
+        "ru": "Учебная площадка Омск",
+        "en": "Learning site Omsk"
+      }
+    },
+    "stream": {
+      "id": "stream-c",
+      "title": {
+        "ru": "Поток C",
+        "en": "Stream C"
+      }
+    }
+  },
+  {
+    "id": "student-10",
+    "name": {
+      "ru": "Софья Миронова",
+      "en": "Sofia Mironova"
+    },
+    "region": {
+      "ru": "Красноярск",
+      "en": "Krasnoyarsk"
+    },
+    "language": "EN",
+    "groupId": "group-b",
+    "progress": 0,
+    "active": true,
+    "organization": {
+      "id": "site-10",
+      "kind": "campus",
+      "title": {
+        "ru": "Учебная площадка Красноярск",
+        "en": "Learning site Krasnoyarsk"
+      }
+    },
+    "stream": {
+      "id": "stream-c",
+      "title": {
+        "ru": "Поток C",
+        "en": "Stream C"
+      }
+    }
+  },
+  {
+    "id": "student-11",
+    "name": {
+      "ru": "Марк Кузнецов",
+      "en": "Mark Kuznetsov"
+    },
+    "region": {
+      "ru": "Самара",
+      "en": "Samara"
+    },
+    "language": "RU",
+    "groupId": "group-b",
+    "progress": 0,
+    "active": true,
+    "organization": {
+      "id": "site-11",
+      "kind": "branch",
+      "title": {
+        "ru": "Учебная площадка Самара",
+        "en": "Learning site Samara"
+      }
+    },
+    "stream": {
+      "id": "stream-c",
+      "title": {
+        "ru": "Поток C",
+        "en": "Stream C"
+      }
+    }
+  }
+]

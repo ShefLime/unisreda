@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+
+savePrefix: ''
+
+# No implicit install scripts; explicitly approve a package if needed.
+onlyBuiltDependencies:
+  - esbuild

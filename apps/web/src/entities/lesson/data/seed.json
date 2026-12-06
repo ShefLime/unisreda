@@ -1,0 +1,422 @@
+[
+  {
+    "id": "lesson-law",
+    "courseId": "law",
+    "title": {
+      "ru": "Толкование международных договоров",
+      "en": "Treaty interpretation"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-law"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-law",
+    "meetingUrl": "",
+    "date": "2026-12-01T10:00",
+    "topicId": "law-topic-1",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-law-2",
+    "courseId": "law",
+    "title": {
+      "ru": "Разбор правовой позиции",
+      "en": "Analysing a legal position"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-law-2"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-law-2",
+    "meetingUrl": "",
+    "date": "2026-12-02T10:00",
+    "topicId": "law-topic-2",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-law-3",
+    "courseId": "law",
+    "title": {
+      "ru": "Записка по учебному кейсу",
+      "en": "Writing a case note"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-law-3"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-law-3",
+    "meetingUrl": "",
+    "date": "2026-12-03T10:00",
+    "topicId": "law-topic-3",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-law-draft",
+    "courseId": "law",
+    "title": {
+      "ru": "Семинар: обсуждение работ",
+      "en": "Seminar: discussing submissions"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-law-3"],
+    "duration": 90,
+    "published": false,
+    "practiceId": "practice-law-3",
+    "meetingUrl": "",
+    "date": "2026-12-07T10:00",
+    "topicId": "law-topic-3",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-math",
+    "courseId": "math",
+    "title": {
+      "ru": "Производная сложной функции",
+      "en": "The chain rule"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-math"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-math",
+    "meetingUrl": "",
+    "date": "2026-12-01T12:00",
+    "topicId": "math-topic-1",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-math-2",
+    "courseId": "math",
+    "title": {
+      "ru": "Произведение и частное",
+      "en": "Products and quotients"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-math-2"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-math-2",
+    "meetingUrl": "",
+    "date": "2026-12-02T12:00",
+    "topicId": "math-topic-2",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-math-3",
+    "courseId": "math",
+    "title": {
+      "ru": "Исследование функции",
+      "en": "Studying a function"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-math-3"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-math-3",
+    "meetingUrl": "",
+    "date": "2026-12-03T12:00",
+    "topicId": "math-topic-3",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-math-draft",
+    "courseId": "math",
+    "title": {
+      "ru": "Семинар: обсуждение работ",
+      "en": "Seminar: discussing submissions"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-math-3"],
+    "duration": 90,
+    "published": false,
+    "practiceId": "practice-math-3",
+    "meetingUrl": "",
+    "date": "2026-12-07T10:00",
+    "topicId": "math-topic-3",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-english",
+    "courseId": "english",
+    "title": {
+      "ru": "Аргументация в переговорах",
+      "en": "Argumentation in negotiations"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-english"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-english",
+    "meetingUrl": "",
+    "date": "2026-12-01T15:00",
+    "topicId": "english-topic-1",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-english-2",
+    "courseId": "english",
+    "title": {
+      "ru": "Вежливое несогласие и компромисс",
+      "en": "Polite disagreement and compromise"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-english-2"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-english-2",
+    "meetingUrl": "",
+    "date": "2026-12-02T15:00",
+    "topicId": "english-topic-2",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-english-3",
+    "courseId": "english",
+    "title": {
+      "ru": "Итоги встречи и договорённости",
+      "en": "Minutes and follow-up"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-english-3"],
+    "duration": 90,
+    "published": true,
+    "practiceId": "practice-english-3",
+    "meetingUrl": "",
+    "date": "2026-12-03T15:00",
+    "topicId": "english-topic-3",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  },
+  {
+    "id": "lesson-english-draft",
+    "courseId": "english",
+    "title": {
+      "ru": "Семинар: обсуждение работ",
+      "en": "Seminar: discussing submissions"
+    },
+    "goals": {
+      "ru": "Применить правило к примеру и объяснить ход решения.",
+      "en": "Apply the rule to an example and explain the reasoning."
+    },
+    "plan": {
+      "ru": "1. Повторение.\n2. Материал и пример.\n3. Работа в парах.\n4. Квиз и обсуждение ошибок.",
+      "en": "1. Review.\n2. Material and example.\n3. Pair work.\n4. Quiz and error discussion."
+    },
+    "materialIds": ["material-english-3"],
+    "duration": 90,
+    "published": false,
+    "practiceId": "practice-english-3",
+    "meetingUrl": "",
+    "date": "2026-12-07T10:00",
+    "topicId": "english-topic-3",
+    "cases": {
+      "ru": "Сравните два ответа на учебную ситуацию из материала и обоснуйте выбор.",
+      "en": "Compare two responses to the scenario in the material and justify a choice."
+    },
+    "questions": {
+      "ru": "Какое правило использовано? Где основание? Как проверить вывод?",
+      "en": "Which rule is used? Where is its basis? How can the conclusion be checked?"
+    },
+    "practiceSuggestion": {
+      "ru": "Пройдите связанный квиз и объясните одну ошибку.",
+      "en": "Complete the linked quiz and explain one mistake."
+    }
+  }
+]

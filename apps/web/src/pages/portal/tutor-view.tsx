@@ -1,0 +1,161 @@
+import { learningSnapshot } from './learning-metrics';
+import { practiceTopicKey } from './practice-topic';
+import { getWeakTopics, getLearningWeek } from '@/entities/learning';
+import { TutorDiagnostic } from './tutor-diagnostic';
+import { TutorWeek } from './tutor-week';
+import { TutorSessions } from './tutor-sessions';
+import { useState } from 'react';
+import { createId, readText } from '@/shared/lib/data';
+import { DateField, useLocale } from '@/shared/project';
+import { formatDate } from '@/shared/lib/date';
+import {
+  Badge,
+  Button,
+  Card,
+  Checkbox,
+  Dialog,
+  ContentSection,
+  Grid,
+  Heading,
+  Row,
+  Select,
+  Stack,
+  Text,
+  TextInput,
+  FormActions,
+} from '@/shared/ui';
+import type { IPortalContext } from './types';
+
+export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
+  const { t, locale } = useLocale();
+  const [weekNow] = useState(() => Date.now());
+  const [opened, setOpened] = useState(false);
+  const [title, setTitle] = useState('');
+  const [day, setDay] = useState('2026-11-30');
+  const [courseId, setCourseId] = useState(ctx.courseId || 'law');
+  const goals = ctx.data.goal.rows
+    .filter((row) => row.studentId === ctx.identity.userId)
+    .sort((a, b) => a.day.localeCompare(b.day));
+  const snapshot = learningSnapshot(ctx);
+  const week = getLearningWeek(snapshot, ctx.identity.userId, weekNow);
+  const weak = getWeakTopics(snapshot, ctx.identity.userId);
+  const save = async () => {
+    if (!title.trim()) return;
+    const saved = await ctx.run(() =>
+      ctx.data.goal.save({
+        id: createId(),
+        studentId: ctx.identity.userId,
+        courseId,
+        title,
+        day,
+        done: false,
+      }),
+    );
+    if (saved) {
+      setOpened(false);
+      setTitle('');
+    }
+  };
+  return (
+    <Stack>
+      <Row>
+        <Button leadingIcon="plus" onClick={() => setOpened(true)}>
+          {t('newGoal')}
+        </Button>
+        <TutorDiagnostic ctx={ctx} />
+      </Row>
+      <Card>
+        <Stack>
+          <Heading level={2} size="sm">
+            {t('weekPlan')}
+          </Heading>
+          {goals.map((row) => (
+            <Row key={row.id}>
+              <Checkbox
+                label={`${formatDate(row.day, locale, false)} · ${typeof row.title === 'string' ? row.title : readText(row.title, locale)}`}
+                checked={row.done}
+                onChange={(done) => {
+                  void ctx.run(() => ctx.data.goal.save({ ...row, done }));
+                }}
+              />
+            </Row>
+          ))}
+          {!goals.length && <Text tone="muted">{t('empty')}</Text>}
+        </Stack>
+      </Card>
+      <ContentSection title={t('tutorTopicsTitle')}>
+        <Grid columns={2}>
+          {weak.slice(0, 4).map(({ course, topic, metric }) => {
+            const value = metric.total;
+            return (
+              <Card key={course.id + topic.id}>
+                <Stack>
+                  <Text size="sm" tone="muted">
+                    {readText(course.title, locale)}
+                  </Text>
+                  <Heading level={2} size="sm">
+                    {readText(topic.title, locale)}
+                  </Heading>
+                  <Badge
+                    tone={value === undefined ? 'neutral' : value >= 80 ? 'positive' : 'warning'}
+                  >
+                    {value === undefined ? t('unseen') : `${value}%`}
+                  </Badge>
+                  <Button
+                    tone="secondary"
+                    onClick={() =>
+                      ctx.go('practice', practiceTopicKey(course.id, topic.id), course.id)
+                    }
+                  >
+                    {t('startTraining')}
+                  </Button>
+                </Stack>
+              </Card>
+            );
+          })}
+        </Grid>
+      </ContentSection>
+      <TutorSessions ctx={ctx} />
+      <TutorWeek
+        week={week}
+        completedGoals={goals.filter((row) => row.done).length}
+        totalGoals={goals.length}
+      />
+      <Dialog
+        opened={opened}
+        title={t('newGoal')}
+        onClose={() => setOpened(false)}
+        closeLabel={t('close')}
+      >
+        <Stack>
+          <TextInput
+            label={t('goalTitle')}
+            placeholder={t('goalPlaceholder')}
+            value={title}
+            onChange={setTitle}
+          />
+          <Select
+            label={t('course')}
+            value={courseId}
+            onChange={setCourseId}
+            options={ctx.data.course.rows.map((row) => ({
+              value: row.id,
+              label: readText(row.title, locale),
+            }))}
+          />
+          <DateField label={t('date')} dateOnly value={day} onChange={setDay} />
+          <FormActions>
+            <Button
+              disabled={!title.trim()}
+              onClick={() => {
+                void save();
+              }}
+            >
+              {t('save')}
+            </Button>
+          </FormActions>
+        </Stack>
+      </Dialog>
+    </Stack>
+  );
+};

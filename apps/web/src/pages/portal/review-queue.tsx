@@ -1,0 +1,138 @@
+import { reviewContext, reviewRows } from './review-context';
+import { formatDate } from '@/shared/lib/date';
+import { assignmentTitle } from '@/entities/assignment';
+import { readText } from '@/shared/lib/data';
+import { useLocale } from '@/shared/project';
+import {
+  Badge,
+  Button,
+  CollectionPanel,
+  EmptyState,
+  Grid,
+  ResourceCard,
+  Select,
+  Stack,
+  Text,
+  TextInput,
+  Toolbar,
+} from '@/shared/ui';
+import type { IPortalContext } from './types';
+const reviewStatuses = ['submitted', 'revision', 'accepted', 'all'];
+export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
+  const { t, label, locale } = useLocale();
+  const state = reviewContext.useValue();
+  const filter = state.scope === ctx.identity.cacheScope ? state.filter : 'submitted';
+  const search = state.scope === ctx.identity.cacheScope ? state.search : '';
+  const setFilter = (filter: string) =>
+    reviewContext.set({
+      scope: ctx.identity.cacheScope,
+      filter,
+      courseId: ctx.courseId,
+      search,
+      order: [],
+    });
+  const setSearch = (search: string) =>
+    reviewContext.set({
+      scope: ctx.identity.cacheScope,
+      filter,
+      courseId: ctx.courseId,
+      search,
+      order: [],
+    });
+  const rows = reviewRows(ctx, filter, ctx.courseId, search, locale);
+  return (
+    <CollectionPanel
+      label={t('review')}
+      header={
+        <Toolbar
+          filters={
+            <>
+              {ctx.filter}
+              <Select
+                label={t('status')}
+                value={filter}
+                onChange={setFilter}
+                options={reviewStatuses.map((value) => ({ value, label: label(value) }))}
+              />
+              <TextInput
+                label={t('search')}
+                placeholder={t('reviewSearchHint')}
+                value={search}
+                onChange={setSearch}
+                icon="search"
+              />
+            </>
+          }
+        />
+      }
+    >
+      <Stack>
+        <Grid columns={2}>
+          {rows.map((row) => {
+            const assignment = ctx.data.assignment.rows.find(
+              (item) => item.id === row.assignmentId,
+            );
+            const student = ctx.data.participant.rows.find((item) => item.id === row.studentId);
+            const course = ctx.data.course.rows.find((item) => item.id === assignment?.courseId);
+            const openReview = () => {
+              reviewContext.set({
+                scope: ctx.identity.cacheScope,
+                filter,
+                courseId: ctx.courseId,
+                search,
+                order: rows.map((item) => item.id),
+              });
+              ctx.go('review-work', row.id, assignment?.courseId ?? 'law');
+            };
+            return (
+              <ResourceCard
+                onOpen={openReview}
+                key={row.id}
+                title={student ? readText(student.name, locale) : row.studentId}
+                kind={
+                  course && (
+                    <Text size="sm" tone="muted">
+                      {readText(course.title, locale)}
+                    </Text>
+                  )
+                }
+                meta={
+                  <Badge
+                    tone={
+                      row.status === 'accepted'
+                        ? 'positive'
+                        : row.status === 'revision'
+                          ? 'warning'
+                          : 'neutral'
+                    }
+                  >
+                    {label(row.status)}
+                  </Badge>
+                }
+                footer={
+                  <Text size="sm" tone="muted">
+                    {t(row.status === 'submitted' ? 'sentAt' : 'updatedAt')}:{' '}
+                    {formatDate(row.updatedAt, locale)} · {t('attempt')}: {row.attempt}
+                  </Text>
+                }
+                actions={
+                  <Button
+                    ariaLabel={`${t('reviewAction')}: ${student ? readText(student.name, locale) : row.studentId}`}
+                    onClick={openReview}
+                  >
+                    {t('reviewAction')}
+                  </Button>
+                }
+              >
+                <Text strong>
+                  {assignment ? assignmentTitle(assignment, locale) : row.assignmentId}
+                </Text>
+              </ResourceCard>
+            );
+          })}
+        </Grid>
+        {!rows.length && <EmptyState title={t('empty')} description={t('emptyHint')} />}
+      </Stack>
+    </CollectionPanel>
+  );
+};

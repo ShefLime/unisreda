@@ -1,0 +1,27 @@
+.sourceText {
+  border-block-start: 1px solid var(--unis-color-border);
+  padding-block-start: var(--unis-space-md);
+  scrollbar-width: thin;
+}
+.sourceText:focus-visible {
+  outline: 2px solid var(--unis-color-accent);
+  outline-offset: 2px;
+}
+.sourceText p {
+  font-size: 0.875rem;
+  line-height: 1.75;
+}
+.messages {
+  display: grid;
+  gap: var(--unis-space-md);
+  max-block-size: 48dvh;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.message {
+  display: grid;
+  gap: var(--unis-space-sm);
+  padding-block-end: var(--unis-space-md);
+  border-block-end: 1px solid var(--unis-color-border);
+  min-inline-size: 0;
+}

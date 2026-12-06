@@ -1,0 +1,266 @@
+[
+  {
+    "id": "assignment-law",
+    "courseId": "law",
+    "title": {
+      "ru": "Работа: Толкование международных договоров",
+      "en": "Assignment: Treaty interpretation"
+    },
+    "instructions": {
+      "ru": "Вымышленное соглашение А и Б предусматривает обмен данными, но не объясняет термин. Сравните две трактовки, используйте текст и контекст, обозначьте допущения и сделайте вывод. Укажите материал курса и его версию.",
+      "en": "A fictional agreement between A and B provides for data exchange without defining it. Compare two readings using the wording and context, state assumptions and conclude. Cite the course material and version."
+    },
+    "criteria": {
+      "ru": "Аргументация — 10 баллов\nПрименение — 5 баллов\nИсточники — 5 баллов",
+      "en": "Argumentation — 10 points\nApplication — 5 points\nSources — 5 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-04T18:00",
+    "published": true,
+    "quizId": "practice-law",
+    "topicId": "law-topic-1"
+  },
+  {
+    "id": "assignment-law-2",
+    "courseId": "law",
+    "title": {
+      "ru": "Работа: Разбор правовой позиции",
+      "en": "Assignment: Analysing a legal position"
+    },
+    "instructions": {
+      "ru": "А отправило уведомление 1 декабря, Б получило его 3 декабря. Условное соглашение предусматривает срок в пять дней после получения. Объясните, какая дата служит основанием для расчёта и почему отправку нельзя подменять получением. Перечислите недостающие условия, если они нужны для точной даты.",
+      "en": "A dispatched notice on 1 December and B received it on 3 December. Their fictional agreement specifies five days after receipt. Explain which date is relevant and why dispatch and receipt differ. State any additional conditions needed for a precise date."
+    },
+    "criteria": {
+      "ru": "Аргументация — 10 баллов\nПрименение — 5 баллов\nИсточники — 5 баллов",
+      "en": "Argumentation — 10 points\nApplication — 5 points\nSources — 5 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-05T18:00",
+    "published": true,
+    "quizId": "practice-law-2",
+    "topicId": "law-topic-2"
+  },
+  {
+    "id": "assignment-law-3",
+    "courseId": "law",
+    "title": {
+      "ru": "Работа: Записка по учебному кейсу",
+      "en": "Assignment: Writing a case note"
+    },
+    "instructions": {
+      "ru": "Изучите материал «Записка по учебному кейсу». Разберите учебную ситуацию, покажите шаги и укажите источник. Сформулируйте результат и ограничения. При доработке ответьте на замечания преподавателя.",
+      "en": "Read “Writing a case note”. Analyse its scenario, explain your reasoning and cite the source. State the result and its limits. Address teacher feedback when revising."
+    },
+    "criteria": {
+      "ru": "Аргументация — 10 баллов\nПрименение — 5 баллов\nИсточники — 5 баллов",
+      "en": "Argumentation — 10 points\nApplication — 5 points\nSources — 5 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-06T18:00",
+    "published": true,
+    "quizId": "practice-law-3",
+    "topicId": "law-topic-3"
+  },
+  {
+    "id": "assignment-law-draft",
+    "courseId": "law",
+    "title": {
+      "ru": "Итоговая работа",
+      "en": "Final assignment"
+    },
+    "instructions": {
+      "ru": "Изучите материал «Записка по учебному кейсу». Разберите учебную ситуацию, покажите шаги и укажите источник. Сформулируйте результат и ограничения. При доработке ответьте на замечания преподавателя.",
+      "en": "Read “Writing a case note”. Analyse its scenario, explain your reasoning and cite the source. State the result and its limits. Address teacher feedback when revising."
+    },
+    "criteria": {
+      "ru": "Аргументация — 10 баллов\nПрименение — 5 баллов\nИсточники — 5 баллов",
+      "en": "Argumentation — 10 points\nApplication — 5 points\nSources — 5 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-12T18:00",
+    "published": false,
+    "quizId": "practice-law-3",
+    "topicId": "law-topic-3"
+  },
+  {
+    "id": "assignment-math",
+    "courseId": "math",
+    "title": {
+      "ru": "Работа: Производная сложной функции",
+      "en": "Assignment: The chain rule"
+    },
+    "instructions": {
+      "ru": "Найдите производные sin(x²) и (3x+1)⁴. Для каждого выражения выделите внешнюю и внутреннюю функции, покажите множитель внутренней производной и объясните проверку.",
+      "en": "Differentiate sin(x²) and (3x+1)⁴. Identify the outer and inner functions, show the inner derivative factor and explain a check."
+    },
+    "criteria": {
+      "ru": "Выбор и объяснение правила — 8 баллов\nВычисления — 8 баллов\nПроверка и ограничения — 4 балла",
+      "en": "Rule selection and reasoning — 8 points\nCalculations — 8 points\nChecks and constraints — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-04T18:00",
+    "published": true,
+    "quizId": "practice-math",
+    "topicId": "math-topic-1"
+  },
+  {
+    "id": "assignment-math-2",
+    "courseId": "math",
+    "title": {
+      "ru": "Работа: Произведение и частное",
+      "en": "Assignment: Products and quotients"
+    },
+    "instructions": {
+      "ru": "Найдите производную x²·sin x. Покажите два слагаемых правила произведения и объясните, почему произведение производных не является ответом.",
+      "en": "Differentiate x²·sin x. Show both terms of the product rule and explain why multiplying the derivatives is incorrect."
+    },
+    "criteria": {
+      "ru": "Выбор и объяснение правила — 8 баллов\nВычисления — 8 баллов\nПроверка и ограничения — 4 балла",
+      "en": "Rule selection and reasoning — 8 points\nCalculations — 8 points\nChecks and constraints — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-05T18:00",
+    "published": true,
+    "quizId": "practice-math-2",
+    "topicId": "math-topic-2"
+  },
+  {
+    "id": "assignment-math-3",
+    "courseId": "math",
+    "title": {
+      "ru": "Работа: Исследование функции",
+      "en": "Assignment: Studying a function"
+    },
+    "instructions": {
+      "ru": "Исследуйте f(x)=x²−4x+3 на [0,4]. Найдите критическую точку, проверьте знаки производной и сравните значения с концами отрезка. Укажите минимум и максимум.",
+      "en": "Study f(x)=x²−4x+3 on [0,4]. Find the critical point, check derivative signs and compare endpoint values. State the minimum and maximum."
+    },
+    "criteria": {
+      "ru": "Выбор и объяснение правила — 8 баллов\nВычисления — 8 баллов\nПроверка и ограничения — 4 балла",
+      "en": "Rule selection and reasoning — 8 points\nCalculations — 8 points\nChecks and constraints — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-06T18:00",
+    "published": true,
+    "quizId": "practice-math-3",
+    "topicId": "math-topic-3"
+  },
+  {
+    "id": "assignment-math-draft",
+    "courseId": "math",
+    "title": {
+      "ru": "Итоговая работа",
+      "en": "Final assignment"
+    },
+    "instructions": {
+      "ru": "Изучите материал «Исследование функции». Разберите учебную ситуацию, покажите шаги и укажите источник. Сформулируйте результат и ограничения. При доработке ответьте на замечания преподавателя.",
+      "en": "Read “Studying a function”. Analyse its scenario, explain your reasoning and cite the source. State the result and its limits. Address teacher feedback when revising."
+    },
+    "criteria": {
+      "ru": "Выбор и объяснение правила — 8 баллов\nВычисления — 8 баллов\nПроверка и ограничения — 4 балла",
+      "en": "Rule selection and reasoning — 8 points\nCalculations — 8 points\nChecks and constraints — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-12T18:00",
+    "published": false,
+    "quizId": "practice-math-3",
+    "topicId": "math-topic-3"
+  },
+  {
+    "id": "assignment-english",
+    "courseId": "english",
+    "title": {
+      "ru": "Работа: Аргументация в переговорах",
+      "en": "Assignment: Argumentation in negotiations"
+    },
+    "instructions": {
+      "ru": "Напишите по-английски предложение о совместной проверке учебных материалов: позиция, основание, конкретный пример и вопрос для уточнения срока. Используйте 80–120 слов.",
+      "en": "Write an 80–120 word proposal in English for a joint review of course materials. Include a position, reason, specific example and a question clarifying the deadline."
+    },
+    "criteria": {
+      "ru": "Аргументация и содержание — 8 баллов\nРегистр и языковая точность — 8 баллов\nСтруктура и конкретность — 4 балла",
+      "en": "Argument and content — 8 points\nRegister and language accuracy — 8 points\nStructure and specificity — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-04T18:00",
+    "published": true,
+    "quizId": "practice-english",
+    "topicId": "english-topic-1"
+  },
+  {
+    "id": "assignment-english-2",
+    "courseId": "english",
+    "title": {
+      "ru": "Работа: Вежливое несогласие и компромисс",
+      "en": "Assignment: Polite disagreement and compromise"
+    },
+    "instructions": {
+      "ru": "Партнёр предлагает неподходящий срок. Напишите по-английски вежливое несогласие, объясните интерес своей команды, предложите компромисс и проверьте понимание договорённости.",
+      "en": "A partner proposes an unsuitable deadline. Write a polite disagreement, explain your team’s interest, offer a compromise and check understanding of the agreement."
+    },
+    "criteria": {
+      "ru": "Аргументация и содержание — 8 баллов\nРегистр и языковая точность — 8 баллов\nСтруктура и конкретность — 4 балла",
+      "en": "Argument and content — 8 points\nRegister and language accuracy — 8 points\nStructure and specificity — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-05T18:00",
+    "published": true,
+    "quizId": "practice-english-2",
+    "topicId": "english-topic-2"
+  },
+  {
+    "id": "assignment-english-3",
+    "courseId": "english",
+    "title": {
+      "ru": "Работа: Итоги встречи и договорённости",
+      "en": "Assignment: Minutes and follow-up"
+    },
+    "instructions": {
+      "ru": "Составьте по-английски краткий протокол учебной встречи: принято решение проверить черновик к 5 декабря; бюджет остаётся открытым; Елена собирает комментарии к 3 декабря. Отделите решения от предложений и укажите ответственных.",
+      "en": "Write brief minutes in English: the teams agreed to review the draft by 5 December; the budget remains open; Elena will collect feedback by 3 December. Distinguish decisions from proposals and identify owners."
+    },
+    "criteria": {
+      "ru": "Аргументация и содержание — 8 баллов\nРегистр и языковая точность — 8 баллов\nСтруктура и конкретность — 4 балла",
+      "en": "Argument and content — 8 points\nRegister and language accuracy — 8 points\nStructure and specificity — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-06T18:00",
+    "published": true,
+    "quizId": "practice-english-3",
+    "topicId": "english-topic-3"
+  },
+  {
+    "id": "assignment-english-draft",
+    "courseId": "english",
+    "title": {
+      "ru": "Итоговая работа",
+      "en": "Final assignment"
+    },
+    "instructions": {
+      "ru": "Изучите материал «Итоги встречи и договорённости». Разберите учебную ситуацию, покажите шаги и укажите источник. Сформулируйте результат и ограничения. При доработке ответьте на замечания преподавателя.",
+      "en": "Read “Minutes and follow-up”. Analyse its scenario, explain your reasoning and cite the source. State the result and its limits. Address teacher feedback when revising."
+    },
+    "criteria": {
+      "ru": "Аргументация и содержание — 8 баллов\nРегистр и языковая точность — 8 баллов\nСтруктура и конкретность — 4 балла",
+      "en": "Argument and content — 8 points\nRegister and language accuracy — 8 points\nStructure and specificity — 4 points"
+    },
+    "policy": "assignment",
+    "maxPoints": 20,
+    "due": "2026-12-12T18:00",
+    "published": false,
+    "quizId": "practice-english-3",
+    "topicId": "english-topic-3"
+  }
+]

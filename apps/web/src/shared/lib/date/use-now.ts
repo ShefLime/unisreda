@@ -1,0 +1,9 @@
+import { useEffect, useState } from 'react';
+export const useNow = (interval = 60000) => {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const timer = globalThis.setInterval(() => setNow(Date.now()), interval);
+    return () => globalThis.clearInterval(timer);
+  }, [interval]);
+  return now;
+};

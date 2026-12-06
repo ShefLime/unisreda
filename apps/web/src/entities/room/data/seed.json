@@ -1,0 +1,185 @@
+[
+  {
+    "id": "room-ru",
+    "courseId": "law",
+    "title": {
+      "ru": "RU · Международное право",
+      "en": "RU · International law"
+    },
+    "language": "RU",
+    "topic": {
+      "ru": "Как контекст помогает выбрать трактовку?",
+      "en": "How does context support a reading?"
+    },
+    "members": ["student-demo", "student-1", "student-2", "student-3"],
+    "notes": "Вопрос → правило → факты → применение → вывод.\nКакие факты требуют уточнения?",
+    "glossary": {
+      "ru": "Добросовестность — good faith\nОбъект и цели — object and purpose",
+      "en": "Good faith — добросовестность\nObject and purpose — объект и цели"
+    },
+    "messages": [
+      "Мария: Предлагаю назвать спорное положение.",
+      "Александр: Затем проверим связанный текст и контекст.",
+      "Даниил: Отдельно запишем неизвестные факты.",
+      "Анна: Нужно объяснить, почему выбрана эта трактовка."
+    ],
+    "meetingUrl": "",
+    "transcript": "Мария: Предлагаю назвать спорное положение.\nАлександр: Затем проверим связанный текст и контекст.\nДаниил: Отдельно запишем неизвестные факты.\nАнна: Нужно объяснить, почему выбрана эта трактовка."
+  },
+  {
+    "id": "room-en",
+    "courseId": "law",
+    "title": {
+      "ru": "EN · Международное право",
+      "en": "EN · International law"
+    },
+    "language": "EN",
+    "topic": {
+      "ru": "Срок уведомления: отправка или получение?",
+      "en": "Notice period: dispatch or receipt?"
+    },
+    "members": ["student-demo", "student-1", "student-2", "student-3"],
+    "notes": "Compare the two options, explain the choice and record open questions.",
+    "glossary": {
+      "ru": "Добросовестность — good faith\nОбъект и цели — object and purpose",
+      "en": "Good faith — добросовестность\nObject and purpose — объект и цели"
+    },
+    "messages": [
+      "Elena: Could we clarify the main question first?",
+      "Maria: Let us compare the two options in the course material.",
+      "Alexander: We should record our reasons and the remaining questions."
+    ],
+    "meetingUrl": "",
+    "transcript": "Elena: Could we clarify the main question first?\nMaria: Let us compare the two options in the course material.\nAlexander: We should record our reasons and the remaining questions."
+  },
+  {
+    "id": "room-fr",
+    "courseId": "law",
+    "title": {
+      "ru": "FR · Международное право",
+      "en": "FR · International law"
+    },
+    "language": "FR",
+    "topic": {
+      "ru": "Как сформулировать пределы правового вывода?",
+      "en": "How can the limits of a legal conclusion be stated?"
+    },
+    "members": ["student-demo", "student-1", "student-2", "student-3"],
+    "notes": "Question principale, propositions, raisons du choix et points à clarifier.",
+    "glossary": {
+      "ru": "Добросовестность — good faith\nОбъект и цели — object and purpose",
+      "en": "Good faith — добросовестность\nObject and purpose — объект и цели"
+    },
+    "messages": [
+      "Viktoria : Pouvons-nous préciser la question principale ?",
+      "Maria : Comparons les deux propositions avant de décider.",
+      "Alexander : Notons les raisons de notre choix et les points ouverts."
+    ],
+    "meetingUrl": "",
+    "transcript": "Viktoria : Pouvons-nous préciser la question principale ?\nMaria : Comparons les deux propositions avant de décider.\nAlexander : Notons les raisons de notre choix et les points ouverts."
+  },
+  {
+    "id": "room-math-ru",
+    "courseId": "math",
+    "title": {
+      "ru": "RU · Математический анализ",
+      "en": "RU · Mathematical analysis"
+    },
+    "language": "RU",
+    "topic": {
+      "ru": "Где пропущена внутренняя производная?",
+      "en": "Where is the inner derivative missing?"
+    },
+    "members": ["student-demo", "student-1", "student-6", "student-8"],
+    "notes": "Сравните варианты и запишите итог обсуждения.",
+    "glossary": {
+      "ru": "Внешняя функция — Outer function\nВнутренняя функция — Inner function\nЦепное правило — Chain rule\nПроизведение — Product\nЧастное — Quotient\nКритическая точка — Critical point\nМинимум — Minimum\nОбласть определения — Domain",
+      "en": "Outer function — In f(g(x)), this is f.\nInner function — In f(g(x)), this is g.\nChain rule — f′(g(x))·g′(x).\nProduct — (uv)′=u′v+uv′.\nQuotient — (u/v)′=(u′v−uv′)/v², v≠0.\nCritical point — A candidate requiring checks.\nMinimum — In the quadratic example, the sign changes from − to +.\nDomain — Admissible input values."
+    },
+    "messages": [
+      "Elena: Could we clarify the main question first?",
+      "Alexander: Let us compare two options from the material.",
+      "Viktoria: We should record the reason for our choice."
+    ],
+    "meetingUrl": "",
+    "transcript": "Elena: Could we clarify the main question first?\nAlexander: Let us compare two options from the material.\nViktoria: We should record the reason for our choice."
+  },
+  {
+    "id": "room-math-en",
+    "courseId": "math",
+    "title": {
+      "ru": "EN · Математический анализ",
+      "en": "EN · Mathematical analysis"
+    },
+    "language": "EN",
+    "topic": {
+      "ru": "Как проверить минимум на отрезке?",
+      "en": "How can a minimum on an interval be checked?"
+    },
+    "members": ["student-demo", "student-1", "student-6", "student-8"],
+    "notes": "Compare the two options, explain the choice and record open questions.",
+    "glossary": {
+      "ru": "Внешняя функция — Outer function\nВнутренняя функция — Inner function\nЦепное правило — Chain rule\nПроизведение — Product\nЧастное — Quotient\nКритическая точка — Critical point\nМинимум — Minimum\nОбласть определения — Domain",
+      "en": "Outer function — In f(g(x)), this is f.\nInner function — In f(g(x)), this is g.\nChain rule — f′(g(x))·g′(x).\nProduct — (uv)′=u′v+uv′.\nQuotient — (u/v)′=(u′v−uv′)/v², v≠0.\nCritical point — A candidate requiring checks.\nMinimum — In the quadratic example, the sign changes from − to +.\nDomain — Admissible input values."
+    },
+    "messages": [
+      "Elena: Could we clarify the main question first?",
+      "Maria: Let us compare the two options in the course material.",
+      "Alexander: We should record our reasons and the remaining questions."
+    ],
+    "meetingUrl": "",
+    "transcript": "Elena: Could we clarify the main question first?\nMaria: Let us compare the two options in the course material.\nAlexander: We should record our reasons and the remaining questions."
+  },
+  {
+    "id": "room-english-en",
+    "courseId": "english",
+    "title": {
+      "ru": "EN · Английский для дипломатии",
+      "en": "EN · English for diplomacy"
+    },
+    "language": "EN",
+    "topic": {
+      "ru": "Согласуем срок совместного проекта",
+      "en": "Agreeing a joint project deadline"
+    },
+    "members": ["student-demo", "student-1", "student-6", "student-8"],
+    "notes": "Compare the two options, explain the choice and record open questions.",
+    "glossary": {
+      "ru": "We propose… — We propose…\nCould you clarify…? — Could you clarify…?\nOur position is based on… — Our position is based on…\nI see your point; however… — I see your point; however…\nCould we consider…? — Could we consider…?\nProposed — Proposed\nAgreed — Agreed\nAction item — Action item",
+      "en": "We propose… — Introduces a proposal.\nCould you clarify…? — Requests clarification.\nOur position is based on… — Introduces a basis.\nI see your point; however… — Polite disagreement.\nCould we consider…? — Invites discussion of an option.\nProposed — Suggested, not necessarily agreed.\nAgreed — Agreed by participants.\nAction item — An action, owner and deadline."
+    },
+    "messages": [
+      "Elena: Could we clarify the main question first?",
+      "Maria: Let us compare the two options in the course material.",
+      "Alexander: We should record our reasons and the remaining questions."
+    ],
+    "meetingUrl": "",
+    "transcript": "Elena: Could we clarify the main question first?\nMaria: Let us compare the two options in the course material.\nAlexander: We should record our reasons and the remaining questions."
+  },
+  {
+    "id": "room-english-fr",
+    "courseId": "english",
+    "title": {
+      "ru": "FR · Английский для дипломатии",
+      "en": "FR · English for diplomacy"
+    },
+    "language": "FR",
+    "topic": {
+      "ru": "Как зафиксировать договорённости встречи?",
+      "en": "How can meeting agreements be recorded?"
+    },
+    "members": ["student-demo", "student-1", "student-6", "student-8"],
+    "notes": "Question principale, propositions, raisons du choix et points à clarifier.",
+    "glossary": {
+      "ru": "We propose… — We propose…\nCould you clarify…? — Could you clarify…?\nOur position is based on… — Our position is based on…\nI see your point; however… — I see your point; however…\nCould we consider…? — Could we consider…?\nProposed — Proposed\nAgreed — Agreed\nAction item — Action item",
+      "en": "We propose… — Introduces a proposal.\nCould you clarify…? — Requests clarification.\nOur position is based on… — Introduces a basis.\nI see your point; however… — Polite disagreement.\nCould we consider…? — Invites discussion of an option.\nProposed — Suggested, not necessarily agreed.\nAgreed — Agreed by participants.\nAction item — An action, owner and deadline."
+    },
+    "messages": [
+      "Viktoria : Pouvons-nous préciser la question principale ?",
+      "Maria : Comparons les deux propositions avant de décider.",
+      "Alexander : Notons les raisons de notre choix et les points ouverts."
+    ],
+    "meetingUrl": "",
+    "transcript": "Viktoria : Pouvons-nous préciser la question principale ?\nMaria : Comparons les deux propositions avant de décider.\nAlexander : Notons les raisons de notre choix et les points ouverts."
+  }
+]

@@ -1,20 +1,24 @@
 {
-  "name": "unisreda-prototype",
-  "version": "1.0.0",
+  "name": "unisreda",
+  "version": "0.1.0",
   "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=22.12.0 <25",
+    "pnpm": ">=10 <11"
   },
-  "dependencies": {
-    "lucide-react": "0.468.0",
-    "react": "19.1.0",
-    "react-dom": "19.1.0"
+  "scripts": {
+    "dev": "pnpm --filter @unisreda/web dev",
+    "build": "pnpm --filter @unisreda/web build",
+    "typecheck": "pnpm --filter @unisreda/web typecheck",
+    "lint": "pnpm --filter @unisreda/web lint",
+    "check:i18n": "pnpm --filter @unisreda/web check:i18n",
+    "format:check": "prettier . --check",
+    "format": "prettier . --write",
+    "verify": "pnpm typecheck && pnpm lint && pnpm check:i18n && pnpm format:check && pnpm build",
+    "test:e2e": "pnpm --filter @unisreda/web test:e2e"
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "vite": "6.3.5"
+    "prettier": "3.10.1"
   }
 }

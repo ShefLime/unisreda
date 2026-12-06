@@ -1,0 +1,157 @@
+.page {
+  position: relative;
+  isolation: isolate;
+  min-block-size: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: calc(var(--unis-space-xl) + var(--unis-space-lg)) var(--unis-space-lg);
+}
+.tools {
+  position: absolute;
+  inset-block-start: var(--unis-space-lg);
+  inset-inline-end: var(--unis-space-lg);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--unis-space-sm);
+}
+.greeting {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: var(--unis-space-lg);
+  inline-size: 100%;
+  text-align: center;
+}
+.title {
+  margin: 0;
+  font-size: var(--unis-type-display);
+  letter-spacing: var(--unis-letter-spacing-display);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.roles {
+  inline-size: 100%;
+  max-inline-size: 58rem;
+  text-align: start;
+}
+
+.ambient {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+  color: var(--unis-color-accent);
+}
+.ambientGrid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(color-mix(in srgb, currentColor 7%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, currentColor 7%, transparent) 1px, transparent 1px);
+  background-size: 4.5rem 4.5rem;
+  mask-image: radial-gradient(ellipse at center, transparent 25%, black 100%);
+}
+.aura,
+.auraSecondary {
+  position: absolute;
+  inline-size: 65vmax;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, currentColor 16%, transparent),
+    transparent 65%
+  );
+  animation: aura-drift 24s ease-in-out infinite alternate;
+}
+.aura {
+  inset-inline-start: -25vmax;
+  inset-block-start: -30vmax;
+}
+.auraSecondary {
+  inset-inline-end: -20vmax;
+  inset-block-end: -35vmax;
+  animation-delay: -12s;
+  animation-direction: alternate-reverse;
+}
+.constellation {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  opacity: 0.4;
+}
+.orbit,
+.orbitReverse {
+  transform-origin: 720px 500px;
+  animation: orbit-turn 90s linear infinite;
+}
+.orbitReverse {
+  animation-duration: 120s;
+  animation-direction: reverse;
+}
+.lightTrail {
+  animation: trail-flow 18s linear infinite;
+}
+.contentWash {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--unis-color-background) 85%, transparent),
+    transparent 75%
+  );
+}
+.ambient[data-paused='true'] * {
+  animation-play-state: paused;
+}
+@keyframes aura-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(12%, 16%, 0) scale(1.12);
+  }
+}
+@keyframes orbit-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes trail-flow {
+  from {
+    stroke-dashoffset: 1760;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ambient * {
+    animation: none;
+  }
+}
+
+:global([data-mantine-color-scheme='light']) .ambientGrid {
+  opacity: 0.5;
+}
+:global([data-mantine-color-scheme='light']) .constellation {
+  opacity: 0.65;
+  stroke-width: 1.25;
+}
+:global([data-mantine-color-scheme='light']) .aura,
+:global([data-mantine-color-scheme='light']) .auraSecondary {
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, currentColor 22%, transparent),
+    transparent 65%
+  );
+}
+:global([data-mantine-color-scheme='light']) .contentWash {
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--unis-color-background) 65%, transparent),
+    transparent 70%
+  );
+}

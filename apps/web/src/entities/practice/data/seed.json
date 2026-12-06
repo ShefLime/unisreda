@@ -1,0 +1,3084 @@
+[
+  {
+    "id": "practice-law",
+    "courseId": "law",
+    "title": {
+      "ru": "Толкование международных договоров",
+      "en": "Treaty interpretation"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 12,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+      "en": "What should you do before stating a final answer?"
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+      "en": "Check your reasoning against the source and apply the rule to an example."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+          "en": "What should you do before stating a final answer?"
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+          "en": "Check your reasoning against the source and apply the rule to an example."
+        },
+        "sourceId": "material-law"
+      },
+      {
+        "id": "law-t1-q2",
+        "prompt": {
+          "ru": "Что входит в контекст договора?",
+          "en": "What belongs to the treaty context?"
+        },
+        "options": [
+          {
+            "ru": "Преамбула и приложения",
+            "en": "The preamble and annexes"
+          },
+          {
+            "ru": "Только название",
+            "en": "Only the title"
+          },
+          {
+            "ru": "Любая публикация в СМИ",
+            "en": "Any media report"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Нельзя читать спорную фразу изолированно.",
+          "en": "A disputed phrase should not be read in isolation."
+        },
+        "sourceId": "material-law"
+      },
+      {
+        "id": "law-t1-q3",
+        "prompt": {
+          "ru": "Как использовать объект и цель договора?",
+          "en": "How should object and purpose be used?"
+        },
+        "options": [
+          {
+            "ru": "Вместо текста",
+            "en": "Instead of the text"
+          },
+          {
+            "ru": "Вместе с текстом и контекстом",
+            "en": "With the text and context"
+          },
+          {
+            "ru": "Только после голосования",
+            "en": "Only after a vote"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Цель помогает целостному чтению договора.",
+          "en": "Purpose supports a coherent reading."
+        },
+        "sourceId": "material-law"
+      },
+      {
+        "id": "law-t1-q4",
+        "prompt": {
+          "ru": "Какой ответ содержит обоснование?",
+          "en": "Which answer includes justification?"
+        },
+        "options": [
+          {
+            "ru": "Так кажется автору",
+            "en": "It feels right"
+          },
+          {
+            "ru": "Ответ длиннее остальных",
+            "en": "It is the longest answer"
+          },
+          {
+            "ru": "Вывод связан с положением договора",
+            "en": "A conclusion tied to a provision"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Объясните путь от источника к выводу.",
+          "en": "Explain how the source supports the conclusion."
+        },
+        "sourceId": "material-law"
+      },
+      {
+        "id": "law-t1-q5",
+        "prompt": {
+          "ru": "Для чего нужны подготовительные материалы?",
+          "en": "What can preparatory materials be used for?"
+        },
+        "options": [
+          {
+            "ru": "Как дополнительное средство толкования",
+            "en": "As a supplementary means of interpretation"
+          },
+          {
+            "ru": "Для автоматической отмены текста",
+            "en": "To automatically override the text"
+          },
+          {
+            "ru": "Для замены фактов мнением",
+            "en": "To replace facts with opinions"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Они дополняют основное правило.",
+          "en": "They supplement the general rule."
+        },
+        "sourceId": "material-law"
+      },
+      {
+        "id": "law-t1-q6",
+        "prompt": {
+          "ru": "Что делать с двумя правдоподобными трактовками?",
+          "en": "What if two readings seem plausible?"
+        },
+        "options": [
+          {
+            "ru": "Скрыть вторую трактовку",
+            "en": "Hide the second reading"
+          },
+          {
+            "ru": "Сравнить основания и указать неопределённость",
+            "en": "Compare their grounds and state uncertainty"
+          },
+          {
+            "ru": "Не указывать источники",
+            "en": "Omit references"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Покажите пределы своего вывода.",
+          "en": "Make the limits of the conclusion visible."
+        },
+        "sourceId": "material-law"
+      }
+    ],
+    "topicId": "law-topic-1",
+    "sourceIds": ["material-law"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-math",
+    "courseId": "math",
+    "title": {
+      "ru": "Производная сложной функции",
+      "en": "The chain rule"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 12,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+      "en": "What should you do before stating a final answer?"
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+      "en": "Check your reasoning against the source and apply the rule to an example."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+          "en": "What should you do before stating a final answer?"
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+          "en": "Check your reasoning against the source and apply the rule to an example."
+        },
+        "sourceId": "material-math"
+      },
+      {
+        "id": "math-t1-q2",
+        "prompt": {
+          "ru": "Найдите производную sin(x²).",
+          "en": "Find the derivative of sin(x²)."
+        },
+        "options": [
+          {
+            "ru": "2x·cos(x²)",
+            "en": "2x·cos(x²)"
+          },
+          {
+            "ru": "cos(x²)",
+            "en": "cos(x²)"
+          },
+          {
+            "ru": "2x·sin(x²)",
+            "en": "2x·sin(x²)"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Умножьте внешнюю производную на производную x².",
+          "en": "Multiply the outer derivative by the derivative of x²."
+        },
+        "sourceId": "material-math"
+      },
+      {
+        "id": "math-t1-q3",
+        "prompt": {
+          "ru": "Внутренняя функция у (3x+1)⁴ — это…",
+          "en": "The inner function of (3x+1)⁴ is…"
+        },
+        "options": [
+          {
+            "ru": "x⁴",
+            "en": "x⁴"
+          },
+          {
+            "ru": "3x+1",
+            "en": "3x+1"
+          },
+          {
+            "ru": "4x",
+            "en": "4x"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Выделите выражение под степенью.",
+          "en": "Identify the expression inside the power."
+        },
+        "sourceId": "material-math"
+      },
+      {
+        "id": "math-t1-q4",
+        "prompt": {
+          "ru": "Найдите производную (3x+1)⁴.",
+          "en": "Find the derivative of (3x+1)⁴."
+        },
+        "options": [
+          {
+            "ru": "4(3x+1)³",
+            "en": "4(3x+1)³"
+          },
+          {
+            "ru": "(3x+1)³",
+            "en": "(3x+1)³"
+          },
+          {
+            "ru": "12(3x+1)³",
+            "en": "12(3x+1)³"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Множитель 3 даёт внутренняя производная.",
+          "en": "The inner derivative supplies the factor 3."
+        },
+        "sourceId": "material-math"
+      },
+      {
+        "id": "math-t1-q5",
+        "prompt": {
+          "ru": "Как проверить результат цепного правила?",
+          "en": "How can the chain-rule result be checked?"
+        },
+        "options": [
+          {
+            "ru": "Повторно выделить обе функции и их производные",
+            "en": "Identify both functions and their derivatives again"
+          },
+          {
+            "ru": "Сравнить длину формул",
+            "en": "Compare formula lengths"
+          },
+          {
+            "ru": "Убрать множители",
+            "en": "Remove the factors"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Проверка шагов помогает найти пропущенный множитель.",
+          "en": "Checking steps can reveal a missing factor."
+        },
+        "sourceId": "material-math"
+      },
+      {
+        "id": "math-t1-q6",
+        "prompt": {
+          "ru": "Найдите производную 5x².",
+          "en": "Find the derivative of 5x²."
+        },
+        "options": [
+          {
+            "ru": "5x",
+            "en": "5x"
+          },
+          {
+            "ru": "10x",
+            "en": "10x"
+          },
+          {
+            "ru": "10x²",
+            "en": "10x²"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "По степенному правилу получаем 5·2x.",
+          "en": "The power rule gives 5·2x."
+        },
+        "sourceId": "material-math"
+      }
+    ],
+    "topicId": "math-topic-1",
+    "sourceIds": ["material-math"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-english",
+    "courseId": "english",
+    "title": {
+      "ru": "Аргументация в переговорах",
+      "en": "Argumentation in negotiations"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 12,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+      "en": "What should you do before stating a final answer?"
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+      "en": "Check your reasoning against the source and apply the rule to an example."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+          "en": "What should you do before stating a final answer?"
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+          "en": "Check your reasoning against the source and apply the rule to an example."
+        },
+        "sourceId": "material-english"
+      },
+      {
+        "id": "english-t1-q2",
+        "prompt": {
+          "ru": "Какая фраза вводит предложение?",
+          "en": "Which phrase introduces a proposal?"
+        },
+        "options": [
+          {
+            "ru": "We propose a joint review.",
+            "en": "We propose a joint review."
+          },
+          {
+            "ru": "The meeting ended yesterday.",
+            "en": "The meeting ended yesterday."
+          },
+          {
+            "ru": "Where is the station?",
+            "en": "Where is the station?"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "We propose вводит предложение.",
+          "en": "We propose introduces a proposal."
+        },
+        "sourceId": "material-english"
+      },
+      {
+        "id": "english-t1-q3",
+        "prompt": {
+          "ru": "Как запросить уточнение?",
+          "en": "How can clarification be requested?"
+        },
+        "options": [
+          {
+            "ru": "I reject everything.",
+            "en": "I reject everything."
+          },
+          {
+            "ru": "Could you clarify the deadline?",
+            "en": "Could you clarify the deadline?"
+          },
+          {
+            "ru": "We have left.",
+            "en": "We have left."
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Вопрос уточняет предмет обсуждения.",
+          "en": "The question clarifies the point under discussion."
+        },
+        "sourceId": "material-english"
+      },
+      {
+        "id": "english-t1-q4",
+        "prompt": {
+          "ru": "Как подкрепить позицию?",
+          "en": "How can a position be supported?"
+        },
+        "options": [
+          {
+            "ru": "Повторить тезис громче",
+            "en": "Repeat it louder"
+          },
+          {
+            "ru": "Заменить аргумент личной оценкой",
+            "en": "Replace reasons with personal judgements"
+          },
+          {
+            "ru": "Связать тезис с основанием и примером",
+            "en": "Connect a claim with a reason and example"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Используйте claim → reason → evidence.",
+          "en": "Use claim → reason → evidence."
+        },
+        "sourceId": "material-english"
+      },
+      {
+        "id": "english-t1-q5",
+        "prompt": {
+          "ru": "Какая фраза вводит основание позиции?",
+          "en": "Which sentence introduces the basis for a position?"
+        },
+        "options": [
+          {
+            "ru": "Our position is based on the shared timetable.",
+            "en": "Our position is based on the shared timetable."
+          },
+          {
+            "ru": "That is all.",
+            "en": "That is all."
+          },
+          {
+            "ru": "Never mind.",
+            "en": "Never mind."
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Объясните основание предложения.",
+          "en": "Explain the basis for the proposal."
+        },
+        "sourceId": "material-english"
+      },
+      {
+        "id": "english-t1-q6",
+        "prompt": {
+          "ru": "Что сделать перед ответом на возражение?",
+          "en": "What should precede a reply to an objection?"
+        },
+        "options": [
+          {
+            "ru": "Сразу сменить тему",
+            "en": "Immediately change the subject"
+          },
+          {
+            "ru": "Проверить понимание позиции партнёра",
+            "en": "Check understanding of the other position"
+          },
+          {
+            "ru": "Приписать партнёру новую позицию",
+            "en": "Attribute a new position to the other speaker"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Уточнение помогает избежать ложного спора.",
+          "en": "Clarification helps avoid a misunderstanding."
+        },
+        "sourceId": "material-english"
+      }
+    ],
+    "topicId": "english-topic-1",
+    "sourceIds": ["material-english"],
+    "language": "EN"
+  },
+  {
+    "id": "practice-cards",
+    "courseId": "law",
+    "title": {
+      "ru": "Термины: Толкование международных договоров",
+      "en": "Terms: Treaty interpretation"
+    },
+    "kind": "cards",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+      "en": "What should you do before stating a final answer?"
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+      "en": "Check your reasoning against the source and apply the rule to an example."
+    },
+    "cards": [
+      {
+        "ru": "Контекст → Связанные части текста.",
+        "en": "Context → Related passages."
+      },
+      {
+        "ru": "Объект и цель → Проверяются вместе с текстом.",
+        "en": "Object and purpose → Considered with the text."
+      },
+      {
+        "ru": "Допущение → Явно обозначенное неизвестное условие.",
+        "en": "Assumption → An explicit uncertain condition."
+      },
+      {
+        "ru": "Тезис → Позиция, которую обосновывают.",
+        "en": "Claim → A position to justify."
+      },
+      {
+        "ru": "Аргумент → Связывает основание и вывод.",
+        "en": "Argument → Connects a basis with a conclusion."
+      },
+      {
+        "ru": "Источник → Позволяет проверить основание.",
+        "en": "Source → Makes the basis checkable."
+      },
+      {
+        "ru": "Правовой вопрос → Вопрос, на который отвечает разбор.",
+        "en": "Legal issue → The issue addressed by an analysis."
+      },
+      {
+        "ru": "Оговорка → Показывает пределы вывода.",
+        "en": "Qualification → States the limits of a conclusion."
+      }
+    ],
+    "questions": [],
+    "topicId": "law-topic-1",
+    "sourceIds": ["material-law-checklist"]
+  },
+  {
+    "id": "practice-task",
+    "courseId": "math",
+    "title": {
+      "ru": "Параметризованная задача",
+      "en": "Parameterized task"
+    },
+    "kind": "task",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 8,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Найдите производную f(x)=3x².",
+      "en": "Find the derivative of f(x)=3x²."
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Степенное правило: (ax²)′=2ax. При a=3 ответ 6x.",
+      "en": "Power rule: (ax²)′=2ax. For a=3, the answer is 6x."
+    },
+    "cards": [
+      {
+        "ru": "Тезис → позиция, которую вы обосновываете",
+        "en": "Claim → the position you justify"
+      },
+      {
+        "ru": "Источник → подтверждение фактического основания",
+        "en": "Source → support for the factual basis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Найдите производную f(x)=3x².",
+          "en": "Find the derivative of f(x)=3x²."
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Степенное правило: (ax²)′=2ax. При a=3 ответ 6x.",
+          "en": "Power rule: (ax²)′=2ax. For a=3, the answer is 6x."
+        }
+      }
+    ],
+    "taskTemplate": "derivative",
+    "topicId": "math-topic-1"
+  },
+  {
+    "id": "practice-mistakes",
+    "courseId": "law",
+    "title": {
+      "ru": "Разбор типичной ошибки",
+      "en": "Common mistake analysis"
+    },
+    "kind": "mistakes",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 8,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Студент выбрал трактовку только по заголовку договора. Найдите пропущенные шаги.",
+      "en": "A student selected a reading from the treaty title alone. Identify the missing steps."
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Рассмотрите формулировку, связанные положения и контекст. Свяжите основания с выводом.",
+      "en": "Examine the wording, related provisions and context. Connect the basis with the conclusion."
+    },
+    "cards": [
+      {
+        "ru": "Тезис → позиция, которую вы обосновываете",
+        "en": "Claim → the position you justify"
+      },
+      {
+        "ru": "Источник → подтверждение фактического основания",
+        "en": "Source → support for the factual basis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+          "en": "What should you do before stating a final answer?"
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+          "en": "Check your reasoning against the source and apply the rule to an example."
+        }
+      }
+    ],
+    "topicId": "law-topic-1",
+    "sourceIds": ["material-law"]
+  },
+  {
+    "id": "practice-oral",
+    "courseId": "law",
+    "title": {
+      "ru": "Устный опрос",
+      "en": "Oral examination"
+    },
+    "kind": "oral",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 8,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Объясните вслух связь текста договора и контекста. Приведите пример и назовите ограничение вывода.",
+      "en": "Explain aloud the connection between treaty wording and context. Give an example and a limit of the conclusion."
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "В ответе есть правило, пример, источник и обозначенная неопределённость. Сравните свой ответ с этими признаками.",
+      "en": "The response includes a rule, example, source and uncertainty. Compare your response with these features."
+    },
+    "cards": [
+      {
+        "ru": "Тезис → позиция, которую вы обосновываете",
+        "en": "Claim → the position you justify"
+      },
+      {
+        "ru": "Источник → подтверждение фактического основания",
+        "en": "Source → support for the factual basis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+          "en": "What should you do before stating a final answer?"
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+          "en": "Check your reasoning against the source and apply the rule to an example."
+        }
+      }
+    ],
+    "topicId": "law-topic-1",
+    "sourceIds": ["material-law"]
+  },
+  {
+    "id": "practice-exam",
+    "courseId": "law",
+    "title": {
+      "ru": "Контроль: анализ правовой позиции",
+      "en": "Assessment: analysing a legal position"
+    },
+    "kind": "exam",
+    "policy": "exam",
+    "difficulty": "basic",
+    "minutes": 25,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+      "en": "What should you do before stating a final answer?"
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+      "en": "Check your reasoning against the source and apply the rule to an example."
+    },
+    "cards": [
+      {
+        "ru": "Тезис → позиция, которую вы обосновываете",
+        "en": "Claim → the position you justify"
+      },
+      {
+        "ru": "Источник → подтверждение фактического основания",
+        "en": "Source → support for the factual basis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "law-t1-q2",
+        "prompt": {
+          "ru": "Что входит в контекст договора?",
+          "en": "What belongs to the treaty context?"
+        },
+        "options": [
+          {
+            "ru": "Преамбула и приложения",
+            "en": "The preamble and annexes"
+          },
+          {
+            "ru": "Только название",
+            "en": "Only the title"
+          },
+          {
+            "ru": "Любая публикация в СМИ",
+            "en": "Any media report"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Нельзя читать спорную фразу изолированно.",
+          "en": "A disputed phrase should not be read in isolation."
+        },
+        "sourceId": "material-law"
+      },
+      {
+        "id": "law-t1-q3",
+        "prompt": {
+          "ru": "Как использовать объект и цель договора?",
+          "en": "How should object and purpose be used?"
+        },
+        "options": [
+          {
+            "ru": "Вместо текста",
+            "en": "Instead of the text"
+          },
+          {
+            "ru": "Вместе с текстом и контекстом",
+            "en": "With the text and context"
+          },
+          {
+            "ru": "Только после голосования",
+            "en": "Only after a vote"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Цель помогает целостному чтению договора.",
+          "en": "Purpose supports a coherent reading."
+        },
+        "sourceId": "material-law"
+      },
+      {
+        "id": "law-t2-q2",
+        "prompt": {
+          "ru": "А отправило уведомление 1 декабря, Б получило 3 декабря. Какой факт нельзя подменять?",
+          "en": "A sent notice on 1 December; B received it on 3 December. What distinction matters?"
+        },
+        "options": [
+          {
+            "ru": "Получение не равно отправке",
+            "en": "Receipt is not dispatch"
+          },
+          {
+            "ru": "Все даты одинаковы",
+            "en": "All dates are equivalent"
+          },
+          {
+            "ru": "Даты можно не учитывать",
+            "en": "Dates can be ignored"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Применяйте положение к факту, указанному в условии.",
+          "en": "Apply the provision to the fact specified in the scenario."
+        },
+        "sourceId": "material-law-2"
+      },
+      {
+        "id": "law-t2-q3",
+        "prompt": {
+          "ru": "Чем факт отличается от правового вывода?",
+          "en": "How does a fact differ from a legal conclusion?"
+        },
+        "options": [
+          {
+            "ru": "Факт всегда является процентом",
+            "en": "A fact is always a percentage"
+          },
+          {
+            "ru": "Факт описывает событие, вывод применяет правило",
+            "en": "A fact describes an event; a conclusion applies a rule"
+          },
+          {
+            "ru": "Разницы нет",
+            "en": "There is no difference"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Разделяйте события и их оценку.",
+          "en": "Separate events from their evaluation."
+        },
+        "sourceId": "material-law-2"
+      },
+      {
+        "id": "law-t3-q2",
+        "prompt": {
+          "ru": "«Обмен данными» не определён в условном договоре. С чего начать?",
+          "en": "A fictional treaty leaves “data exchange” undefined. Where should you start?"
+        },
+        "options": [
+          {
+            "ru": "С употребления термина и контекста",
+            "en": "With use of the term and context"
+          },
+          {
+            "ru": "С самого широкого значения без анализа",
+            "en": "With the broadest meaning without analysis"
+          },
+          {
+            "ru": "С удаления спорного пункта",
+            "en": "By deleting the clause"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Рассмотрите связанные положения.",
+          "en": "Examine related provisions."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q3",
+        "prompt": {
+          "ru": "Зачем рассматривать альтернативный аргумент?",
+          "en": "Why consider an alternative argument?"
+        },
+        "options": [
+          {
+            "ru": "Чтобы увеличить число абзацев",
+            "en": "To add paragraphs"
+          },
+          {
+            "ru": "Чтобы проверить своё обоснование",
+            "en": "To examine your own reasoning"
+          },
+          {
+            "ru": "Чтобы обязательно отказаться от позиции",
+            "en": "To necessarily abandon your position"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Сравнение выявляет необоснованные переходы.",
+          "en": "Comparison can expose unsupported steps."
+        },
+        "sourceId": "material-law-3"
+      }
+    ],
+    "topicId": "law-topic-1",
+    "sourceIds": ["material-law", "material-law-2", "material-law-3"]
+  },
+  {
+    "id": "practice-law-2",
+    "courseId": "law",
+    "title": {
+      "ru": "Разбор правовой позиции",
+      "en": "Analysing a legal position"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "А отправило уведомление 1 декабря, Б получило 3 декабря. Какой факт нельзя подменять?",
+      "en": "A sent notice on 1 December; B received it on 3 December. What distinction matters?"
+    },
+    "options": [
+      {
+        "ru": "Получение не равно отправке",
+        "en": "Receipt is not dispatch"
+      },
+      {
+        "ru": "Все даты одинаковы",
+        "en": "All dates are equivalent"
+      },
+      {
+        "ru": "Даты можно не учитывать",
+        "en": "Dates can be ignored"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Применяйте положение к факту, указанному в условии.",
+      "en": "Apply the provision to the fact specified in the scenario."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "law-t2-q2",
+        "prompt": {
+          "ru": "А отправило уведомление 1 декабря, Б получило 3 декабря. Какой факт нельзя подменять?",
+          "en": "A sent notice on 1 December; B received it on 3 December. What distinction matters?"
+        },
+        "options": [
+          {
+            "ru": "Получение не равно отправке",
+            "en": "Receipt is not dispatch"
+          },
+          {
+            "ru": "Все даты одинаковы",
+            "en": "All dates are equivalent"
+          },
+          {
+            "ru": "Даты можно не учитывать",
+            "en": "Dates can be ignored"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Применяйте положение к факту, указанному в условии.",
+          "en": "Apply the provision to the fact specified in the scenario."
+        },
+        "sourceId": "material-law-2"
+      },
+      {
+        "id": "law-t2-q3",
+        "prompt": {
+          "ru": "Чем факт отличается от правового вывода?",
+          "en": "How does a fact differ from a legal conclusion?"
+        },
+        "options": [
+          {
+            "ru": "Факт всегда является процентом",
+            "en": "A fact is always a percentage"
+          },
+          {
+            "ru": "Факт описывает событие, вывод применяет правило",
+            "en": "A fact describes an event; a conclusion applies a rule"
+          },
+          {
+            "ru": "Разницы нет",
+            "en": "There is no difference"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Разделяйте события и их оценку.",
+          "en": "Separate events from their evaluation."
+        },
+        "sourceId": "material-law-2"
+      },
+      {
+        "id": "law-t2-q4",
+        "prompt": {
+          "ru": "Как оформить ссылку на источник?",
+          "en": "How should a source be identified?"
+        },
+        "options": [
+          {
+            "ru": "Только «из интернета»",
+            "en": "Only “from the internet”"
+          },
+          {
+            "ru": "Только название курса",
+            "en": "Only the course name"
+          },
+          {
+            "ru": "Название, версия и используемое положение",
+            "en": "Title, version and relevant provision"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Ссылка должна позволять найти основание.",
+          "en": "The reference should make the basis findable."
+        },
+        "sourceId": "material-law-2"
+      },
+      {
+        "id": "law-t2-q5",
+        "prompt": {
+          "ru": "Нужный факт отсутствует в кейсе. Что делать?",
+          "en": "A necessary fact is missing. What next?"
+        },
+        "options": [
+          {
+            "ru": "Обозначить допущение",
+            "en": "State an assumption"
+          },
+          {
+            "ru": "Придумать факт и скрыть это",
+            "en": "Invent it without disclosure"
+          },
+          {
+            "ru": "Игнорировать пробел",
+            "en": "Ignore the gap"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Укажите влияние допущения на вывод.",
+          "en": "Explain how the assumption affects the conclusion."
+        },
+        "sourceId": "material-law-2"
+      },
+      {
+        "id": "law-t2-q6",
+        "prompt": {
+          "ru": "Выберите структуру краткого разбора.",
+          "en": "Choose a short case-analysis structure."
+        },
+        "options": [
+          {
+            "ru": "Вывод и повтор вывода",
+            "en": "A conclusion repeated"
+          },
+          {
+            "ru": "Вопрос → правило → факты → применение → вывод",
+            "en": "Issue → rule → facts → application → conclusion"
+          },
+          {
+            "ru": "Несвязанные цитаты",
+            "en": "Unrelated quotations"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Структура связывает правило с задачей.",
+          "en": "A structure connects the rule with the issue."
+        },
+        "sourceId": "material-law-2"
+      }
+    ],
+    "topicId": "law-topic-2",
+    "sourceIds": ["material-law-2"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-law-3",
+    "courseId": "law",
+    "title": {
+      "ru": "Записка по учебному кейсу",
+      "en": "Writing a case note"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "«Обмен данными» не определён в условном договоре. С чего начать?",
+      "en": "A fictional treaty leaves “data exchange” undefined. Where should you start?"
+    },
+    "options": [
+      {
+        "ru": "С употребления термина и контекста",
+        "en": "With use of the term and context"
+      },
+      {
+        "ru": "С самого широкого значения без анализа",
+        "en": "With the broadest meaning without analysis"
+      },
+      {
+        "ru": "С удаления спорного пункта",
+        "en": "By deleting the clause"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Рассмотрите связанные положения.",
+      "en": "Examine related provisions."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "law-t3-q2",
+        "prompt": {
+          "ru": "«Обмен данными» не определён в условном договоре. С чего начать?",
+          "en": "A fictional treaty leaves “data exchange” undefined. Where should you start?"
+        },
+        "options": [
+          {
+            "ru": "С употребления термина и контекста",
+            "en": "With use of the term and context"
+          },
+          {
+            "ru": "С самого широкого значения без анализа",
+            "en": "With the broadest meaning without analysis"
+          },
+          {
+            "ru": "С удаления спорного пункта",
+            "en": "By deleting the clause"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Рассмотрите связанные положения.",
+          "en": "Examine related provisions."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q3",
+        "prompt": {
+          "ru": "Зачем рассматривать альтернативный аргумент?",
+          "en": "Why consider an alternative argument?"
+        },
+        "options": [
+          {
+            "ru": "Чтобы увеличить число абзацев",
+            "en": "To add paragraphs"
+          },
+          {
+            "ru": "Чтобы проверить своё обоснование",
+            "en": "To examine your own reasoning"
+          },
+          {
+            "ru": "Чтобы обязательно отказаться от позиции",
+            "en": "To necessarily abandon your position"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Сравнение выявляет необоснованные переходы.",
+          "en": "Comparison can expose unsupported steps."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q4",
+        "prompt": {
+          "ru": "Что должно быть в заключении записки?",
+          "en": "What belongs in the conclusion?"
+        },
+        "options": [
+          {
+            "ru": "Новые неподтверждённые факты",
+            "en": "New unsupported facts"
+          },
+          {
+            "ru": "Только повтор заголовка",
+            "en": "Only the heading repeated"
+          },
+          {
+            "ru": "Ответ и существенные оговорки",
+            "en": "An answer and material qualifications"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Подведите итог проведённому анализу.",
+          "en": "Summarize the analysis already made."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q5",
+        "prompt": {
+          "ru": "Как описать помощь ИИ в самооценке?",
+          "en": "How should assistance be described?"
+        },
+        "options": [
+          {
+            "ru": "Указать конкретные шаги и свой вклад",
+            "en": "Identify assisted steps and your own contribution"
+          },
+          {
+            "ru": "Скрыть источники",
+            "en": "Hide the sources"
+          },
+          {
+            "ru": "Передать весь личный диалог преподавателю",
+            "en": "Send the entire private conversation to the teacher"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Самооценка объясняет процесс без раскрытия личной переписки.",
+          "en": "Self-assessment explains the process without exposing private messages."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q6",
+        "prompt": {
+          "ru": "Как дорабатывать работу после комментария?",
+          "en": "How should work be revised after feedback?"
+        },
+        "options": [
+          {
+            "ru": "Изменить только шрифт",
+            "en": "Only change the font"
+          },
+          {
+            "ru": "Связать правки с замечаниями",
+            "en": "Connect revisions to the feedback"
+          },
+          {
+            "ru": "Удалить ссылки",
+            "en": "Remove references"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Отвечайте на содержательные замечания.",
+          "en": "Address substantive feedback."
+        },
+        "sourceId": "material-law-3"
+      }
+    ],
+    "topicId": "law-topic-3",
+    "sourceIds": ["material-law-3"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-law-draft",
+    "courseId": "law",
+    "title": {
+      "ru": "Итоговая проверка",
+      "en": "Final assessment"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": false,
+    "prompt": {
+      "ru": "«Обмен данными» не определён в условном договоре. С чего начать?",
+      "en": "A fictional treaty leaves “data exchange” undefined. Where should you start?"
+    },
+    "options": [
+      {
+        "ru": "С употребления термина и контекста",
+        "en": "With use of the term and context"
+      },
+      {
+        "ru": "С самого широкого значения без анализа",
+        "en": "With the broadest meaning without analysis"
+      },
+      {
+        "ru": "С удаления спорного пункта",
+        "en": "By deleting the clause"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Рассмотрите связанные положения.",
+      "en": "Examine related provisions."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "law-t3-q2",
+        "prompt": {
+          "ru": "«Обмен данными» не определён в условном договоре. С чего начать?",
+          "en": "A fictional treaty leaves “data exchange” undefined. Where should you start?"
+        },
+        "options": [
+          {
+            "ru": "С употребления термина и контекста",
+            "en": "With use of the term and context"
+          },
+          {
+            "ru": "С самого широкого значения без анализа",
+            "en": "With the broadest meaning without analysis"
+          },
+          {
+            "ru": "С удаления спорного пункта",
+            "en": "By deleting the clause"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Рассмотрите связанные положения.",
+          "en": "Examine related provisions."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q3",
+        "prompt": {
+          "ru": "Зачем рассматривать альтернативный аргумент?",
+          "en": "Why consider an alternative argument?"
+        },
+        "options": [
+          {
+            "ru": "Чтобы увеличить число абзацев",
+            "en": "To add paragraphs"
+          },
+          {
+            "ru": "Чтобы проверить своё обоснование",
+            "en": "To examine your own reasoning"
+          },
+          {
+            "ru": "Чтобы обязательно отказаться от позиции",
+            "en": "To necessarily abandon your position"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Сравнение выявляет необоснованные переходы.",
+          "en": "Comparison can expose unsupported steps."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q4",
+        "prompt": {
+          "ru": "Что должно быть в заключении записки?",
+          "en": "What belongs in the conclusion?"
+        },
+        "options": [
+          {
+            "ru": "Новые неподтверждённые факты",
+            "en": "New unsupported facts"
+          },
+          {
+            "ru": "Только повтор заголовка",
+            "en": "Only the heading repeated"
+          },
+          {
+            "ru": "Ответ и существенные оговорки",
+            "en": "An answer and material qualifications"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Подведите итог проведённому анализу.",
+          "en": "Summarize the analysis already made."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q5",
+        "prompt": {
+          "ru": "Как описать помощь ИИ в самооценке?",
+          "en": "How should assistance be described?"
+        },
+        "options": [
+          {
+            "ru": "Указать конкретные шаги и свой вклад",
+            "en": "Identify assisted steps and your own contribution"
+          },
+          {
+            "ru": "Скрыть источники",
+            "en": "Hide the sources"
+          },
+          {
+            "ru": "Передать весь личный диалог преподавателю",
+            "en": "Send the entire private conversation to the teacher"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Самооценка объясняет процесс без раскрытия личной переписки.",
+          "en": "Self-assessment explains the process without exposing private messages."
+        },
+        "sourceId": "material-law-3"
+      },
+      {
+        "id": "law-t3-q6",
+        "prompt": {
+          "ru": "Как дорабатывать работу после комментария?",
+          "en": "How should work be revised after feedback?"
+        },
+        "options": [
+          {
+            "ru": "Изменить только шрифт",
+            "en": "Only change the font"
+          },
+          {
+            "ru": "Связать правки с замечаниями",
+            "en": "Connect revisions to the feedback"
+          },
+          {
+            "ru": "Удалить ссылки",
+            "en": "Remove references"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Отвечайте на содержательные замечания.",
+          "en": "Address substantive feedback."
+        },
+        "sourceId": "material-law-3"
+      }
+    ],
+    "topicId": "law-topic-3",
+    "sourceIds": ["material-law-3"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-math-2",
+    "courseId": "math",
+    "title": {
+      "ru": "Произведение и частное",
+      "en": "Products and quotients"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Выберите правило для (uv)′.",
+      "en": "Choose the rule for (uv)′."
+    },
+    "options": [
+      {
+        "ru": "u′v+uv′",
+        "en": "u′v+uv′"
+      },
+      {
+        "ru": "u′v′",
+        "en": "u′v′"
+      },
+      {
+        "ru": "u′+v′",
+        "en": "u′+v′"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Учитывается изменение обоих множителей.",
+      "en": "Both factors contribute to the change."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "math-t2-q2",
+        "prompt": {
+          "ru": "Выберите правило для (uv)′.",
+          "en": "Choose the rule for (uv)′."
+        },
+        "options": [
+          {
+            "ru": "u′v+uv′",
+            "en": "u′v+uv′"
+          },
+          {
+            "ru": "u′v′",
+            "en": "u′v′"
+          },
+          {
+            "ru": "u′+v′",
+            "en": "u′+v′"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Учитывается изменение обоих множителей.",
+          "en": "Both factors contribute to the change."
+        },
+        "sourceId": "material-math-2"
+      },
+      {
+        "id": "math-t2-q3",
+        "prompt": {
+          "ru": "Найдите производную x²·sin x.",
+          "en": "Find the derivative of x²·sin x."
+        },
+        "options": [
+          {
+            "ru": "2x·cos x",
+            "en": "2x·cos x"
+          },
+          {
+            "ru": "2x·sin x+x²·cos x",
+            "en": "2x·sin x+x²·cos x"
+          },
+          {
+            "ru": "x²·cos x",
+            "en": "x²·cos x"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Примените правило произведения.",
+          "en": "Apply the product rule."
+        },
+        "sourceId": "material-math-2"
+      },
+      {
+        "id": "math-t2-q4",
+        "prompt": {
+          "ru": "Какой знаменатель в производной u/v?",
+          "en": "What denominator occurs in the derivative of u/v?"
+        },
+        "options": [
+          {
+            "ru": "v′",
+            "en": "v′"
+          },
+          {
+            "ru": "u²",
+            "en": "u²"
+          },
+          {
+            "ru": "v², где v≠0",
+            "en": "v², where v≠0"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Проверьте ненулевой знаменатель исходной функции.",
+          "en": "Check the nonzero denominator of the original function."
+        },
+        "sourceId": "material-math-2"
+      },
+      {
+        "id": "math-t2-q5",
+        "prompt": {
+          "ru": "Найдите ошибку: (x²·sin x)′=2x·cos x.",
+          "en": "Find the error: (x²·sin x)′=2x·cos x."
+        },
+        "options": [
+          {
+            "ru": "Производные ошибочно перемножены",
+            "en": "The derivatives were incorrectly multiplied"
+          },
+          {
+            "ru": "Слишком много слагаемых",
+            "en": "There are too many terms"
+          },
+          {
+            "ru": "Не хватает числовой подстановки",
+            "en": "A numerical substitution is missing"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Нужна сумма двух произведений.",
+          "en": "A sum of two products is needed."
+        },
+        "sourceId": "material-math-2"
+      },
+      {
+        "id": "math-t2-q6",
+        "prompt": {
+          "ru": "Найдите производную (x²+1)/x, x≠0.",
+          "en": "Find the derivative of (x²+1)/x, x≠0."
+        },
+        "options": [
+          {
+            "ru": "2",
+            "en": "2"
+          },
+          {
+            "ru": "1−1/x²",
+            "en": "1−1/x²"
+          },
+          {
+            "ru": "1+1/x²",
+            "en": "1+1/x²"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Перепишите выражение как x+1/x.",
+          "en": "Rewrite it as x+1/x."
+        },
+        "sourceId": "material-math-2"
+      }
+    ],
+    "topicId": "math-topic-2",
+    "sourceIds": ["material-math-2"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-math-3",
+    "courseId": "math",
+    "title": {
+      "ru": "Исследование функции",
+      "en": "Studying a function"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Где производная x²−4x+3 равна нулю?",
+      "en": "Where is the derivative of x²−4x+3 zero?"
+    },
+    "options": [
+      {
+        "ru": "x=2",
+        "en": "x=2"
+      },
+      {
+        "ru": "x=4",
+        "en": "x=4"
+      },
+      {
+        "ru": "x=−2",
+        "en": "x=−2"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Решите 2x−4=0.",
+      "en": "Solve 2x−4=0."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "math-t3-q2",
+        "prompt": {
+          "ru": "Где производная x²−4x+3 равна нулю?",
+          "en": "Where is the derivative of x²−4x+3 zero?"
+        },
+        "options": [
+          {
+            "ru": "x=2",
+            "en": "x=2"
+          },
+          {
+            "ru": "x=4",
+            "en": "x=4"
+          },
+          {
+            "ru": "x=−2",
+            "en": "x=−2"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Решите 2x−4=0.",
+          "en": "Solve 2x−4=0."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q3",
+        "prompt": {
+          "ru": "Как меняется x²−4x+3 около x=2?",
+          "en": "How does x²−4x+3 change around x=2?"
+        },
+        "options": [
+          {
+            "ru": "Всегда убывает",
+            "en": "It always decreases"
+          },
+          {
+            "ru": "Убывает, затем возрастает",
+            "en": "It decreases, then increases"
+          },
+          {
+            "ru": "Возрастает, затем убывает",
+            "en": "It increases, then decreases"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Производная меняет знак с минуса на плюс.",
+          "en": "The derivative changes from negative to positive."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q4",
+        "prompt": {
+          "ru": "Достаточно ли f′(a)=0 для вывода об экстремуме?",
+          "en": "Is f′(a)=0 sufficient to prove an extremum?"
+        },
+        "options": [
+          {
+            "ru": "Да, всегда",
+            "en": "Yes, always"
+          },
+          {
+            "ru": "Да, если формула короткая",
+            "en": "Yes, if the formula is short"
+          },
+          {
+            "ru": "Нет, нужна дополнительная проверка",
+            "en": "No, an additional check is needed"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "У x³ в нуле нет экстремума.",
+          "en": "The function x³ has no extremum at zero."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q5",
+        "prompt": {
+          "ru": "Что проверять для максимума на отрезке?",
+          "en": "What should be checked for a maximum on a closed interval?"
+        },
+        "options": [
+          {
+            "ru": "Критические точки и концы",
+            "en": "Critical points and endpoints"
+          },
+          {
+            "ru": "Только середину",
+            "en": "Only the midpoint"
+          },
+          {
+            "ru": "Только свободный член",
+            "en": "Only the constant term"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Сравните все допустимые кандидаты.",
+          "en": "Compare all admissible candidates."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q6",
+        "prompt": {
+          "ru": "Как закончить прикладное исследование функции?",
+          "en": "How should an applied function study be concluded?"
+        },
+        "options": [
+          {
+            "ru": "Считать один ответ универсальным",
+            "en": "Treat one answer as universal"
+          },
+          {
+            "ru": "Проверить ограничения модели и единицы",
+            "en": "Check model constraints and units"
+          },
+          {
+            "ru": "Убрать условия задачи",
+            "en": "Remove the task conditions"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Свяжите результат с исходными условиями.",
+          "en": "Connect the result to the original conditions."
+        },
+        "sourceId": "material-math-3"
+      }
+    ],
+    "topicId": "math-topic-3",
+    "sourceIds": ["material-math-3"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-math-draft",
+    "courseId": "math",
+    "title": {
+      "ru": "Итоговая проверка",
+      "en": "Final assessment"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": false,
+    "prompt": {
+      "ru": "Где производная x²−4x+3 равна нулю?",
+      "en": "Where is the derivative of x²−4x+3 zero?"
+    },
+    "options": [
+      {
+        "ru": "x=2",
+        "en": "x=2"
+      },
+      {
+        "ru": "x=4",
+        "en": "x=4"
+      },
+      {
+        "ru": "x=−2",
+        "en": "x=−2"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Решите 2x−4=0.",
+      "en": "Solve 2x−4=0."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "math-t3-q2",
+        "prompt": {
+          "ru": "Где производная x²−4x+3 равна нулю?",
+          "en": "Where is the derivative of x²−4x+3 zero?"
+        },
+        "options": [
+          {
+            "ru": "x=2",
+            "en": "x=2"
+          },
+          {
+            "ru": "x=4",
+            "en": "x=4"
+          },
+          {
+            "ru": "x=−2",
+            "en": "x=−2"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Решите 2x−4=0.",
+          "en": "Solve 2x−4=0."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q3",
+        "prompt": {
+          "ru": "Как меняется x²−4x+3 около x=2?",
+          "en": "How does x²−4x+3 change around x=2?"
+        },
+        "options": [
+          {
+            "ru": "Всегда убывает",
+            "en": "It always decreases"
+          },
+          {
+            "ru": "Убывает, затем возрастает",
+            "en": "It decreases, then increases"
+          },
+          {
+            "ru": "Возрастает, затем убывает",
+            "en": "It increases, then decreases"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Производная меняет знак с минуса на плюс.",
+          "en": "The derivative changes from negative to positive."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q4",
+        "prompt": {
+          "ru": "Достаточно ли f′(a)=0 для вывода об экстремуме?",
+          "en": "Is f′(a)=0 sufficient to prove an extremum?"
+        },
+        "options": [
+          {
+            "ru": "Да, всегда",
+            "en": "Yes, always"
+          },
+          {
+            "ru": "Да, если формула короткая",
+            "en": "Yes, if the formula is short"
+          },
+          {
+            "ru": "Нет, нужна дополнительная проверка",
+            "en": "No, an additional check is needed"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "У x³ в нуле нет экстремума.",
+          "en": "The function x³ has no extremum at zero."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q5",
+        "prompt": {
+          "ru": "Что проверять для максимума на отрезке?",
+          "en": "What should be checked for a maximum on a closed interval?"
+        },
+        "options": [
+          {
+            "ru": "Критические точки и концы",
+            "en": "Critical points and endpoints"
+          },
+          {
+            "ru": "Только середину",
+            "en": "Only the midpoint"
+          },
+          {
+            "ru": "Только свободный член",
+            "en": "Only the constant term"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Сравните все допустимые кандидаты.",
+          "en": "Compare all admissible candidates."
+        },
+        "sourceId": "material-math-3"
+      },
+      {
+        "id": "math-t3-q6",
+        "prompt": {
+          "ru": "Как закончить прикладное исследование функции?",
+          "en": "How should an applied function study be concluded?"
+        },
+        "options": [
+          {
+            "ru": "Считать один ответ универсальным",
+            "en": "Treat one answer as universal"
+          },
+          {
+            "ru": "Проверить ограничения модели и единицы",
+            "en": "Check model constraints and units"
+          },
+          {
+            "ru": "Убрать условия задачи",
+            "en": "Remove the task conditions"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Свяжите результат с исходными условиями.",
+          "en": "Connect the result to the original conditions."
+        },
+        "sourceId": "material-math-3"
+      }
+    ],
+    "topicId": "math-topic-3",
+    "sourceIds": ["material-math-3"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-english-2",
+    "courseId": "english",
+    "title": {
+      "ru": "Вежливое несогласие и компромисс",
+      "en": "Polite disagreement and compromise"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Выберите вежливое несогласие.",
+      "en": "Choose a polite disagreement."
+    },
+    "options": [
+      {
+        "ru": "I see your point; however, we have a different concern.",
+        "en": "I see your point; however, we have a different concern."
+      },
+      {
+        "ru": "You are obviously wrong.",
+        "en": "You are obviously wrong."
+      },
+      {
+        "ru": "This is nonsense.",
+        "en": "This is nonsense."
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Сначала признайте позицию, затем обозначьте разногласие.",
+      "en": "Acknowledge the point before stating a disagreement."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "english-t2-q2",
+        "prompt": {
+          "ru": "Выберите вежливое несогласие.",
+          "en": "Choose a polite disagreement."
+        },
+        "options": [
+          {
+            "ru": "I see your point; however, we have a different concern.",
+            "en": "I see your point; however, we have a different concern."
+          },
+          {
+            "ru": "You are obviously wrong.",
+            "en": "You are obviously wrong."
+          },
+          {
+            "ru": "This is nonsense.",
+            "en": "This is nonsense."
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Сначала признайте позицию, затем обозначьте разногласие.",
+          "en": "Acknowledge the point before stating a disagreement."
+        },
+        "sourceId": "material-english-2"
+      },
+      {
+        "id": "english-t2-q3",
+        "prompt": {
+          "ru": "Как предложить компромисс?",
+          "en": "How can a compromise be proposed?"
+        },
+        "options": [
+          {
+            "ru": "There is nothing to discuss.",
+            "en": "There is nothing to discuss."
+          },
+          {
+            "ru": "Could we consider a phased approach?",
+            "en": "Could we consider a phased approach?"
+          },
+          {
+            "ru": "Accept it immediately.",
+            "en": "Accept it immediately."
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Вопрос приглашает обсудить вариант.",
+          "en": "The question invites discussion of an option."
+        },
+        "sourceId": "material-english-2"
+      },
+      {
+        "id": "english-t2-q4",
+        "prompt": {
+          "ru": "Как проверить понимание срока?",
+          "en": "How can understanding of a deadline be checked?"
+        },
+        "options": [
+          {
+            "ru": "I assume everyone agrees.",
+            "en": "I assume everyone agrees."
+          },
+          {
+            "ru": "Let us skip the date.",
+            "en": "Let us skip the date."
+          },
+          {
+            "ru": "Am I right that the review is due on Friday?",
+            "en": "Am I right that the review is due on Friday?"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Перефразирование делает срок явным.",
+          "en": "Restating the point makes the deadline explicit."
+        },
+        "sourceId": "material-english-2"
+      },
+      {
+        "id": "english-t2-q5",
+        "prompt": {
+          "ru": "Какая фраза описывает интерес стороны?",
+          "en": "Which sentence describes a party’s interest?"
+        },
+        "options": [
+          {
+            "ru": "We need enough time to consult our partners.",
+            "en": "We need enough time to consult our partners."
+          },
+          {
+            "ru": "We demand this date and no other.",
+            "en": "We demand this date and no other."
+          },
+          {
+            "ru": "No reason will be given.",
+            "en": "No reason will be given."
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Причина требования помогает искать варианты.",
+          "en": "Explaining the need helps identify options."
+        },
+        "sourceId": "material-english-2"
+      },
+      {
+        "id": "english-t2-q6",
+        "prompt": {
+          "ru": "Как зафиксировать открытый вопрос?",
+          "en": "How can an unresolved issue be recorded?"
+        },
+        "options": [
+          {
+            "ru": "Pretend it is resolved.",
+            "en": "Pretend it is resolved."
+          },
+          {
+            "ru": "Let us record this point for the next meeting.",
+            "en": "Let us record this point for the next meeting."
+          },
+          {
+            "ru": "Remove it from the notes.",
+            "en": "Remove it from the notes."
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Сохраните вопрос для дальнейшей работы.",
+          "en": "Keep the issue visible for follow-up."
+        },
+        "sourceId": "material-english-2"
+      }
+    ],
+    "topicId": "english-topic-2",
+    "sourceIds": ["material-english-2"],
+    "language": "EN"
+  },
+  {
+    "id": "practice-english-3",
+    "courseId": "english",
+    "title": {
+      "ru": "Итоги встречи и договорённости",
+      "en": "Minutes and follow-up"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что входит в action item?",
+      "en": "What belongs in an action item?"
+    },
+    "options": [
+      {
+        "ru": "Действие, ответственный и срок",
+        "en": "An action, an owner and a deadline"
+      },
+      {
+        "ru": "Только имя участника",
+        "en": "Only a participant’s name"
+      },
+      {
+        "ru": "Только общая тема",
+        "en": "Only a general topic"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Запись должна позволять проверить выполнение.",
+      "en": "The entry should make follow-up checkable."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "english-t3-q2",
+        "prompt": {
+          "ru": "Что входит в action item?",
+          "en": "What belongs in an action item?"
+        },
+        "options": [
+          {
+            "ru": "Действие, ответственный и срок",
+            "en": "An action, an owner and a deadline"
+          },
+          {
+            "ru": "Только имя участника",
+            "en": "Only a participant’s name"
+          },
+          {
+            "ru": "Только общая тема",
+            "en": "Only a general topic"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Запись должна позволять проверить выполнение.",
+          "en": "The entry should make follow-up checkable."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q3",
+        "prompt": {
+          "ru": "Какая запись точнее фиксирует решение?",
+          "en": "Which entry records a decision more clearly?"
+        },
+        "options": [
+          {
+            "ru": "They discussed various things.",
+            "en": "They discussed various things."
+          },
+          {
+            "ru": "Both teams agreed to review the draft by 5 December.",
+            "en": "Both teams agreed to review the draft by 5 December."
+          },
+          {
+            "ru": "It was quite interesting.",
+            "en": "It was quite interesting."
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Указаны договорённость и срок.",
+          "en": "The agreement and deadline are explicit."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q4",
+        "prompt": {
+          "ru": "Как отделить предложение от решения?",
+          "en": "How can a proposal be distinguished from a decision?"
+        },
+        "options": [
+          {
+            "ru": "Называть всё решением",
+            "en": "Call everything a decision"
+          },
+          {
+            "ru": "Удалить глаголы",
+            "en": "Remove the verbs"
+          },
+          {
+            "ru": "Использовать proposed / agreed",
+            "en": "Use proposed / agreed"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Обсуждавшаяся идея не равна обязательству.",
+          "en": "A discussed idea is not necessarily a commitment."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q5",
+        "prompt": {
+          "ru": "Какая строка обозначает открытый вопрос?",
+          "en": "Which line identifies an open issue?"
+        },
+        "options": [
+          {
+            "ru": "The budget remains open pending consultation.",
+            "en": "The budget remains open pending consultation."
+          },
+          {
+            "ru": "The budget has been approved.",
+            "en": "The budget has been approved."
+          },
+          {
+            "ru": "The budget was not mentioned.",
+            "en": "The budget was not mentioned."
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Remains open показывает отсутствие решения.",
+          "en": "Remains open signals the absence of a decision."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q6",
+        "prompt": {
+          "ru": "Как проверить итоговый протокол?",
+          "en": "How should final minutes be checked?"
+        },
+        "options": [
+          {
+            "ru": "Добавить новые обещания",
+            "en": "Add new promises"
+          },
+          {
+            "ru": "Сопоставить решения и сроки с заметками",
+            "en": "Compare decisions and dates with meeting notes"
+          },
+          {
+            "ru": "Удалить открытые вопросы",
+            "en": "Remove open issues"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Не добавляйте неподтверждённые договорённости.",
+          "en": "Do not add unsupported commitments."
+        },
+        "sourceId": "material-english-3"
+      }
+    ],
+    "topicId": "english-topic-3",
+    "sourceIds": ["material-english-3"],
+    "language": "EN"
+  },
+  {
+    "id": "practice-english-draft",
+    "courseId": "english",
+    "title": {
+      "ru": "Итоговая проверка",
+      "en": "Final assessment"
+    },
+    "kind": "quiz",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": false,
+    "prompt": {
+      "ru": "Что входит в action item?",
+      "en": "What belongs in an action item?"
+    },
+    "options": [
+      {
+        "ru": "Действие, ответственный и срок",
+        "en": "An action, an owner and a deadline"
+      },
+      {
+        "ru": "Только имя участника",
+        "en": "Only a participant’s name"
+      },
+      {
+        "ru": "Только общая тема",
+        "en": "Only a general topic"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Запись должна позволять проверить выполнение.",
+      "en": "The entry should make follow-up checkable."
+    },
+    "cards": [],
+    "questions": [
+      {
+        "id": "english-t3-q2",
+        "prompt": {
+          "ru": "Что входит в action item?",
+          "en": "What belongs in an action item?"
+        },
+        "options": [
+          {
+            "ru": "Действие, ответственный и срок",
+            "en": "An action, an owner and a deadline"
+          },
+          {
+            "ru": "Только имя участника",
+            "en": "Only a participant’s name"
+          },
+          {
+            "ru": "Только общая тема",
+            "en": "Only a general topic"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Запись должна позволять проверить выполнение.",
+          "en": "The entry should make follow-up checkable."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q3",
+        "prompt": {
+          "ru": "Какая запись точнее фиксирует решение?",
+          "en": "Which entry records a decision more clearly?"
+        },
+        "options": [
+          {
+            "ru": "They discussed various things.",
+            "en": "They discussed various things."
+          },
+          {
+            "ru": "Both teams agreed to review the draft by 5 December.",
+            "en": "Both teams agreed to review the draft by 5 December."
+          },
+          {
+            "ru": "It was quite interesting.",
+            "en": "It was quite interesting."
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Указаны договорённость и срок.",
+          "en": "The agreement and deadline are explicit."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q4",
+        "prompt": {
+          "ru": "Как отделить предложение от решения?",
+          "en": "How can a proposal be distinguished from a decision?"
+        },
+        "options": [
+          {
+            "ru": "Называть всё решением",
+            "en": "Call everything a decision"
+          },
+          {
+            "ru": "Удалить глаголы",
+            "en": "Remove the verbs"
+          },
+          {
+            "ru": "Использовать proposed / agreed",
+            "en": "Use proposed / agreed"
+          }
+        ],
+        "correct": 2,
+        "explanation": {
+          "ru": "Обсуждавшаяся идея не равна обязательству.",
+          "en": "A discussed idea is not necessarily a commitment."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q5",
+        "prompt": {
+          "ru": "Какая строка обозначает открытый вопрос?",
+          "en": "Which line identifies an open issue?"
+        },
+        "options": [
+          {
+            "ru": "The budget remains open pending consultation.",
+            "en": "The budget remains open pending consultation."
+          },
+          {
+            "ru": "The budget has been approved.",
+            "en": "The budget has been approved."
+          },
+          {
+            "ru": "The budget was not mentioned.",
+            "en": "The budget was not mentioned."
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Remains open показывает отсутствие решения.",
+          "en": "Remains open signals the absence of a decision."
+        },
+        "sourceId": "material-english-3"
+      },
+      {
+        "id": "english-t3-q6",
+        "prompt": {
+          "ru": "Как проверить итоговый протокол?",
+          "en": "How should final minutes be checked?"
+        },
+        "options": [
+          {
+            "ru": "Добавить новые обещания",
+            "en": "Add new promises"
+          },
+          {
+            "ru": "Сопоставить решения и сроки с заметками",
+            "en": "Compare decisions and dates with meeting notes"
+          },
+          {
+            "ru": "Удалить открытые вопросы",
+            "en": "Remove open issues"
+          }
+        ],
+        "correct": 1,
+        "explanation": {
+          "ru": "Не добавляйте неподтверждённые договорённости.",
+          "en": "Do not add unsupported commitments."
+        },
+        "sourceId": "material-english-3"
+      }
+    ],
+    "topicId": "english-topic-3",
+    "sourceIds": ["material-english-3"],
+    "language": "EN"
+  },
+  {
+    "id": "practice-math-cards",
+    "courseId": "math",
+    "title": {
+      "ru": "Термины: Производная сложной функции",
+      "en": "Terms: The chain rule"
+    },
+    "kind": "cards",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+      "en": "What should you do before stating a final answer?"
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+      "en": "Check your reasoning against the source and apply the rule to an example."
+    },
+    "cards": [
+      {
+        "ru": "Внешняя функция → В f(g(x)) это f.",
+        "en": "Outer function → In f(g(x)), this is f."
+      },
+      {
+        "ru": "Внутренняя функция → В f(g(x)) это g.",
+        "en": "Inner function → In f(g(x)), this is g."
+      },
+      {
+        "ru": "Цепное правило → f′(g(x))·g′(x).",
+        "en": "Chain rule → f′(g(x))·g′(x)."
+      },
+      {
+        "ru": "Произведение → (uv)′=u′v+uv′.",
+        "en": "Product → (uv)′=u′v+uv′."
+      },
+      {
+        "ru": "Частное → (u/v)′=(u′v−uv′)/v², v≠0.",
+        "en": "Quotient → (u/v)′=(u′v−uv′)/v², v≠0."
+      },
+      {
+        "ru": "Критическая точка → Кандидат для дополнительной проверки.",
+        "en": "Critical point → A candidate requiring checks."
+      },
+      {
+        "ru": "Минимум → В квадратичном примере знак меняется с − на +.",
+        "en": "Minimum → In the quadratic example, the sign changes from − to +."
+      },
+      {
+        "ru": "Область определения → Допустимые значения аргумента.",
+        "en": "Domain → Admissible input values."
+      }
+    ],
+    "questions": [],
+    "topicId": "math-topic-1",
+    "sourceIds": ["material-math-checklist"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-english-cards",
+    "courseId": "english",
+    "title": {
+      "ru": "Термины: Аргументация в переговорах",
+      "en": "Terms: Argumentation in negotiations"
+    },
+    "kind": "cards",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 10,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+      "en": "What should you do before stating a final answer?"
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+      "en": "Check your reasoning against the source and apply the rule to an example."
+    },
+    "cards": [
+      {
+        "ru": "We propose… → Мы предлагаем…",
+        "en": "We propose… → Introduces a proposal."
+      },
+      {
+        "ru": "Could you clarify…? → Просьба уточнить.",
+        "en": "Could you clarify…? → Requests clarification."
+      },
+      {
+        "ru": "Our position is based on… → Вводит основание позиции.",
+        "en": "Our position is based on… → Introduces a basis."
+      },
+      {
+        "ru": "I see your point; however… → Мягкое несогласие.",
+        "en": "I see your point; however… → Polite disagreement."
+      },
+      {
+        "ru": "Could we consider…? → Предложение обсудить вариант.",
+        "en": "Could we consider…? → Invites discussion of an option."
+      },
+      {
+        "ru": "Proposed → Предложено, но не обязательно согласовано.",
+        "en": "Proposed → Suggested, not necessarily agreed."
+      },
+      {
+        "ru": "Agreed → Согласовано участниками.",
+        "en": "Agreed → Agreed by participants."
+      },
+      {
+        "ru": "Action item → Действие, ответственный и срок.",
+        "en": "Action item → An action, owner and deadline."
+      }
+    ],
+    "questions": [],
+    "topicId": "english-topic-1",
+    "sourceIds": ["material-english-checklist"],
+    "language": "RU"
+  },
+  {
+    "id": "practice-english-oral",
+    "courseId": "english",
+    "title": {
+      "ru": "Устно: предложить компромисс",
+      "en": "Speaking: proposing a compromise"
+    },
+    "kind": "oral",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 8,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Предложите по-английски компромисс между двумя сроками. Уточните интерес партнёра.",
+      "en": "Propose a compromise between two deadlines. Clarify the other party’s interest."
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "Используйте Could we consider… и Am I right that…; назовите следующий шаг.",
+      "en": "Use Could we consider… and Am I right that…; identify the next step."
+    },
+    "cards": [
+      {
+        "ru": "Тезис → позиция, которую вы обосновываете",
+        "en": "Claim → the position you justify"
+      },
+      {
+        "ru": "Источник → подтверждение фактического основания",
+        "en": "Source → support for the factual basis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Что нужно сделать прежде, чем сформулировать окончательный ответ?",
+          "en": "What should you do before stating a final answer?"
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Проверьте ход рассуждения по источнику и примените правило к примеру.",
+          "en": "Check your reasoning against the source and apply the rule to an example."
+        }
+      }
+    ],
+    "topicId": "english-topic-2",
+    "sourceIds": ["material-english-2"]
+  },
+  {
+    "id": "practice-math-case",
+    "courseId": "math",
+    "title": {
+      "ru": "Кейс: найти и объяснить минимум",
+      "en": "Case: finding and explaining a minimum"
+    },
+    "kind": "task",
+    "policy": "study",
+    "difficulty": "basic",
+    "minutes": 8,
+    "attemptLimit": 3,
+    "required": true,
+    "reveal": "after",
+    "published": true,
+    "prompt": {
+      "ru": "Для f(x)=x²−4x+3 на [0,4] найдите минимум, проверьте знак производной и сравните концы.",
+      "en": "Find the minimum of f(x)=x²−4x+3 on [0,4], check derivative signs and compare endpoints."
+    },
+    "options": [
+      {
+        "ru": "Сопоставить вывод с материалом и примером",
+        "en": "Compare the conclusion with the material and example"
+      },
+      {
+        "ru": "Выбрать самый длинный ответ",
+        "en": "Choose the longest answer"
+      },
+      {
+        "ru": "Пропустить обоснование",
+        "en": "Skip the justification"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "ru": "x=2, значение −1. На концах f(0)=f(4)=3; знак меняется с − на +.",
+      "en": "x=2 gives −1. Both endpoints give 3; the derivative changes from − to +."
+    },
+    "cards": [
+      {
+        "ru": "Тезис → позиция, которую вы обосновываете",
+        "en": "Claim → the position you justify"
+      },
+      {
+        "ru": "Источник → подтверждение фактического основания",
+        "en": "Source → support for the factual basis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": {
+          "ru": "Найдите производную f(x)=3x².",
+          "en": "Find the derivative of f(x)=3x²."
+        },
+        "options": [
+          {
+            "ru": "Сопоставить вывод с материалом и примером",
+            "en": "Compare the conclusion with the material and example"
+          },
+          {
+            "ru": "Выбрать самый длинный ответ",
+            "en": "Choose the longest answer"
+          },
+          {
+            "ru": "Пропустить обоснование",
+            "en": "Skip the justification"
+          }
+        ],
+        "correct": 0,
+        "explanation": {
+          "ru": "Степенное правило: (ax²)′=2ax. При a=3 ответ 6x.",
+          "en": "Power rule: (ax²)′=2ax. For a=3, the answer is 6x."
+        }
+      }
+    ],
+    "taskTemplate": "",
+    "topicId": "math-topic-3",
+    "sourceIds": ["material-math-3"]
+  }
+]

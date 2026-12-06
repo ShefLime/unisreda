@@ -1,0 +1,569 @@
+[
+  {
+    "id": "material-law",
+    "courseId": "law",
+    "title": {
+      "ru": "Толкование международных договоров",
+      "en": "Treaty interpretation"
+    },
+    "body": {
+      "ru": "Читайте формулировку вместе с контекстом, объектом и целью договора. Не изолируйте спорную фразу от преамбулы и приложений. Подготовительные материалы рассматриваются как дополнительное средство. В разборе укажите положение, объясните его связь с выводом и обозначьте неопределённость. Проверьте вывод по источнику. Учебная основа: Венская конвенция 1969 года, статьи 31–32. https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf",
+      "en": "Read the wording with its context and the treaty’s object and purpose. Preparatory materials have a supplementary role. In the exercise, identify the provision, explain its connection with the conclusion and acknowledge uncertainty. Check the conclusion against the source. Reference: Vienna Convention 1969, Articles 31–32. https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf"
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 2,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Read the wording with its context and the treaty’s object and purpose. Preparatory materials have a supplementary role. In the exercise, identify the provision, explain its connection with the conclusion and acknowledge uncertainty. Check the conclusion against the source. Reference: Vienna Convention 1969, Articles 31–32. https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Толкование международных договоров",
+      "en": "Treaty interpretation"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "Read the wording with its context and the treaty’s object and purpose. Preparatory materials have a supplementary role. In the exercise, identify the provision, explain its connection with the conclusion and acknowledge uncertainty. Check the conclusion against the source. Reference: Vienna Convention 1969, Articles 31–32. https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-law-2",
+    "courseId": "law",
+    "title": {
+      "ru": "Разбор правовой позиции",
+      "en": "Analysing a legal position"
+    },
+    "body": {
+      "ru": "Используйте структуру: вопрос → правило → факты → применение → вывод. Вымышленная ситуация: А отправило уведомление 1 декабря, Б получило его 3 декабря; условное соглашение говорит о пяти днях после получения. Не подменяйте получение отправкой. Отдельно укажите известные факты и допущения. Ссылка должна содержать документ, версию и используемое положение.",
+      "en": "Use issue → rule → facts → application → conclusion. Fictional scenario: A dispatched notice on 1 December, B received it on 3 December, and their agreement refers to five days after receipt. Do not confuse receipt with dispatch. Separate known facts and assumptions. Identify the document, version and provision used."
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Use issue → rule → facts → application → conclusion. Fictional scenario: A dispatched notice on 1 December, B received it on 3 December, and their agreement refers to five days after receipt. Do not confuse receipt with dispatch. Separate known facts and assumptions. Identify the document, version and provision used.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Разбор правовой позиции",
+      "en": "Analysing a legal position"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "Use issue → rule → facts → application → conclusion. Fictional scenario: A dispatched notice on 1 December, B received it on 3 December, and their agreement refers to five days after receipt. Do not confuse receipt with dispatch. Separate known facts and assumptions. Identify the document, version and provision used.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-law-3",
+    "courseId": "law",
+    "title": {
+      "ru": "Записка по учебному кейсу",
+      "en": "Writing a case note"
+    },
+    "body": {
+      "ru": "Вымышленное соглашение А и Б предусматривает обмен данными, но не определяет термин. Составьте записку: обозначьте вопрос, сравните две трактовки и объясните основания выбора. В заключении ответьте на вопрос и укажите пределы вывода. Не вводите новые факты. При доработке свяжите правки с комментариями преподавателя и опишите собственный вклад.",
+      "en": "A fictional agreement between A and B provides for data exchange without defining the term. Write a note identifying the issue, comparing two readings and justifying a choice. Conclude with an answer and its limits without introducing new facts. Connect revisions to feedback and describe your own contribution."
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "A fictional agreement between A and B provides for data exchange without defining the term. Write a note identifying the issue, comparing two readings and justifying a choice. Conclude with an answer and its limits without introducing new facts. Connect revisions to feedback and describe your own contribution.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Записка по учебному кейсу",
+      "en": "Writing a case note"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "A fictional agreement between A and B provides for data exchange without defining the term. Write a note identifying the issue, comparing two readings and justifying a choice. Conclude with an answer and its limits without introducing new facts. Connect revisions to feedback and describe your own contribution.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-law-checklist",
+    "courseId": "law",
+    "title": {
+      "ru": "Памятка и глоссарий",
+      "en": "Checklist and glossary"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.\n\nКонтекст → Связанные части текста.\nОбъект и цель → Проверяются вместе с текстом.\nДопущение → Явно обозначенное неизвестное условие.\nТезис → Позиция, которую обосновывают.\nАргумент → Связывает основание и вывод.\nИсточник → Позволяет проверить основание.\nПравовой вопрос → Вопрос, на который отвечает разбор.\nОговорка → Показывает пределы вывода.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria.\n\nContext → Related passages.\nObject and purpose → Considered with the text.\nAssumption → An explicit uncertain condition.\nClaim → A position to justify.\nArgument → Connects a basis with a conclusion.\nSource → Makes the basis checkable.\nLegal issue → The issue addressed by an analysis.\nQualification → States the limits of a conclusion."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria.\n\nContext → Related passages.\nObject and purpose → Considered with the text.\nAssumption → An explicit uncertain condition.\nClaim → A position to justify.\nArgument → Connects a basis with a conclusion.\nSource → Makes the basis checkable.\nLegal issue → The issue addressed by an analysis.\nQualification → States the limits of a conclusion.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Толкование международных договоров",
+      "en": "Treaty interpretation"
+    },
+    "studentAllowed": true
+  },
+  {
+    "id": "material-law-draft",
+    "courseId": "law",
+    "title": {
+      "ru": "Материалы следующего семинара",
+      "en": "Next seminar materials"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": false,
+    "aiAllowed": false,
+    "language": "RU",
+    "translationLanguage": "FR",
+    "translationBody": "Document de travail à vérifier.",
+    "translationStatus": "review",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Толкование международных договоров",
+      "en": "Treaty interpretation"
+    },
+    "studentAllowed": true
+  },
+  {
+    "id": "material-law-teacher",
+    "courseId": "law",
+    "title": {
+      "ru": "Методические заметки преподавателя",
+      "en": "Teacher preparation notes"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": false,
+    "language": "RU",
+    "translationLanguage": "",
+    "translationBody": "",
+    "translationStatus": "none",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Толкование международных договоров",
+      "en": "Treaty interpretation"
+    },
+    "studentAllowed": false
+  },
+  {
+    "id": "material-math",
+    "courseId": "math",
+    "title": {
+      "ru": "Производная сложной функции",
+      "en": "The chain rule"
+    },
+    "body": {
+      "ru": "Для y=f(g(x)) цепное правило даёт y′=f′(g(x))·g′(x). Для sin(x²) внешняя функция — sin u, внутренняя — x²; результат 2x·cos(x²). Для (3x+1)⁴ получаем 12(3x+1)³. Для ax² степенное правило даёт 2ax. Проверяйте шаги по источнику: типичная ошибка — пропуск внутренней производной. Сверка: OpenStax, Calculus Volume 1, 3.6. https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+      "en": "For y=f(g(x)), the chain rule gives y′=f′(g(x))·g′(x). For sin(x²), the result is 2x·cos(x²). For (3x+1)⁴ it is 12(3x+1)³. The derivative of ax² is 2ax. Check each step against the source: a common error is missing the inner derivative. Reference: OpenStax, Calculus Volume 1, 3.6. https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule"
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 2,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "For y=f(g(x)), the chain rule gives y′=f′(g(x))·g′(x). For sin(x²), the result is 2x·cos(x²). For (3x+1)⁴ it is 12(3x+1)³. The derivative of ax² is 2ax. Check each step against the source: a common error is missing the inner derivative. Reference: OpenStax, Calculus Volume 1, 3.6. https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Производная сложной функции",
+      "en": "The chain rule"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "For y=f(g(x)), the chain rule gives y′=f′(g(x))·g′(x). For sin(x²), the result is 2x·cos(x²). For (3x+1)⁴ it is 12(3x+1)³. The derivative of ax² is 2ax. Check each step against the source: a common error is missing the inner derivative. Reference: OpenStax, Calculus Volume 1, 3.6. https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-math-2",
+    "courseId": "math",
+    "title": {
+      "ru": "Произведение и частное",
+      "en": "Products and quotients"
+    },
+    "body": {
+      "ru": "Правило произведения: (uv)′=u′v+uv′. Поэтому (x²·sin x)′=2x·sin x+x²·cos x. Для частного: (u/v)′=(u′v−uv′)/v², v≠0. Выражение (x²+1)/x можно переписать как x+1/x; производная равна 1−1/x². Не перемножайте производные и проверяйте область определения.",
+      "en": "The product rule is (uv)′=u′v+uv′. Thus (x²·sin x)′=2x·sin x+x²·cos x. For a quotient, (u/v)′=(u′v−uv′)/v² with v≠0. Rewrite (x²+1)/x as x+1/x to obtain 1−1/x². Do not multiply the derivatives; check the domain."
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "The product rule is (uv)′=u′v+uv′. Thus (x²·sin x)′=2x·sin x+x²·cos x. For a quotient, (u/v)′=(u′v−uv′)/v² with v≠0. Rewrite (x²+1)/x as x+1/x to obtain 1−1/x². Do not multiply the derivatives; check the domain.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Произведение и частное",
+      "en": "Products and quotients"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "The product rule is (uv)′=u′v+uv′. Thus (x²·sin x)′=2x·sin x+x²·cos x. For a quotient, (u/v)′=(u′v−uv′)/v² with v≠0. Rewrite (x²+1)/x as x+1/x to obtain 1−1/x². Do not multiply the derivatives; check the domain.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-math-3",
+    "courseId": "math",
+    "title": {
+      "ru": "Исследование функции",
+      "en": "Studying a function"
+    },
+    "body": {
+      "ru": "Для f(x)=x²−4x+3 производная равна 2x−4. До x=2 она отрицательна, после — положительна, поэтому x=2 является точкой минимума. Условие f′(a)=0 само по себе недостаточно: у x³ в нуле нет экстремума. Для экстремума на отрезке сравните критические точки и концы. В прикладной модели проверьте ограничения и единицы измерения.",
+      "en": "For f(x)=x²−4x+3, the derivative is 2x−4. Its sign changes from negative to positive at 2, giving a minimum. A zero derivative is not sufficient: x³ has no extremum at zero. On a closed interval, compare critical points and endpoints. Check constraints and units in an applied model."
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "For f(x)=x²−4x+3, the derivative is 2x−4. Its sign changes from negative to positive at 2, giving a minimum. A zero derivative is not sufficient: x³ has no extremum at zero. On a closed interval, compare critical points and endpoints. Check constraints and units in an applied model.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Исследование функции",
+      "en": "Studying a function"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "For f(x)=x²−4x+3, the derivative is 2x−4. Its sign changes from negative to positive at 2, giving a minimum. A zero derivative is not sufficient: x³ has no extremum at zero. On a closed interval, compare critical points and endpoints. Check constraints and units in an applied model.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-math-checklist",
+    "courseId": "math",
+    "title": {
+      "ru": "Памятка и глоссарий",
+      "en": "Checklist and glossary"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.\n\nВнешняя функция → В f(g(x)) это f.\nВнутренняя функция → В f(g(x)) это g.\nЦепное правило → f′(g(x))·g′(x).\nПроизведение → (uv)′=u′v+uv′.\nЧастное → (u/v)′=(u′v−uv′)/v², v≠0.\nКритическая точка → Кандидат для дополнительной проверки.\nМинимум → В квадратичном примере знак меняется с − на +.\nОбласть определения → Допустимые значения аргумента.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria.\n\nOuter function → In f(g(x)), this is f.\nInner function → In f(g(x)), this is g.\nChain rule → f′(g(x))·g′(x).\nProduct → (uv)′=u′v+uv′.\nQuotient → (u/v)′=(u′v−uv′)/v², v≠0.\nCritical point → A candidate requiring checks.\nMinimum → In the quadratic example, the sign changes from − to +.\nDomain → Admissible input values."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria.\n\nOuter function → In f(g(x)), this is f.\nInner function → In f(g(x)), this is g.\nChain rule → f′(g(x))·g′(x).\nProduct → (uv)′=u′v+uv′.\nQuotient → (u/v)′=(u′v−uv′)/v², v≠0.\nCritical point → A candidate requiring checks.\nMinimum → In the quadratic example, the sign changes from − to +.\nDomain → Admissible input values.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Производная сложной функции",
+      "en": "The chain rule"
+    },
+    "studentAllowed": true
+  },
+  {
+    "id": "material-math-draft",
+    "courseId": "math",
+    "title": {
+      "ru": "Материалы следующего семинара",
+      "en": "Next seminar materials"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": false,
+    "aiAllowed": false,
+    "language": "RU",
+    "translationLanguage": "FR",
+    "translationBody": "Document de travail à vérifier.",
+    "translationStatus": "review",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Производная сложной функции",
+      "en": "The chain rule"
+    },
+    "studentAllowed": true
+  },
+  {
+    "id": "material-math-teacher",
+    "courseId": "math",
+    "title": {
+      "ru": "Методические заметки преподавателя",
+      "en": "Teacher preparation notes"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": false,
+    "language": "RU",
+    "translationLanguage": "",
+    "translationBody": "",
+    "translationStatus": "none",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Производная сложной функции",
+      "en": "The chain rule"
+    },
+    "studentAllowed": false
+  },
+  {
+    "id": "material-english",
+    "courseId": "english",
+    "title": {
+      "ru": "Аргументация в переговорах",
+      "en": "Argumentation in negotiations"
+    },
+    "body": {
+      "ru": "Аргумент строится как claim → reason → evidence. Предложение начните с We propose…, основание — Our position is based on… . Для уточнения используйте Could you clarify…? Перед ответом на возражение проверьте понимание позиции партнёра. Проверяйте вывод по материалу и отделяйте факты от оценки. Учебная ситуация: две команды согласуют обмен материалами.",
+      "en": "Build an argument as claim → reason → evidence. Introduce a proposal with We propose… and its basis with Our position is based on… . Ask for clarification with Could you clarify…? Check the other position before answering an objection. Check the conclusion against the material. Exercise: two teams agree on sharing materials."
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 2,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Build an argument as claim → reason → evidence. Introduce a proposal with We propose… and its basis with Our position is based on… . Ask for clarification with Could you clarify…? Check the other position before answering an objection. Check the conclusion against the material. Exercise: two teams agree on sharing materials.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Аргументация в переговорах",
+      "en": "Argumentation in negotiations"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "Build an argument as claim → reason → evidence. Introduce a proposal with We propose… and its basis with Our position is based on… . Ask for clarification with Could you clarify…? Check the other position before answering an objection. Check the conclusion against the material. Exercise: two teams agree on sharing materials.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-english-2",
+    "courseId": "english",
+    "title": {
+      "ru": "Вежливое несогласие и компромисс",
+      "en": "Polite disagreement and compromise"
+    },
+    "body": {
+      "ru": "Используйте мягкое несогласие: I see your point; however, we have a different concern. Для компромисса: Could we consider a phased approach? Фраза We need enough time to consult our partners объясняет интерес стороны. Проверяйте понимание вопросом Am I right that…? Нерешённые вопросы фиксируйте для следующей встречи.",
+      "en": "Practise polite disagreement: I see your point; however, we have a different concern. Offer a compromise with Could we consider a phased approach? We need enough time to consult our partners explains an interest. Check understanding with Am I right that…? Record unresolved issues for follow-up."
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Practise polite disagreement: I see your point; however, we have a different concern. Offer a compromise with Could we consider a phased approach? We need enough time to consult our partners explains an interest. Check understanding with Am I right that…? Record unresolved issues for follow-up.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Вежливое несогласие и компромисс",
+      "en": "Polite disagreement and compromise"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "Practise polite disagreement: I see your point; however, we have a different concern. Offer a compromise with Could we consider a phased approach? We need enough time to consult our partners explains an interest. Check understanding with Am I right that…? Record unresolved issues for follow-up.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-english-3",
+    "courseId": "english",
+    "title": {
+      "ru": "Итоги встречи и договорённости",
+      "en": "Minutes and follow-up"
+    },
+    "body": {
+      "ru": "Протокол фиксирует решения, ответственных и сроки. Proposed обозначает предложение, agreed — договорённость. Пример: Both teams agreed to review the draft by 5 December. Открытый вопрос: The budget remains open pending consultation. Для action item укажите действие, ответственного и дату. Сверьте итог с заметками встречи.",
+      "en": "Minutes record decisions, owners and dates. Proposed marks a proposal; agreed marks an agreement. Example: Both teams agreed to review the draft by 5 December. An open issue: The budget remains open pending consultation. An action item needs an action, owner and date. Check the final minutes against the meeting notes."
+    },
+    "kind": "lecture",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Minutes record decisions, owners and dates. Proposed marks a proposal; agreed marks an agreement. Example: Both teams agreed to review the draft by 5 December. An open issue: The budget remains open pending consultation. An action item needs an action, owner and date. Check the final minutes against the meeting notes.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Итоги встречи и договорённости",
+      "en": "Minutes and follow-up"
+    },
+    "studentAllowed": true,
+    "translations": [
+      {
+        "language": "EN",
+        "body": "Minutes record decisions, owners and dates. Proposed marks a proposal; agreed marks an agreement. Example: Both teams agreed to review the draft by 5 December. An open issue: The budget remains open pending consultation. An action item needs an action, owner and date. Check the final minutes against the meeting notes.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "material-english-checklist",
+    "courseId": "english",
+    "title": {
+      "ru": "Памятка и глоссарий",
+      "en": "Checklist and glossary"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.\n\nWe propose… → Мы предлагаем…\nCould you clarify…? → Просьба уточнить.\nOur position is based on… → Вводит основание позиции.\nI see your point; however… → Мягкое несогласие.\nCould we consider…? → Предложение обсудить вариант.\nProposed → Предложено, но не обязательно согласовано.\nAgreed → Согласовано участниками.\nAction item → Действие, ответственный и срок.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria.\n\nWe propose… → Introduces a proposal.\nCould you clarify…? → Requests clarification.\nOur position is based on… → Introduces a basis.\nI see your point; however… → Polite disagreement.\nCould we consider…? → Invites discussion of an option.\nProposed → Suggested, not necessarily agreed.\nAgreed → Agreed by participants.\nAction item → An action, owner and deadline."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": true,
+    "language": "RU",
+    "translationLanguage": "EN",
+    "translationBody": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria.\n\nWe propose… → Introduces a proposal.\nCould you clarify…? → Requests clarification.\nOur position is based on… → Introduces a basis.\nI see your point; however… → Polite disagreement.\nCould we consider…? → Invites discussion of an option.\nProposed → Suggested, not necessarily agreed.\nAgreed → Agreed by participants.\nAction item → An action, owner and deadline.",
+    "translationStatus": "approved",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Аргументация в переговорах",
+      "en": "Argumentation in negotiations"
+    },
+    "studentAllowed": true
+  },
+  {
+    "id": "material-english-draft",
+    "courseId": "english",
+    "title": {
+      "ru": "Материалы следующего семинара",
+      "en": "Next seminar materials"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": false,
+    "aiAllowed": false,
+    "language": "RU",
+    "translationLanguage": "FR",
+    "translationBody": "Document de travail à vérifier.",
+    "translationStatus": "review",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Аргументация в переговорах",
+      "en": "Argumentation in negotiations"
+    },
+    "studentAllowed": true
+  },
+  {
+    "id": "material-english-teacher",
+    "courseId": "english",
+    "title": {
+      "ru": "Методические заметки преподавателя",
+      "en": "Teacher preparation notes"
+    },
+    "body": {
+      "ru": "Проверьте условие, источник и версию. Покажите шаги, обозначьте допущения, ответьте на вопрос и опишите собственный вклад. Перед сдачей сопоставьте ответ с критериями.",
+      "en": "Check the task, source and version. Explain the steps, state assumptions, answer the question and describe your contribution. Compare your response with the criteria."
+    },
+    "kind": "guide",
+    "owner": "teacher-demo",
+    "version": 1,
+    "published": true,
+    "aiAllowed": false,
+    "language": "RU",
+    "translationLanguage": "",
+    "translationBody": "",
+    "translationStatus": "none",
+    "fileName": "",
+    "fileData": "",
+    "topic": {
+      "ru": "Аргументация в переговорах",
+      "en": "Argumentation in negotiations"
+    },
+    "studentAllowed": false
+  }
+]

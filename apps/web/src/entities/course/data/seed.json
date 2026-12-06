@@ -1,0 +1,231 @@
+[
+  {
+    "id": "law",
+    "title": {
+      "ru": "Международное право",
+      "en": "International law"
+    },
+    "description": {
+      "ru": "От основных принципов к разбору международных договоров.",
+      "en": "From core principles to treaty interpretation."
+    },
+    "teacher": {
+      "ru": "Анна Волкова",
+      "en": "Anna Volkova"
+    },
+    "language": "RU / EN",
+    "policy": "study",
+    "modules": [
+      {
+        "ru": "Источники права",
+        "en": "Sources of law"
+      },
+      {
+        "ru": "Международные договоры",
+        "en": "International treaties"
+      },
+      {
+        "ru": "Практика применения",
+        "en": "Applied practice"
+      }
+    ],
+    "published": true,
+    "program": [
+      {
+        "id": "law-module-1",
+        "title": {
+          "ru": "Источники права",
+          "en": "Sources of law"
+        },
+        "topics": [
+          {
+            "id": "law-topic-2",
+            "title": {
+              "ru": "Разбор правовой позиции",
+              "en": "Analysing a legal position"
+            },
+            "lessonIds": ["lesson-law-2"]
+          }
+        ]
+      },
+      {
+        "id": "law-module-2",
+        "title": {
+          "ru": "Международные договоры",
+          "en": "International treaties"
+        },
+        "topics": [
+          {
+            "id": "law-topic-1",
+            "title": {
+              "ru": "Толкование международных договоров",
+              "en": "Treaty interpretation"
+            },
+            "lessonIds": ["lesson-law"]
+          }
+        ]
+      },
+      {
+        "id": "law-module-3",
+        "title": {
+          "ru": "Практика применения",
+          "en": "Applied practice"
+        },
+        "topics": [
+          {
+            "id": "law-topic-3",
+            "title": {
+              "ru": "Записка по учебному кейсу",
+              "en": "Writing a case note"
+            },
+            "lessonIds": ["lesson-law-3"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "title": {
+      "ru": "Математический анализ",
+      "en": "Mathematical analysis"
+    },
+    "description": {
+      "ru": "Понимание производной и применение к задачам.",
+      "en": "Understanding derivatives and applying them to problems."
+    },
+    "teacher": {
+      "ru": "Илья Соколов",
+      "en": "Ilya Sokolov"
+    },
+    "language": "RU",
+    "policy": "study",
+    "modules": [
+      {
+        "ru": "Основные правила",
+        "en": "Core rules"
+      },
+      {
+        "ru": "Применение",
+        "en": "Applications"
+      }
+    ],
+    "published": true,
+    "program": [
+      {
+        "id": "math-module-1",
+        "title": {
+          "ru": "Основные правила",
+          "en": "Core rules"
+        },
+        "topics": [
+          {
+            "id": "math-topic-1",
+            "title": {
+              "ru": "Производная сложной функции",
+              "en": "The chain rule"
+            },
+            "lessonIds": ["lesson-math"]
+          },
+          {
+            "id": "math-topic-2",
+            "title": {
+              "ru": "Произведение и частное",
+              "en": "Products and quotients"
+            },
+            "lessonIds": ["lesson-math-2"]
+          }
+        ]
+      },
+      {
+        "id": "math-module-2",
+        "title": {
+          "ru": "Применение",
+          "en": "Applications"
+        },
+        "topics": [
+          {
+            "id": "math-topic-3",
+            "title": {
+              "ru": "Исследование функции",
+              "en": "Studying a function"
+            },
+            "lessonIds": ["lesson-math-3"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "english",
+    "title": {
+      "ru": "Английский для дипломатии",
+      "en": "English for diplomacy"
+    },
+    "description": {
+      "ru": "Профессиональная коммуникация и аргументация.",
+      "en": "Professional communication and argumentation."
+    },
+    "teacher": {
+      "ru": "Мария Орлова",
+      "en": "Maria Orlova"
+    },
+    "language": "EN / FR",
+    "policy": "free",
+    "modules": [
+      {
+        "ru": "Переговоры",
+        "en": "Negotiations"
+      },
+      {
+        "ru": "Практика коммуникации",
+        "en": "Communication practice"
+      }
+    ],
+    "published": true,
+    "program": [
+      {
+        "id": "english-module-1",
+        "title": {
+          "ru": "Переговоры",
+          "en": "Negotiations"
+        },
+        "topics": [
+          {
+            "id": "english-topic-1",
+            "title": {
+              "ru": "Аргументация в переговорах",
+              "en": "Argumentation in negotiations"
+            },
+            "lessonIds": ["lesson-english"]
+          },
+          {
+            "id": "english-topic-2",
+            "title": {
+              "ru": "Вежливое несогласие и компромисс",
+              "en": "Polite disagreement and compromise"
+            },
+            "lessonIds": ["lesson-english-2"]
+          }
+        ]
+      },
+      {
+        "id": "english-module-2",
+        "title": {
+          "ru": "Практика коммуникации",
+          "en": "Communication practice"
+        },
+        "topics": [
+          {
+            "id": "english-topic-3",
+            "title": {
+              "ru": "Итоги встречи и договорённости",
+              "en": "Minutes and follow-up"
+            },
+            "lessonIds": ["lesson-english-3"]
+          }
+        ]
+      }
+    ]
+  }
+]

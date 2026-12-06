@@ -1,0 +1,38 @@
+import { readText } from '@/shared/lib/data';
+import { useLocale } from '@/shared/project';
+import { Button, Card, EmptyState, Heading, Row, Stack, Toolbar } from '@/shared/ui';
+import { TopicResults } from './topic-results';
+import type { IPortalContext } from './types';
+export const ProgressOverview = ({ ctx }: { ctx: IPortalContext }) => {
+  const { t, locale } = useLocale();
+  const courses = ctx.data.course.rows.filter(
+    (row) => row.published && (!ctx.courseId || row.id === ctx.courseId),
+  );
+  return (
+    <Stack>
+      <Toolbar filters={ctx.filter} />
+      <Stack>
+        {courses.map((course) => (
+          <Card key={course.id}>
+            <Stack>
+              <Row justify="between">
+                <Heading level={2} size="sm">
+                  {readText(course.title, locale)}
+                </Heading>
+                <Button
+                  tone="secondary"
+                  leadingIcon="practice"
+                  onClick={() => ctx.go('practice', '', course.id)}
+                >
+                  {t('startTraining')}
+                </Button>
+              </Row>
+              <TopicResults ctx={ctx} courseId={course.id} studentId={ctx.identity.userId} />
+            </Stack>
+          </Card>
+        ))}
+        {!courses.length && <EmptyState title={t('empty')} description={t('emptyHint')} />}
+      </Stack>
+    </Stack>
+  );
+};
