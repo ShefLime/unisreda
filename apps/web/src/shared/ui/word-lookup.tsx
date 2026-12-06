@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { ReactNode } from 'react';
 import { Popover, UnstyledButton } from '@mantine/core';
 import { Heading } from './heading';
@@ -21,6 +21,17 @@ const LookupWord = ({
 }) => {
   const [opened, setOpened] = useState(false);
   const popupRole = 'dialog';
+  useEffect(() => {
+    if (!opened) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      event.preventDefault();
+      event.stopPropagation();
+      setOpened(false);
+    };
+    window.addEventListener('keydown', closeOnEscape, true);
+    return () => window.removeEventListener('keydown', closeOnEscape, true);
+  }, [opened]);
   return (
     <Popover
       opened={opened}
@@ -46,12 +57,6 @@ const LookupWord = ({
         className={s.wordDefinition}
         role={popupRole}
         aria-label={`${label}: ${word}`}
-        onKeyDown={(event) => {
-          if (event.key !== 'Escape') return;
-          event.preventDefault();
-          event.stopPropagation();
-          setOpened(false);
-        }}
       >
         <div className={s.translationHeading}>
           <Heading level={3}>{word}</Heading>
