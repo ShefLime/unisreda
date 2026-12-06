@@ -120,6 +120,8 @@ Direct dependency versions are exact, and pnpm-lock.yaml records the complete de
 
 ## Releases
 
+[Release 2 changes and review routes](docs/releases/release-2.md).
+
 Release workflow in `ShefLime/unisreda`: `ivatra/release_N` → pull request into `main`.
 Release numbering in this repository starts at release 1. A separate visual direction belongs
 to a subsequent release branch and must not be mixed into the current release.
