@@ -2167,6 +2167,11 @@
 }
 
 .languageFlag {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  cursor: help;
   display: inline-flex;
   align-items: center;
   justify-content: center;

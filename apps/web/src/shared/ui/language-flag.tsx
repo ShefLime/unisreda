@@ -4,7 +4,7 @@ import s from './styles.module.css';
 
 export const LanguageFlag = ({ code, label }: { code: string; label: string }) => (
   <Tooltip label={label}>
-    <span className={s.languageFlag} role="img" aria-label={label} tabIndex={0}>
+    <button type="button" className={s.languageFlag} aria-label={label}>
       {['RU', 'EN', 'FR'].includes(code) ? (
         <svg viewBox="0 0 30 20" width="30" height="20" aria-hidden="true">
           {code === 'RU' ? (
@@ -32,6 +32,6 @@ export const LanguageFlag = ({ code, label }: { code: string; label: string }) =
       ) : (
         <Icon name="globe" />
       )}
-    </span>
+    </button>
   </Tooltip>
 );
