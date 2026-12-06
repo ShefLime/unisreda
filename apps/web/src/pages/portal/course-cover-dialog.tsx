@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import type { ICourse } from '@/entities/course';
+import { CourseCover } from '@/entities/course';
 import { readText } from '@/shared/lib/data';
 import { useCoverCopy, useLocale } from '@/shared/project';
-import { Button, CoverEditor, Dialog, FormActions, PublicationCover, Stack } from '@/shared/ui';
+import { Button, CoverEditor, Dialog, FormActions, Stack } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export const CourseCoverDialog = ({
   ctx,
@@ -39,7 +40,7 @@ export const CourseCoverDialog = ({
           onChange={setCoverImage}
           onPendingChange={setPending}
           copy={copy}
-          fallback={<PublicationCover label={t('course')} mark={readText(course.title, locale)} />}
+          fallback={<CourseCover id={course.id} title={readText(course.title, locale)} />}
         />
         <FormActions>
           <Button tone="quiet" disabled={busy} onClick={onClose}>
