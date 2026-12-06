@@ -1264,6 +1264,9 @@
   padding: var(--ui-space-4);
   font-size: var(--ui-type-body);
 }
+.choiceOption:nth-of-type(even) > button[aria-pressed='false']:not(:hover) {
+  background: var(--ui-color-background);
+}
 .choiceOption > button > span > span {
   display: flex;
   align-items: center;
