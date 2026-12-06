@@ -20,6 +20,8 @@ export const ResourceCard = ({
   descriptionSize = 'sm',
   visualPlacement = 'top',
   overlayTitle = true,
+  centerBody = false,
+  footerActionsFirst = false,
 }: {
   title: string;
   description?: string | undefined;
@@ -37,8 +39,11 @@ export const ResourceCard = ({
   descriptionSize?: 'sm' | 'md';
   visualPlacement?: 'top' | 'aside';
   overlayTitle?: boolean;
+  centerBody?: boolean;
+  footerActionsFirst?: boolean;
 }) => {
   const overlay = Boolean(visual && visualPlacement === 'top' && overlayTitle);
+  const actionContent = actions && <div className={s.resourceActions}>{actions}</div>;
   return (
     <Card
       onOpen={onOpen}
@@ -48,6 +53,7 @@ export const ResourceCard = ({
         visual ? s.resourceWithVisual : '',
         visual && visualPlacement === 'aside' ? s.resourceAside : '',
         footerPlacement === 'flow' ? s.resourceFlow : '',
+        centerBody ? s.resourceCenterBody : '',
       ].join(' ')}
     >
       <div className={s.resource}>
@@ -92,9 +98,14 @@ export const ResourceCard = ({
           </div>
         )}
         {(footer || actions) && (
-          <div className={s.resourceFooter}>
+          <div
+            className={[s.resourceFooter, footerActionsFirst ? s.resourceFooterStacked : ''].join(
+              ' ',
+            )}
+          >
+            {footerActionsFirst && actionContent}
             <div className={s.resourceFooterContent}>{footer}</div>
-            {actions && <div className={s.resourceActions}>{actions}</div>}
+            {!footerActionsFirst && actionContent}
           </div>
         )}
       </div>
