@@ -1,5 +1,5 @@
 import { RoomTile } from '@/entities/room';
-import { nextLesson } from '@/entities/lesson';
+import { LessonArtwork, nextLesson } from '@/entities/lesson';
 import { getLearningWeek } from '@/entities/learning';
 import { formatDate, useNow } from '@/shared/lib/date';
 import { readText } from '@/shared/lib/data';
@@ -31,6 +31,13 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
           <ResourceCard
             onOpen={() => ctx.go('lesson', lesson.id, lesson.courseId)}
             title={readText(lesson.title, locale)}
+            visual={
+              <LessonArtwork
+                title={readText(lesson.title, locale)}
+                image={lesson.coverImage}
+                banner
+              />
+            }
             kind={
               <Text size="sm" tone="muted">
                 {t('nextLesson')}
@@ -57,6 +64,7 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
           <ResourceCard
             onOpen={() => ctx.go('practice-run', practice.id, practice.courseId)}
             title={readText(practice.title, locale)}
+            visual={<LessonArtwork title={readText(practice.title, locale)} banner />}
             kind={
               <Text size="sm" tone="muted">
                 {t('recommendations')}
