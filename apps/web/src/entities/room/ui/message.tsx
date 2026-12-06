@@ -2,6 +2,7 @@ import { useLocale } from '@/shared/project';
 import { IconButton, LanguagePicker, MessageRow, Text } from '@/shared/ui';
 import { messageParts, messageTranslation } from '../model/message-translation';
 import s from './styles.module.css';
+import { RoomTranslatedText } from './translated-text';
 export const RoomMessage = ({
   message,
   author,
@@ -60,9 +61,11 @@ export const RoomMessage = ({
                 />
               )}
             </div>
-            <Text>
-              {translated ? messageParts(translated, '').body : t('messageTranslationUnavailable')}
-            </Text>
+            {translated ? (
+              <RoomTranslatedText text={messageParts(translated, '').body} language={target} />
+            ) : (
+              <Text>{t('messageTranslationUnavailable')}</Text>
+            )}
           </div>
         )
       }

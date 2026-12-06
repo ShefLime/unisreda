@@ -53,6 +53,7 @@ export { CollectionPanel } from './collection-panel';
 export { MessageRow } from './message-row';
 export { AssistantButton } from './assistant-button';
 export { LanguagePicker } from './language-picker';
+export { WordLookup } from './word-lookup';
 
 export { HintedValue } from './hinted-value';
 

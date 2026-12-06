@@ -1,0 +1,242 @@
+[
+  {
+    "words": {
+      "RU": ["положение", "положения", "положений"],
+      "EN": ["provision", "provisions"],
+      "FR": ["disposition", "dispositions"]
+    },
+    "translations": {
+      "RU": "положение; условие договора",
+      "EN": "provision; treaty clause",
+      "FR": "disposition; clause du traité"
+    },
+    "note": {
+      "ru": "В этом контексте — отдельное условие или правило в документе.",
+      "en": "Here this means a particular term or rule in a document."
+    }
+  },
+  {
+    "words": {
+      "RU": ["спорное", "спорный", "спорного"],
+      "EN": ["disputed"],
+      "FR": ["contestée", "contesté", "contestées"]
+    },
+    "translations": {
+      "RU": "спорный; оспариваемый",
+      "EN": "disputed; contested",
+      "FR": "contesté; en litige"
+    },
+    "note": {
+      "ru": "О том, в отношении чего стороны не согласны.",
+      "en": "Describes something the parties disagree about."
+    }
+  },
+  {
+    "words": {
+      "RU": ["контекст", "контекста"],
+      "EN": ["context"],
+      "FR": ["contexte"]
+    },
+    "translations": {
+      "RU": "контекст",
+      "EN": "context",
+      "FR": "contexte"
+    },
+    "note": {
+      "ru": "Связанный текст и обстоятельства, помогающие понять высказывание.",
+      "en": "The surrounding text and circumstances that help explain a statement."
+    }
+  },
+  {
+    "words": {
+      "RU": ["текст", "текста"],
+      "EN": ["text"],
+      "FR": ["texte"]
+    },
+    "translations": {
+      "RU": "текст",
+      "EN": "text",
+      "FR": "texte"
+    },
+    "note": {
+      "ru": "Здесь имеется в виду текст документа или его положения.",
+      "en": "Here this refers to the wording of a document or provision."
+    }
+  },
+  {
+    "words": {
+      "RU": ["трактовка", "трактовку", "толкование"],
+      "EN": ["interpretation"],
+      "FR": ["interprétation"]
+    },
+    "translations": {
+      "RU": "толкование; трактовка",
+      "EN": "interpretation",
+      "FR": "interprétation"
+    },
+    "note": {
+      "ru": "Объяснение смысла текста с учётом контекста.",
+      "en": "An explanation of what a text means in context."
+    }
+  },
+  {
+    "words": {
+      "RU": ["факты", "фактов"],
+      "EN": ["facts"],
+      "FR": ["faits"]
+    },
+    "translations": {
+      "RU": "факты",
+      "EN": "facts",
+      "FR": "faits"
+    },
+    "note": {
+      "ru": "Сведения об обстоятельствах, которые следует отличать от предположений.",
+      "en": "Information about circumstances, distinguished from assumptions."
+    }
+  },
+  {
+    "words": {
+      "RU": ["вопрос", "вопросы", "вопросов"],
+      "EN": ["question", "questions"],
+      "FR": ["question", "questions"]
+    },
+    "translations": {
+      "RU": "вопрос; вопросы",
+      "EN": "question; questions",
+      "FR": "question; questions"
+    },
+    "note": {
+      "ru": "В обсуждении — то, что нужно уточнить или решить.",
+      "en": "In this discussion, something that needs clarification or a decision."
+    }
+  },
+  {
+    "words": {
+      "RU": ["основания", "причину", "причина"],
+      "EN": ["reason", "reasons"],
+      "FR": ["raison", "raisons"]
+    },
+    "translations": {
+      "RU": "причина; основание",
+      "EN": "reason; grounds",
+      "FR": "raison; motif"
+    },
+    "note": {
+      "ru": "Объяснение того, почему выбран определённый вывод.",
+      "en": "An explanation of why a particular conclusion was chosen."
+    }
+  },
+  {
+    "words": {
+      "RU": ["сравним", "сравнить"],
+      "EN": ["compare"],
+      "FR": ["comparons", "comparer"]
+    },
+    "translations": {
+      "RU": "сравнить; сопоставить",
+      "EN": "compare",
+      "FR": "comparer"
+    },
+    "note": {
+      "ru": "Рассмотреть сходства и различия нескольких вариантов.",
+      "en": "To examine the similarities and differences between options."
+    }
+  },
+  {
+    "words": {
+      "RU": ["уточнить"],
+      "EN": ["clarify"],
+      "FR": ["préciser", "clarifier"]
+    },
+    "translations": {
+      "RU": "уточнить; прояснить",
+      "EN": "clarify",
+      "FR": "préciser; clarifier"
+    },
+    "note": {
+      "ru": "Сделать формулировку более точной и понятной.",
+      "en": "To make a statement more precise and easier to understand."
+    }
+  },
+  {
+    "words": {
+      "RU": ["предлагаю"],
+      "EN": ["suggest"],
+      "FR": ["propose", "proposer"]
+    },
+    "translations": {
+      "RU": "предлагать",
+      "EN": "suggest; propose",
+      "FR": "proposer"
+    },
+    "note": {
+      "ru": "В обсуждении — выдвинуть вариант для рассмотрения.",
+      "en": "In a discussion, to put forward an option for consideration."
+    }
+  },
+  {
+    "words": {
+      "RU": ["значение", "значения"],
+      "EN": ["meaning"],
+      "FR": ["sens"]
+    },
+    "translations": {
+      "RU": "значение; смысл",
+      "EN": "meaning",
+      "FR": "sens"
+    },
+    "note": {
+      "ru": "Здесь — смысл слов или терминов в документе.",
+      "en": "Here this means the sense of words or terms in a document."
+    }
+  },
+  {
+    "words": {
+      "RU": ["преамбула", "преамбулу"],
+      "EN": ["preamble"],
+      "FR": ["préambule"]
+    },
+    "translations": {
+      "RU": "преамбула",
+      "EN": "preamble",
+      "FR": "préambule"
+    },
+    "note": {
+      "ru": "Вводная часть документа, излагающая его основания или цели.",
+      "en": "An introductory part of a document stating its grounds or objectives."
+    }
+  },
+  {
+    "words": {
+      "RU": ["предложения", "предложений"],
+      "EN": ["proposal", "proposals"],
+      "FR": ["proposition", "propositions"]
+    },
+    "translations": {
+      "RU": "предложение; вариант",
+      "EN": "proposal; option",
+      "FR": "proposition; option"
+    },
+    "note": {
+      "ru": "В этих репликах — предлагаемый вариант решения.",
+      "en": "In these messages, a suggested course of action."
+    }
+  },
+  {
+    "words": {
+      "RU": ["решение"],
+      "EN": ["deciding", "decide", "decision"],
+      "FR": ["décider", "décision"]
+    },
+    "translations": {
+      "RU": "принять решение",
+      "EN": "decide; make a decision",
+      "FR": "décider; prendre une décision"
+    },
+    "note": {
+      "ru": "Здесь речь о выборе между предложенными вариантами.",
+      "en": "Here this refers to choosing between the proposed options."
+    }
+  }
+]

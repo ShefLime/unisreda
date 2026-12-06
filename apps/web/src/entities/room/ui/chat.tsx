@@ -101,6 +101,11 @@ export const RoomChat = ({
             {t('translationNewMessages')}
           </Text>
         )}
+        {hasTranslations && (
+          <Text size="sm" tone="muted">
+            {t('wordLookupHint')}
+          </Text>
+        )}
         <ScrollRegion vertical label={t('chat')} scrollToEndKey={messages.length}>
           <Stack compact>
             {!messages.length && (

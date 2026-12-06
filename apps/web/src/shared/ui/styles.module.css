@@ -1977,6 +1977,49 @@
   flex-wrap: wrap;
   gap: var(--ui-space-3);
 }
+
+.wordLookupText {
+  font-size: var(--ui-type-body);
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.lookupWord {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding-inline: var(--ui-space-1);
+  border-radius: var(--ui-radius);
+  color: var(--ui-color-text);
+  font: inherit;
+  text-decoration: underline dotted var(--ui-color-accent);
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+}
+.lookupWord:hover,
+.lookupWord[aria-expanded='true'] {
+  background: var(--ui-color-accent-soft);
+}
+.lookupWord:focus-visible {
+  outline: var(--ui-focus-width) solid var(--ui-color-accent);
+  outline-offset: var(--ui-focus-offset);
+}
+.wordDefinition {
+  inline-size: 22rem;
+  max-inline-size: calc(100vw - var(--ui-space-8));
+  padding: var(--ui-space-4);
+  border: 1px solid var(--ui-color-border);
+  border-radius: var(--ui-radius);
+  background: var(--ui-color-surface);
+  color: var(--ui-color-text);
+}
+.translationHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--ui-space-3);
+}
 .sectionHeader > :last-child {
   margin-inline-start: auto;
 }
