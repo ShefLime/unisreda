@@ -13,6 +13,38 @@ pnpm dev
 
 The application is available at http://localhost:5197.
 
+## Container deployment
+
+Docker Compose runs a prebuilt image without Node.js on the receiving machine:
+
+```powershell
+docker load --input unisreda-release-1.tar
+docker compose up -d --no-build
+```
+
+Open http://localhost:8080. The image serves the production frontend as a non-root user.
+The container is read-only, with temporary runtime files in memory. `/healthz` reports
+container readiness. This deployment contains the mocked frontend, not a backend.
+
+The Dockerfile only packages an existing production build. It does not contain Node.js,
+install dependencies, or compile the frontend. To prepare a new image, build on the host first:
+
+```powershell
+pnpm install --frozen-lockfile
+pnpm build
+docker compose build
+docker compose up -d --no-build
+docker image save --output unisreda-release-1.tar unisreda:release-1
+```
+
+The Docker build context contains only `apps/web/dist` and the server configuration;
+source files, dependencies, and local records are excluded. A missing `dist` makes the
+image build fail rather than installing or building anything inside Docker.
+The runtime base image is pinned by digest. `UNISREDA_PORT` changes the host port;
+`UNISREDA_BIND_ADDRESS` changes the bind address (default `127.0.0.1`). For access
+from another machine, set the bind address to `0.0.0.0` and configure the host's
+network access. Stop this deployment with `docker compose down`.
+
 ## Portal demo
 
 Open http://localhost:5197/portal#/student/home/all/ or select a role on the startup page.
@@ -67,6 +99,14 @@ assistance counters and source references; private dialogue content is never cop
 These records currently use the local collection adapter. A production server must validate
 all generated content, enforce ownership, deduplicate attempts and produce trusted disclosures.
 No endpoint paths or backend release compatibility are assumed.
+
+Active question-based student practice and editable assignment answers prevent copying,
+cutting, pasting, and drag/drop through their interface. Teacher previews, flashcards,
+completed practice reviews, course materials, room discussions, and unrelated form fields
+retain normal clipboard behavior. These client-side restrictions are not secure assessment
+enforcement: browser storage, bundled mock answer keys, extensions, developer tools, manual
+transcription, and uploaded answer files remain outside this protection. Trusted question
+delivery, grading, attempt limits, and assessment policy enforcement require the backend.
 
 Before real integration, agree authentication and role access, course/topic identifiers,
 publication and translation approval, file storage, submission versioning, grades,

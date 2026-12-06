@@ -1,4 +1,5 @@
 export { Button } from './button';
+export { AnswerGuard } from './answer-guard';
 export { FileInput } from './file-input';
 export { DateInput } from './date-input';
 export { MessageComposer } from './message-composer';

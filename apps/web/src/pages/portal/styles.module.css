@@ -48,6 +48,25 @@
   font-weight: 650;
   letter-spacing: -0.03em;
 }
+.brandIdentity {
+  display: grid;
+  gap: var(--unis-space-sm);
+}
+.institutionIdentity {
+  display: flex;
+  align-items: center;
+  gap: var(--unis-space-sm);
+  font-size: 0.75rem;
+  color: var(--unis-sidebar-muted);
+}
+.institutionMark {
+  padding: var(--unis-space-xs) var(--unis-space-sm);
+  border: 1px solid var(--unis-color-border);
+  border-radius: var(--unis-radius);
+  color: var(--unis-color-text);
+  font-weight: 650;
+  letter-spacing: 0.04em;
+}
 .navigation {
   min-block-size: 0;
   flex: 1;

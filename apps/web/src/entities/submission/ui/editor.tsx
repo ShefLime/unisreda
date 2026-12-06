@@ -6,6 +6,7 @@ import type { IAnswerEditorOptions } from '../model/use-answer-editor';
 import { useLocale } from '@/shared/project';
 import {
   Badge,
+  AnswerGuard,
   Milestone,
   Button,
   FileInput,
@@ -70,14 +71,16 @@ export const SubmissionEditor = ({
           )}
         </Notice>
       )}
-      <Textarea
-        label={t('yourAnswer')}
-        value={answer}
-        onChange={(answer) => editor.change({ answer })}
-        disabled={locked || busy}
-        description={!locked ? t('answerOrFileHint') : undefined}
-        error={editor.submitted && !answer.trim() && !file.data ? t('answerRequired') : undefined}
-      />
+      <AnswerGuard active={!locked} message={t('answerClipboardRestricted')}>
+        <Textarea
+          label={t('yourAnswer')}
+          value={answer}
+          onChange={(answer) => editor.change({ answer })}
+          disabled={locked || busy}
+          description={!locked ? t('answerOrFileHint') : undefined}
+          error={editor.submitted && !answer.trim() && !file.data ? t('answerRequired') : undefined}
+        />
+      </AnswerGuard>
       {!locked && (
         <>
           <FileInput
