@@ -1,7 +1,8 @@
 import type { IKeyFact } from '@/shared/ui';
 import type { ReactNode } from 'react';
 import { useLocale } from '@/shared/project';
-import { Badge, Card, KeyFacts, PublicationCover, Row, Stack, Text } from '@/shared/ui';
+import { Badge, Card, KeyFacts, Row, Stack, Text } from '@/shared/ui';
+import { PracticeArtwork } from './artwork';
 import { practiceAttemptsLeft } from '../model/access';
 import type { IPractice } from '../data/types';
 export const PracticeIntro = ({
@@ -48,12 +49,9 @@ export const PracticeIntro = ({
   return (
     <Card>
       <Stack>
-        <PublicationCover
-          label={t('practice')}
-          mark={label(row.kind)}
-          motif={row.kind === 'cards' ? 'waves' : row.kind === 'task' ? 'grid' : 'orbit'}
-        />
+        <PracticeArtwork kind={row.kind} />
         <Row>
+          <Badge>{label(row.kind)}</Badge>
           {row.required && <Badge>{t('requiredPractice')}</Badge>}
           <Badge>{label(row.difficulty)}</Badge>
           {meta}

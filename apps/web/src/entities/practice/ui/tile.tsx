@@ -3,6 +3,7 @@ import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
 import { IconButton, ResourceCard } from '@/shared/ui';
 import type { IPractice } from '../data/types';
+import { PracticeArtwork } from './artwork';
 export const PracticeTile = ({
   item,
   onOpen,
@@ -29,6 +30,7 @@ export const PracticeTile = ({
     <ResourceCard
       onOpen={actions ? undefined : onOpen}
       title={readText(item.title, locale)}
+      visual={<PracticeArtwork kind={item.kind} />}
       meta={meta}
       kind={context}
       footer={footer}

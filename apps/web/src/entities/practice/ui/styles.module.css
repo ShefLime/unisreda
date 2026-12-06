@@ -1,0 +1,30 @@
+.artwork {
+  aspect-ratio: 4 / 1;
+  border-radius: var(--unis-radius);
+  overflow: hidden;
+  background: var(--unis-color-accent-soft);
+  color: var(--unis-color-accent);
+}
+.artwork svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.artwork[data-kind='cards'],
+.artwork[data-kind='oral'] {
+  background: var(--unis-color-positive-soft);
+  color: var(--unis-color-positive);
+}
+.artwork[data-kind='mistakes'],
+.artwork[data-kind='exam'] {
+  background: var(--unis-color-warning-soft);
+  color: var(--unis-color-warning);
+}
+.paper {
+  fill: var(--unis-color-surface);
+  stroke-opacity: 0.55;
+}
+.point {
+  fill: currentColor;
+  stroke: var(--unis-color-surface);
+}
