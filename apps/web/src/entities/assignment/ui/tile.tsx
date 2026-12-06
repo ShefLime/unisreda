@@ -1,5 +1,5 @@
 import { assignmentTitle } from '../model/title';
-import { useLocale } from '@/shared/project';
+import { courseIcon, useLocale } from '@/shared/project';
 import { IconButton, ResourceCard, ResourceContext } from '@/shared/ui';
 import type { ReactNode } from 'react';
 import type { IAssignment } from '../data/types';
@@ -32,7 +32,9 @@ export const AssignmentTile = ({
       onOpen={actions ? undefined : onOpen}
       title={assignmentTitle(item, locale)}
       meta={meta}
-      kind={context && <ResourceContext>{context}</ResourceContext>}
+      kind={
+        context && <ResourceContext icon={courseIcon(item.courseId)}>{context}</ResourceContext>
+      }
       emphasis
       footer={footer}
       actions={

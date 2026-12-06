@@ -3,7 +3,7 @@ import { routePath } from './route';
 import { formatDate } from '@/shared/lib/date';
 import { assignmentTitle } from '@/entities/assignment';
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
+import { courseIcon, useLocale } from '@/shared/project';
 import {
   Badge,
   Button,
@@ -11,6 +11,7 @@ import {
   EmptyState,
   Grid,
   ResourceCard,
+  ResourceContext,
   Select,
   Stack,
   SceneIllustration,
@@ -101,17 +102,26 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
                 titleHref={`#${routePath(ctx.role, 'review-work', assignment?.courseId ?? 'law', row.id)}`}
                 kind={
                   course && (
-                    <Text size="sm" tone="muted">
-                      {readText(course.title, locale)}
-                    </Text>
+                    <ResourceContext icon={courseIcon(course.id)}>
+                      <Text size="sm" tone="muted">
+                        {readText(course.title, locale)}
+                      </Text>
+                    </ResourceContext>
                   )
                 }
                 meta={
                   <Badge
+                    icon={
+                      row.status === 'submitted'
+                        ? 'clock'
+                        : row.status === 'accepted'
+                          ? 'check'
+                          : undefined
+                    }
                     tone={
                       row.status === 'accepted'
                         ? 'positive'
-                        : row.status === 'revision'
+                        : row.status === 'revision' || row.status === 'submitted'
                           ? 'warning'
                           : 'neutral'
                     }

@@ -2,8 +2,18 @@ import { useState } from 'react';
 import type { ILearningInsight } from '@/entities/learning';
 import type { IKeyFact } from '@/shared/ui';
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
-import { Badge, Button, Dialog, IconButton, KeyFacts, ResourceCard, Row, Text } from '@/shared/ui';
+import { courseIcon, useLocale } from '@/shared/project';
+import {
+  Badge,
+  Button,
+  Dialog,
+  IconButton,
+  KeyFacts,
+  ResourceContext,
+  ResourceCard,
+  Row,
+  Text,
+} from '@/shared/ui';
 import { InsightDetails } from './insight-details';
 import type { IPortalContext } from './types';
 export const InsightCard = ({
@@ -36,9 +46,11 @@ export const InsightCard = ({
         title={title}
         kind={
           courseName !== title ? (
-            <Text size="sm" tone="muted">
-              {courseName}
-            </Text>
+            <ResourceContext icon={courseIcon(insight.courseId)}>
+              <Text size="sm" tone="muted">
+                {courseName}
+              </Text>
+            </ResourceContext>
           ) : undefined
         }
         meta={

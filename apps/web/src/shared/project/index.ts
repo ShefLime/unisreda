@@ -15,3 +15,5 @@ export { workspaceIdentity } from './config/identity';
 export type { IWorkspaceIdentity } from './config/identity';
 
 export { LanguageMarker } from './language-marker';
+
+export { courseIcon } from './config/course-appearance';

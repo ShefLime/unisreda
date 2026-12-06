@@ -6,7 +6,7 @@ import { TutorWeek } from './tutor-week';
 import { TutorSessions } from './tutor-sessions';
 import { useState } from 'react';
 import { createId, readText } from '@/shared/lib/data';
-import { DateField, useLocale } from '@/shared/project';
+import { courseIcon, DateField, useLocale } from '@/shared/project';
 import { formatDate } from '@/shared/lib/date';
 import {
   Badge,
@@ -95,9 +95,7 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
                 key={course.id + topic.id}
                 title={readText(topic.title, locale)}
                 kind={
-                  <ResourceContext
-                    icon={course.id === 'law' ? 'scale' : course.id === 'math' ? 'chart' : 'globe'}
-                  >
+                  <ResourceContext icon={courseIcon(course.id)}>
                     <Text size="sm" tone="muted">
                       {readText(course.title, locale)}
                     </Text>
