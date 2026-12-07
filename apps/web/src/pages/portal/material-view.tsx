@@ -3,7 +3,7 @@ import { useState } from 'react';
 
 import { readText } from '@/shared/lib/data';
 import { downloadFile } from '@/shared/lib/files';
-import { useLocale } from '@/shared/project';
+import { useLanguageOptions, useLocale } from '@/shared/project';
 import {
   Badge,
   Button,
@@ -23,6 +23,7 @@ import s from './styles.module.css';
 
 export const MaterialView = ({ ctx }: { ctx: IPortalContext }) => {
   const { t, locale } = useLocale();
+  const languageOptions = useLanguageOptions();
   const row = ctx.data.material.rows.find(
     (row) =>
       row.id === ctx.itemId &&
@@ -53,8 +54,8 @@ export const MaterialView = ({ ctx }: { ctx: IPortalContext }) => {
             value={language}
             onChange={setLanguage}
             options={[
-              { value: 'original', label: `${t('original')} (${row.language})` },
-              ...translations.map((item) => ({ value: item.language, label: item.language })),
+              { ...languageOptions([row.language])[0], value: 'original', label: t('original') },
+              ...languageOptions(translations.map((item) => item.language)),
             ]}
           />
         </Row>

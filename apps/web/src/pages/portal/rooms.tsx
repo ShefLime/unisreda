@@ -3,7 +3,7 @@ import { CollectionPanel } from '@/shared/ui';
 import { useState } from 'react';
 import { RoomConversation, RoomTile, roomTitle, useRoomPresence } from '@/entities/room';
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
+import { useLanguageOptions, useLocale } from '@/shared/project';
 import {
   Badge,
   EmptyState,
@@ -22,6 +22,7 @@ const roomLanguages = ['RU', 'EN', 'FR'];
 
 export const RoomCatalog = ({ ctx }: { ctx: IPortalContext }) => {
   const { t, locale } = useLocale();
+  const languageOptions = useLanguageOptions();
   const [language, setLanguage] = useState('all');
   const rows = ctx.data.room.rows.filter(
     (row) =>
@@ -48,10 +49,7 @@ export const RoomCatalog = ({ ctx }: { ctx: IPortalContext }) => {
                   label={t('language')}
                   value={language}
                   onChange={setLanguage}
-                  options={[
-                    { value: 'all', label: t('all') },
-                    ...roomLanguages.map((value) => ({ value, label: value })),
-                  ]}
+                  options={[{ value: 'all', label: t('all') }, ...languageOptions(roomLanguages)]}
                 />
               </>
             }

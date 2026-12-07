@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
 import s from './styles.module.css';
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
-import { Badge, DescriptionList, Progress, Stack, PersonIdentity, Text } from '@/shared/ui';
+import { LanguageMarker, useLocale } from '@/shared/project';
+import { DescriptionList, Progress, Stack, PersonIdentity, Text } from '@/shared/ui';
 import type { IParticipant } from '../data/types';
 export const ParticipantProfile = ({
   row,
@@ -22,7 +22,7 @@ export const ParticipantProfile = ({
           grid
           items={[
             { label: t('region'), value: readText(row.region, locale) },
-            { label: t('language'), value: <Badge tone="accent">{row.language}</Badge> },
+            { label: t('language'), value: <LanguageMarker code={row.language} /> },
             {
               label: t('organization'),
               value: row.organization

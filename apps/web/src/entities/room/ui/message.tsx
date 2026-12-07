@@ -1,4 +1,4 @@
-import { useLocale } from '@/shared/project';
+import { LanguageMarker, useLanguageOptions, useLocale } from '@/shared/project';
 import { IconButton, LanguagePicker, MessageRow, Text } from '@/shared/ui';
 import { messageParts, messageTranslation } from '../model/message-translation';
 import s from './styles.module.css';
@@ -19,16 +19,12 @@ export const RoomMessage = ({
   onTargetChange: (value: string) => void;
 }) => {
   const { t } = useLocale();
+  const languageOptions = useLanguageOptions();
   const original = messageParts(message, t('participant'));
   const translation = messageTranslation(message);
   const source = translation.source ?? language;
-  const options = [
-    { value: 'RU', label: t('languageRussian') },
-    { value: 'EN', label: t('languageEnglish') },
-    { value: 'FR', label: t('languageFrench') },
-  ];
+  const options = languageOptions(['RU', 'EN', 'FR']);
   const translated = translation.text(target);
-  const targetLabel = options.find((option) => option.value === target)?.label ?? target;
   return (
     <MessageRow
       variant="stream"
@@ -50,9 +46,7 @@ export const RoomMessage = ({
         target && (
           <div className={s.messageTranslation} role="status">
             <div className={s.translationHeading}>
-              <Text size="sm" tone="muted">
-                {targetLabel}
-              </Text>
+              <LanguageMarker code={target} />
               {!bulk && (
                 <IconButton
                   icon="close"

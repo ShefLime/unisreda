@@ -1,4 +1,4 @@
-import { useLocale } from '@/shared/project';
+import { useLanguageOptions, useLocale } from '@/shared/project';
 import { FilterSummary, Disclosure, Grid, Select, Stack, Toolbar } from '@/shared/ui';
 import type { ReactNode } from 'react';
 import type { IParticipantFilters } from '@/entities/participant';
@@ -21,6 +21,7 @@ export const GroupFilters = ({
   courseFilter: ReactNode;
 }) => {
   const { t, label } = useLocale();
+  const languageOptions = useLanguageOptions();
   const extraOptions: {
     id: 'region' | 'activity' | 'organization' | 'stream';
     label: string;
@@ -57,10 +58,7 @@ export const GroupFilters = ({
               label={t('language')}
               value={value.language}
               onChange={(language) => onChange({ ...value, language })}
-              options={[
-                { value: 'all', label: t('all') },
-                ...languages.map((value) => ({ value, label: value })),
-              ]}
+              options={[{ value: 'all', label: t('all') }, ...languageOptions(languages)]}
             />
             <Select
               label={t('progress')}

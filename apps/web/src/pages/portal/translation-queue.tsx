@@ -6,7 +6,7 @@ import {
   materialTranslations,
 } from '@/entities/material';
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
+import { LanguageMarker, useLocale } from '@/shared/project';
 import { Badge, IconButton, Card, Grid, Heading, Notice, Row, Stack } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export const TranslationQueue = ({ ctx }: { ctx: IPortalContext }) => {
@@ -34,9 +34,10 @@ export const TranslationQueue = ({ ctx }: { ctx: IPortalContext }) => {
                       (row) => row.language === language,
                     );
                     return (
-                      <Badge key={language}>
-                        {language} · {label(translation?.status ?? 'missing')}
-                      </Badge>
+                      <Row key={language}>
+                        <LanguageMarker code={language} />
+                        <Badge>{label(translation?.status ?? 'missing')}</Badge>
+                      </Row>
                     );
                   })}
               </Row>

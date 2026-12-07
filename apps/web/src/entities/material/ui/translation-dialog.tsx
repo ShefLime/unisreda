@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { readText } from '@/shared/lib/data';
-import { useLocale } from '@/shared/project';
+import { useLanguageOptions, useLocale } from '@/shared/project';
 import { Button, Dialog, FormActions, Notice, Select, Stack, Textarea } from '@/shared/ui';
 import { materialTranslationLanguages, materialTranslations } from '../model/translations';
 import type { IMaterial } from '../data/types';
@@ -14,6 +14,7 @@ const TranslationForm = ({
   onClose: () => void;
 }) => {
   const { t } = useLocale();
+  const languageOptions = useLanguageOptions();
   const initialLanguage = item.language === 'EN' ? 'RU' : 'EN';
   const [language, setLanguage] = useState(initialLanguage);
   const [text, setText] = useState(
@@ -46,9 +47,9 @@ const TranslationForm = ({
           setLanguage(value);
           setText(materialTranslations(item).find((row) => row.language === value)?.body ?? '');
         }}
-        options={materialTranslationLanguages
-          .filter((value) => value !== item.language)
-          .map((value) => ({ value, label: value }))}
+        options={languageOptions(
+          materialTranslationLanguages.filter((value) => value !== item.language),
+        )}
       />
       <Textarea label={t('translationText')} value={text} onChange={setText} />
       <FormActions>

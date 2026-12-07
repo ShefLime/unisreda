@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import s from './styles.module.css';
 import { RoomMessage } from './message';
 import { messageTranslation } from '../model/message-translation';
-import { useLocale } from '@/shared/project';
+import { useLanguageOptions, useLocale } from '@/shared/project';
 import {
   Card,
   ContentSection,
@@ -31,15 +31,12 @@ export const RoomChat = ({
   header: ReactNode;
 }) => {
   const { t } = useLocale();
+  const languageOptions = useLanguageOptions();
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
   const [targets, setTargets] = useState<Record<number, string>>({});
   const [bulkLanguage, setBulkLanguage] = useState('');
-  const translationOptions = [
-    { value: 'RU', label: t('languageRussian') },
-    { value: 'EN', label: t('languageEnglish') },
-    { value: 'FR', label: t('languageFrench') },
-  ];
+  const translationOptions = languageOptions(['RU', 'EN', 'FR']);
   const hasTranslations = Object.values(targets).some(Boolean);
   const translateAll = (target: string) => {
     setBulkLanguage(target);
