@@ -14,7 +14,7 @@ export const ProgressOverview = ({ ctx }: { ctx: IPortalContext }) => {
       <Toolbar filters={ctx.filter} />
       <Stack>
         {courses.map((course) => (
-          <Card key={course.id} className={s.progressCourseCard}>
+          <Card key={course.id}>
             <Stack>
               <Row justify="between">
                 <Heading level={2} size="sm">

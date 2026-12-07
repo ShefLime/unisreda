@@ -124,9 +124,13 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
   a local gradient protecting readable foreground text. Custom images remain supported.
   The last activity can use a different illustration from a priority assignment on the same topic.
 - Assignment descriptions sit in the card body. Icon actions sit to the right of centered
-  due-date and points facts, which have no separate fill or border. Revision uses an edit icon
+  due-date and points facts, which have no separate fill or border in catalogue cards. The
+  assignment detail keeps bordered surface facts. Descriptions use a tinted excerpt. Revision uses an edit icon
   with a tooltip. Weekly summary labels and icons are larger than the neutral result values.
   Footer metadata and bottom-aligned lesson actions use shared typography and spacing tokens.
+  Home resume actions share the metadata row; tutor topic actions share the heading row.
+  Course teacher names and flags sit directly over the cover without a white metadata plate.
+  The weekly summary heading has no decorative icon; metric icons remain.
 - Course progress and its next deadline are grouped at the bottom. Deadlines distinguish
   today, tomorrow, two days away, and overdue with semantic colors and hover/focus explanations.
   There is no permanently displayed overdue line. Submitted
@@ -141,7 +145,8 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
   the same profile from both desktop rows and compact cards. Profile result tables share fixed
   column proportions across disciplines. Results and activity use consistent semantic indicators.
   Language flags are used in cards, profiles, course overviews, selectors, translations, and the
-  interface-language control; full language names remain available. Flag controls use a pointer.
+  language content; full language names remain available. The interface-language control uses
+  quiet RU/EN text. Flag controls use a pointer.
   Teacher names and role blocks open teacher details with their actual languages and courses.
 - Course program links signal navigation through accent typography without a trailing arrow.
   Material excerpts are centered and omit a repeated file icon; material type and publication
@@ -149,10 +154,11 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
 - Analytics scores distinguish low, developing, and strong results. Coverage is colored and
   explicitly described as the number of students with results, separate from answer quality.
   Metrics align at the bottom of paired cards. Preparing practice uses a plus icon with a
-  duration-aware tooltip. Repeated open, resume, practice, and review actions use labelled icon
-  controls; toolbar creation and consequential form submissions retain visible labels.
+  duration-aware tooltip, with duration at the lower-right corner. Repeated open, resume,
+  practice, and review actions use labelled icon controls; the teacher home review action,
+  toolbar creation, and consequential form submissions retain visible labels.
 - Room cards use the same upper-right message counter for both roles, with a hover/focus
-  explanation and an actual last-message bubble without a repeated visible label. Discussion
+  explanation and an actual last-message bubble with a compact latest-in-chat caption. Discussion
   topics use semibold text below the main heading. The Russian presence label is “онлайн”.
   Analytics room names open the room. New messages save optional `lastMessageAt` timestamps;
   the activity table shows their date and recency. Older records without a timestamp explicitly
