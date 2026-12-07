@@ -1,5 +1,6 @@
 :global(:root) {
   --ui-control-size: 2.75rem;
+  --ui-control-size-large: 3rem;
   --ui-type-body: 1rem;
   --ui-type-caption: 0.875rem;
   --ui-type-title: 1.125rem;
@@ -393,6 +394,7 @@
   flex-wrap: nowrap;
 }
 .grid {
+  --ui-grid-min: 20rem;
   display: grid;
   gap: var(--ui-space-6);
   min-inline-size: 0;
@@ -411,13 +413,13 @@
 .columns-2 {
   grid-template-columns: repeat(
     auto-fit,
-    minmax(min(100%, max(var(--ui-grid-min, 20rem), calc((100% - var(--ui-space-6)) / 2))), 1fr)
+    minmax(min(100%, max(var(--ui-grid-min), calc((100% - var(--ui-space-6)) / 2))), 1fr)
   );
 }
 .columns-3 {
   grid-template-columns: repeat(
     auto-fit,
-    minmax(min(100%, max(16rem, calc((100% - var(--ui-space-6) * 2) / 3))), 1fr)
+    minmax(min(100%, max(var(--ui-grid-min), calc((100% - var(--ui-space-6) * 2) / 3))), 1fr)
   );
 }
 .resource {
@@ -634,6 +636,7 @@
   flex: 0 1 auto;
 }
 .toolbar {
+  --ui-control-size: var(--ui-control-size-large);
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
@@ -650,8 +653,13 @@
 }
 .toolbarFilters > div {
   flex: 1 1 11rem;
-  max-inline-size: 24rem;
+  max-inline-size: 32rem;
   min-inline-size: 0;
+}
+.toolbar .input,
+.toolbar .label,
+.toolbarActions .button {
+  font-size: var(--ui-type-body);
 }
 .toolbarActions {
   display: flex;
@@ -2069,6 +2077,8 @@
   grid-column: 2;
   grid-row: 1 / 4;
   align-self: center;
+  justify-self: center;
+  inline-size: min(100%, 20rem);
 }
 .resourceAside .resourceVisual > .sceneIllustration {
   min-block-size: 0;

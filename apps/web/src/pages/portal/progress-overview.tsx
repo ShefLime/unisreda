@@ -17,12 +17,13 @@ export const ProgressOverview = ({ ctx }: { ctx: IPortalContext }) => {
           <Card key={course.id}>
             <Stack>
               <Row justify="between">
-                <Heading level={2} size="sm">
+                <Heading level={2} size="md">
                   {readText(course.title, locale)}
                 </Heading>
                 <div className={s.progressHeaderAction}>
                   <IconButton
                     icon="practice"
+                    iconSize={26}
                     label={`${t('startTraining')}: ${readText(course.title, locale)}`}
                     tooltip={t('startTraining')}
                     onClick={() => ctx.go('practice', '', course.id)}

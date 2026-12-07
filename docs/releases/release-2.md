@@ -130,7 +130,14 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
   Footer metadata and bottom-aligned lesson actions use shared typography and spacing tokens.
   Home resume actions share the metadata row; tutor topic actions share the heading row.
   Course teacher names and flags sit directly over the cover without a white metadata plate.
-  The weekly summary heading has no decorative icon; metric icons remain.
+  The weekly summary heading has no decorative icon on Home and uses a chart icon in the tutor,
+  matching the surrounding sections. Metric icons remain on both screens.
+  Home priority, recent, and recommended work share one responsive grid. Teacher courses and
+  lessons use up to three columns; medium screens reduce the column count before copy becomes
+  cramped. Grid minimum widths share one token. The priority card has a neutral surface.
+  Toolbar filters and creation buttons use 48 px controls with 16 px labels and input text.
+  Progress course headings and their practice icons are larger than the table equivalents while
+  retaining the same action axis. The teacher attention illustration has a bounded, centered size.
 - Course progress and its next deadline are grouped at the bottom. Deadlines distinguish
   today, tomorrow, two days away, and overdue with semantic colors and hover/focus explanations.
   There is no permanently displayed overdue line. Submitted

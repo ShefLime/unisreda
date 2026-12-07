@@ -22,6 +22,7 @@ import {
   ResourceContext,
   Select,
   Stack,
+  Toolbar,
   Text,
   TextInput,
   FormActions,
@@ -60,12 +61,12 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
   };
   return (
     <Stack>
-      <Row>
+      <Toolbar>
         <Button leadingIcon="plus" onClick={() => setOpened(true)}>
           {t('newGoal')}
         </Button>
         <TutorDiagnostic ctx={ctx} />
-      </Row>
+      </Toolbar>
       <Card>
         <ContentSection title={t('weekPlan')} icon="calendar">
           {goals.map((row) => (
@@ -128,6 +129,7 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
       </ContentSection>
       <TutorSessions ctx={ctx} />
       <TutorWeek
+        headingIcon="chart"
         week={week}
         completedGoals={goals.filter((row) => row.done).length}
         totalGoals={goals.length}

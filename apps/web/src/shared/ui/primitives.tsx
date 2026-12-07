@@ -155,6 +155,7 @@ export const EmptyState = ({
 export const IconButton = ({
   id,
   icon,
+  iconSize = 20,
   label,
   tooltip,
   onClick,
@@ -167,6 +168,7 @@ export const IconButton = ({
   disabled?: boolean;
   loading?: boolean;
   icon: TIconName;
+  iconSize?: number;
   expanded?: boolean;
   controls?: string;
   label: string;
@@ -185,6 +187,6 @@ export const IconButton = ({
     controls={controls}
     onClick={onClick}
   >
-    <Icon name={icon} />
+    <Icon name={icon} size={iconSize} />
   </Button>
 );
