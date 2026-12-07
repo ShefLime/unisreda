@@ -5,7 +5,6 @@ import { readText } from '@/shared/lib/data';
 import { courseIcon, useLocale } from '@/shared/project';
 import {
   Badge,
-  Button,
   Dialog,
   IconButton,
   KeyFacts,
@@ -70,48 +69,49 @@ export const InsightCard = ({
             )}
           </Row>
         }
+        stackFooter
         footer={
+          <>
+            {insight.observedStudents > 0 && (
+              <KeyFacts
+                compact
+                items={[
+                  {
+                    label: t('theory'),
+                    tone: toneFor(insight.theory),
+                    value: insight.theory === undefined ? '—' : `${insight.theory}%`,
+                  },
+                  {
+                    label: t('application'),
+                    tone: toneFor(insight.application),
+                    value: insight.application === undefined ? '—' : `${insight.application}%`,
+                  },
+                  {
+                    label: t('problems'),
+                    tone: toneFor(insight.problems),
+                    value: insight.problems === undefined ? '—' : `${insight.problems}%`,
+                  },
+                ]}
+              />
+            )}
+          </>
+        }
+        actions={
           <Row>
-            <Button
-              size="sm"
-              tone="quiet"
-              leadingIcon="plus"
-              ariaLabel={t('createExtraPractice15')}
-              loading={busy}
-              onClick={onReinforce}
-            >
-              {t('prepareReinforcement')}
-            </Button>
             <Text size="sm" tone="muted">
               15 {t('minutes')}
             </Text>
+            <IconButton
+              icon="plus"
+              label={t('createExtraPractice15')}
+              loading={busy}
+              onClick={onReinforce}
+            />
+            <IconButton icon="chevron" label={t('details')} onClick={() => setOpened(true)} />
           </Row>
         }
-        actions={<IconButton icon="chevron" label={t('details')} onClick={() => setOpened(true)} />}
       >
         <Text>{label(`insight-${insight.reason}`)}</Text>
-        {insight.observedStudents > 0 && (
-          <KeyFacts
-            compact
-            items={[
-              {
-                label: t('theory'),
-                tone: toneFor(insight.theory),
-                value: insight.theory === undefined ? '—' : `${insight.theory}%`,
-              },
-              {
-                label: t('application'),
-                tone: toneFor(insight.application),
-                value: insight.application === undefined ? '—' : `${insight.application}%`,
-              },
-              {
-                label: t('problems'),
-                tone: toneFor(insight.problems),
-                value: insight.problems === undefined ? '—' : `${insight.problems}%`,
-              },
-            ]}
-          />
-        )}
       </ResourceCard>
       <Dialog
         opened={opened}

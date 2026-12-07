@@ -35,6 +35,11 @@ export const TopicResults = ({
     );
   return (
     <Table
+      columnWidths={
+        ctx.role === 'student'
+          ? ['38%', '12%', '15%', '12%', '16%', '7%']
+          : ['44%', '12%', '16%', '12%', '16%']
+      }
       label={t('knowledgeMap')}
       headers={[
         t('topic'),
