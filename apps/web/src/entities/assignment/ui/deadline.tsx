@@ -1,5 +1,6 @@
 import { calendarDaysUntil, formatDate, useNow } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
+import { Tooltip } from '@/shared/ui';
 import s from './styles.module.css';
 export const Deadline = ({ value, active = true }: { value: string; active?: boolean }) => {
   const { t, locale } = useLocale();
@@ -18,10 +19,16 @@ export const Deadline = ({ value, active = true }: { value: string; active?: boo
                 ? 'deadlineTomorrow'
                 : 'deadlineSoon',
         );
-  return (
-    <span className={s.deadline} data-tone={tone}>
+  const date = (
+    <span
+      className={s.deadline}
+      data-tone={tone}
+      role={hint ? 'img' : undefined}
+      aria-label={hint ? `${formatDate(value, locale)}. ${hint}` : undefined}
+      tabIndex={hint ? 0 : undefined}
+    >
       <time dateTime={value}>{formatDate(value, locale)}</time>
-      {hint && <span className={s.deadlineHint}>{hint}</span>}
     </span>
   );
+  return hint ? <Tooltip label={hint}>{date}</Tooltip> : date;
 };

@@ -10,7 +10,8 @@
 .deadline[data-tone='danger'] {
   color: var(--unis-color-danger);
 }
-.deadlineHint {
-  font-size: 0.8125rem;
-  font-weight: 500;
+.deadline:focus-visible {
+  outline: 2px solid var(--unis-color-accent);
+  outline-offset: 3px;
+  border-radius: var(--unis-radius);
 }
