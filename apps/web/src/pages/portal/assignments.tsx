@@ -73,7 +73,7 @@ export const AssignmentView = ({ ctx }: { ctx: IPortalContext }) => {
   ];
   return (
     <Stack>
-      <KeyFacts items={facts} />
+      <KeyFacts plain items={facts} />
       <Card>
         <Stack>
           <LearningContent value={readText(row.instructions, locale)}>

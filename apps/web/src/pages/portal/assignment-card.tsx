@@ -65,7 +65,7 @@ export const AssignmentCard = ({
           <IconButton icon="edit" label={t('reviseWork')} onClick={onOpen} />
         ) : undefined
       }
-      footer={<KeyFacts compact items={facts} />}
+      footer={<KeyFacts compact plain items={facts} />}
     >
       <Stack compact>
         <Text>{sentencePreview(readText(row.instructions, locale), locale, 1)}</Text>
