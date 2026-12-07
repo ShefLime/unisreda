@@ -1,4 +1,4 @@
-import { useLocale } from '@/shared/project';
+import { LanguageMarker, useLocale } from '@/shared/project';
 import { Badge, IconButton, Progress, ResourceCard, Row, Text } from '@/shared/ui';
 import { CourseCover } from './cover';
 import type { TCoursePreview } from '../data/preview';
@@ -9,7 +9,7 @@ export const CourseCard = ({ course, onOpen }: { course: TCoursePreview; onOpen:
       title={t(course.titleKey)}
       description={t(course.subtitleKey)}
       visual={<CourseCover id={course.id} title={t(course.titleKey)} />}
-      meta={<Badge>{course.language}</Badge>}
+      meta={<LanguageMarker code={course.language} />}
       footer={
         <Row>
           <Badge tone={course.progress === 100 ? 'positive' : 'accent'}>

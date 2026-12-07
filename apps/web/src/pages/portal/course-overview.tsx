@@ -1,12 +1,12 @@
+import { CourseTeacher } from './course-teacher';
 import type { IKeyFact } from '@/shared/ui';
 import { assignmentTitle, nextAssignment as getNextAssignment } from '@/entities/assignment';
 import { nextLesson } from '@/entities/lesson';
 import { PolicySummary } from '@/entities/assistant';
 import { readText } from '@/shared/lib/data';
 import { formatDate, useNow } from '@/shared/lib/date';
-import { useLocale } from '@/shared/project';
+import { LanguageMarker, useLocale } from '@/shared/project';
 import {
-  Badge,
   KeyFacts,
   Card,
   ContentSection,
@@ -14,7 +14,6 @@ import {
   Grid,
   IconButton,
   ResourceCard,
-  PersonIdentity,
   Row,
   Stack,
   Text,
@@ -51,10 +50,10 @@ export const CourseOverview = ({ ctx }: { ctx: IPortalContext }) => {
   return (
     <Stack>
       <Row justify="between">
-        <PersonIdentity prominent name={readText(row.teacher, locale)} detail={t('teacher')} />
-        <Badge>{row.language}</Badge>
+        <CourseTeacher ctx={ctx} course={row} />
+        <LanguageMarker code={row.language} />
       </Row>
-      <Text tone="muted">{readText(row.description, locale)}</Text>
+      <Text>{readText(row.description, locale)}</Text>
       <Grid columns={2} align="start">
         <Card>
           <ContentSection title={t('program')}>
@@ -72,7 +71,7 @@ export const CourseOverview = ({ ctx }: { ctx: IPortalContext }) => {
                 </Text>
               }
               meta={<PolicySummary value={assignment.policy} compact />}
-              footer={<KeyFacts compact items={facts} />}
+              footer={<KeyFacts compact plain items={facts} />}
               actions={
                 <IconButton
                   icon="chevron"

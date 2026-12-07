@@ -33,11 +33,12 @@ export const CourseTile = ({
       description={readText(item.description, locale)}
       titleSize="md"
       descriptionSize="md"
+      visualPlacement="background"
       meta={meta}
       kind={context}
       footer={
         footerDetails ? (
-          <Stack compact>
+          <Stack>
             {footerDetails}
             {footer}
           </Stack>
