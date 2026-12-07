@@ -19,14 +19,15 @@ export const TutorWeek = ({
     { label: t('practiceCompleted'), value: week.practices, icon: 'practice' },
     {
       label: t('averageScore'),
+      icon: 'chart',
       value: week.accuracy === undefined ? t('insufficientData') : `${week.accuracy}%`,
     },
-    { label: t('microGoals'), value: `${completedGoals}/${totalGoals}` },
+    { label: t('microGoals'), value: `${completedGoals}/${totalGoals}`, icon: 'layers' },
   ];
   return (
     <Card>
       <ContentSection title={t('weeklySummary')} icon="chart">
-        <KeyFacts items={facts} />
+        <KeyFacts labelFirst items={facts} />
       </ContentSection>
     </Card>
   );

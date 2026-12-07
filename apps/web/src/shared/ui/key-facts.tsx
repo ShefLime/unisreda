@@ -13,22 +13,25 @@ export const KeyFacts = ({
   items,
   compact = false,
   prominent = false,
+  labelFirst = false,
 }: {
   items: readonly IKeyFact[];
   compact?: boolean;
   prominent?: boolean;
+  labelFirst?: boolean;
 }) => (
   <dl
     className={[
       s.keyFacts,
       compact ? s.keyFactsCompact : '',
       prominent ? s.keyFactsProminent : '',
+      labelFirst ? s.keyFactsLabelFirst : '',
     ].join(' ')}
   >
     {items.map((item) => (
       <div key={item.label} data-tone={item.tone ?? 'accent'}>
         <dt>
-          {item.icon && <Icon name={item.icon} size={18} />}
+          {item.icon && <Icon name={item.icon} size={labelFirst ? 26 : 18} />}
           {item.label}
         </dt>
         <dd>{item.value}</dd>
