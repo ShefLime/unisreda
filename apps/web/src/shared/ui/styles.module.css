@@ -366,6 +366,7 @@
 }
 .option {
   min-block-size: var(--ui-control-size);
+  font-size: var(--ui-type-body);
   display: flex;
   align-items: center;
 }

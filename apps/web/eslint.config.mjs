@@ -84,6 +84,7 @@ export default tseslint.config(
               'scene',
               'icon',
               'leadingIcon',
+              'headingIcon',
               'trailingIcon',
               'href',
               'value',
