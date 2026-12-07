@@ -630,6 +630,7 @@
 }
 .resourceFooterStacked .resourceFooterContent {
   inline-size: 100%;
+  flex: 0 1 auto;
 }
 .toolbar {
   display: flex;
@@ -2206,9 +2207,10 @@
 }
 
 .resourceBackground .resource {
+  --ui-artwork-space: max(8rem, calc(100cqi / 3 + var(--ui-space-4)));
   position: relative;
   isolation: isolate;
-  padding-block-start: max(8rem, calc(100cqi / 3 + var(--ui-space-4)));
+  padding-block-start: var(--ui-artwork-space);
 }
 .resourceBackdrop {
   position: absolute;
@@ -2232,15 +2234,17 @@
   block-size: auto;
   aspect-ratio: 3 / 1;
 }
+.resourceBackdrop svg text {
+  visibility: hidden;
+}
 .resourceBackdrop::after {
   content: '';
   position: absolute;
   inset: 0;
   background: linear-gradient(
     to bottom,
-    transparent 20%,
-    color-mix(in srgb, var(--ui-color-surface) 88%, transparent) 64%,
-    var(--ui-color-surface)
+    transparent calc(var(--ui-artwork-space) - var(--ui-space-4)),
+    var(--ui-color-surface) calc(var(--ui-artwork-space) + var(--ui-space-4))
   );
 }
 .resourceBackdrop .coverLabel {
