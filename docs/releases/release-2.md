@@ -1,7 +1,8 @@
 # release 2 (no backend release) - visual learning workspace
 
 The second frontend variant retains the Sky palette, Mantine theme, existing learning
-flows, and both color schemes. It is prepared for interface review on `ivatra/release_2`.
+flows, and both color schemes. It is distributed on `ivatra/release_2`; `main` and
+`ivatra/release_1` retain release 1.
 
 ## Course cards and covers
 
@@ -42,9 +43,9 @@ a separate action. Inspect the student course sections `course/math/lessons`,
 
 ## Home pages and practice formats
 
-- The student's priority assignment and last opened activity use faded subject artwork with
-  readable title overlays. A custom lesson image takes precedence for the resumed lesson.
-  The teacher's review summary retains its supporting study illustration. Existing actions,
+- The student's priority assignment and last opened activity use subject artwork with a local
+  contrast gradient. A custom lesson image takes precedence for the resumed lesson.
+  The teacher's review summary has no supporting illustration. Existing actions,
   counts, and the weekly summary remain.
 - Home recommendations and upcoming lessons use the same subject artwork, including the
   derivative formula and graph. Subject illustrations scale to the full card width at their natural
@@ -137,7 +138,7 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
   cramped. Grid minimum widths share one token. The priority card has a neutral surface.
   Toolbar filters and creation buttons use 48 px controls with 16 px labels and input text.
   Progress course headings and their practice icons are larger than the table equivalents while
-  retaining the same action axis. The teacher attention illustration has a bounded, centered size.
+  retaining the same action axis. The teacher attention summary focuses on counts and actions.
 - Course progress and its next deadline are grouped at the bottom. Deadlines distinguish
   today, tomorrow, two days away, and overdue with semantic colors and hover/focus explanations.
   There is no permanently displayed overdue line. Submitted
@@ -151,9 +152,9 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
   highlighted; student names open their review with a student breadcrumb. Group names open
   the same profile from both desktop rows and compact cards. Profile result tables share fixed
   column proportions across disciplines. Results and activity use consistent semantic indicators.
-  Language flags are used in cards, profiles, course overviews, selectors, translations, and the
-  language content; full language names remain available. The interface-language control uses
-  quiet RU/EN text. Flag controls use a pointer.
+  Language flags are used in cards, profiles, course overviews, and room translation controls;
+  full language names remain available. Material editor language selectors use text labels.
+  The interface-language control uses quiet RU/EN text. Flag controls use a pointer.
   Teacher names and role blocks open teacher details with their actual languages and courses.
 - Course program links signal navigation through accent typography without a trailing arrow.
   Material excerpts are centered and omit a repeated file icon; material type and publication
@@ -161,7 +162,7 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
 - Analytics scores distinguish low, developing, and strong results. Coverage is colored and
   explicitly described as the number of students with results, separate from answer quality.
   Metrics align at the bottom of paired cards. Preparing practice uses a plus icon with a
-  duration-aware tooltip, with duration at the lower-right corner. Repeated open, resume,
+  duration-aware tooltip, with duration on the left and actions on the right. Repeated open, resume,
   practice, and review actions use labelled icon controls; the teacher home review action,
   toolbar creation, and consequential form submissions retain visible labels.
 - Room cards use the same upper-right message counter for both roles, with a hover/focus

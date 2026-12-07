@@ -18,11 +18,11 @@ The application is available at http://localhost:5197.
 Docker Compose runs a prebuilt image without Node.js on the receiving machine:
 
 ```powershell
-docker load --input unisreda-release-2.tar
-docker compose up -d --no-build
+docker load --input unisreda-release-2.tar.gz
+docker compose -p unisreda-release2 up -d --no-build
 ```
 
-Open http://localhost:8080. The image serves the production frontend as a non-root user.
+Open http://localhost:8082. The image serves the production frontend as a non-root user.
 The container is read-only, with temporary runtime files in memory. `/healthz` reports
 container readiness. This deployment contains the mocked frontend, not a backend.
 
@@ -43,7 +43,7 @@ image build fail rather than installing or building anything inside Docker.
 The runtime base image is pinned by digest. `UNISREDA_PORT` changes the host port;
 `UNISREDA_BIND_ADDRESS` changes the bind address (default `127.0.0.1`). For access
 from another machine, set the bind address to `0.0.0.0` and configure the host's
-network access. Stop this deployment with `docker compose down`.
+network access. Stop this deployment with `docker compose -p unisreda-release2 down`.
 
 ## Portal demo
 
@@ -123,6 +123,9 @@ Direct dependency versions are exact, and pnpm-lock.yaml records the complete de
 [Release 2 changes and review routes](docs/releases/release-2.md).
 
 Release workflow in `ShefLime/unisreda`: `ivatra/release_N` → pull request into `main`.
+Release 2 is distributed separately from `ivatra/release_2`. It is not merged into `main`;
+`main` and `ivatra/release_1` retain release 1. Its image is `unisreda:release-2`, with
+Compose project `unisreda-release2` and default host port 8082 for side-by-side deployment.
 Release numbering in this repository starts at release 1. A separate visual direction belongs
 to a subsequent release branch and must not be mixed into the current release.
 PR title: release N (backend release M) - <summary>.

@@ -4,7 +4,7 @@ services:
     build:
       context: .
     ports:
-      - '${UNISREDA_BIND_ADDRESS:-127.0.0.1}:${UNISREDA_PORT:-8080}:8080'
+      - '${UNISREDA_BIND_ADDRESS:-127.0.0.1}:${UNISREDA_PORT:-8082}:8080'
     read_only: true
     tmpfs:
       - /tmp
