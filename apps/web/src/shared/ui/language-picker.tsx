@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Menu } from '@mantine/core';
 import { Button } from './button';
 import { Icon } from './icon';
@@ -14,7 +15,7 @@ export const LanguagePicker = ({
 }: {
   label: string;
   value: string;
-  options: { value: string; label: string }[];
+  options: { value: string; label: string; leading?: ReactNode }[];
   onChange: (value: string) => void;
   iconOnly?: boolean;
   icon?: TIconName;
@@ -36,7 +37,10 @@ export const LanguagePicker = ({
         {iconOnly ? (
           <Icon name={icon} />
         ) : (
-          (triggerLabel ?? options.find((item) => item.value === value)?.label ?? value)
+          <span className={s.selectOptionContent}>
+            {options.find((item) => item.value === value)?.leading}
+            {triggerLabel ?? options.find((item) => item.value === value)?.label ?? value}
+          </span>
         )}
       </Button>
     </Menu.Target>
@@ -45,6 +49,7 @@ export const LanguagePicker = ({
         <Menu.Item
           key={item.value}
           className={s.languageOption}
+          leftSection={item.leading}
           onClick={() => onChange(item.value)}
           rightSection={item.value === value ? <Icon name="check" size={16} /> : undefined}
         >

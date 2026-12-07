@@ -54,7 +54,14 @@ export const Select = ({
     error={error}
     label={label}
     value={value}
-    data={[...options]}
+    data={options.map(({ value, label }) => ({ value, label }))}
+    leftSection={options.find((option) => option.value === value)?.leading}
+    renderOption={({ option }) => (
+      <span className={s.selectOptionContent}>
+        {options.find((item) => item.value === option.value)?.leading}
+        {option.label}
+      </span>
+    )}
     allowDeselect={false}
     onChange={(next) => {
       if (next !== null) onChange(next);

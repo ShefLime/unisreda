@@ -14,11 +14,13 @@ export const KeyFacts = ({
   compact = false,
   prominent = false,
   labelFirst = false,
+  plain = false,
 }: {
   items: readonly IKeyFact[];
   compact?: boolean;
   prominent?: boolean;
   labelFirst?: boolean;
+  plain?: boolean;
 }) => (
   <dl
     className={[
@@ -26,6 +28,7 @@ export const KeyFacts = ({
       compact ? s.keyFactsCompact : '',
       prominent ? s.keyFactsProminent : '',
       labelFirst ? s.keyFactsLabelFirst : '',
+      plain ? s.keyFactsPlain : '',
     ].join(' ')}
   >
     {items.map((item) => (

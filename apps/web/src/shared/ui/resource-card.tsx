@@ -43,7 +43,7 @@ export const ResourceCard = ({
   titleLines?: 1 | 2;
   titleSize?: 'sm' | 'md';
   descriptionSize?: 'sm' | 'md';
-  visualPlacement?: 'top' | 'aside';
+  visualPlacement?: 'top' | 'aside' | 'background';
   overlayTitle?: boolean;
   centerBody?: boolean;
   footerActionsFirst?: boolean;
@@ -62,13 +62,18 @@ export const ResourceCard = ({
         emphasis ? s.resourceEmphasis : '',
         visual ? s.resourceWithVisual : '',
         visual && visualPlacement === 'aside' ? s.resourceAside : '',
+        visual && visualPlacement === 'background' ? s.resourceBackground : '',
         footerPlacement === 'flow' ? s.resourceFlow : '',
         centerBody ? s.resourceCenterBody : '',
       ].join(' ')}
     >
       <div className={s.resource}>
         {visual &&
-          (overlay ? (
+          (visualPlacement === 'background' ? (
+            <div className={s.resourceBackdrop} aria-hidden="true">
+              {visual}
+            </div>
+          ) : overlay ? (
             <ResourceCover title={title} context={kind} meta={meta} titleSize={titleSize}>
               {visual}
             </ResourceCover>
@@ -100,7 +105,7 @@ export const ResourceCard = ({
                 )}
               </Heading>
             </div>
-            {(!visual || visualPlacement === 'aside') && meta && (
+            {(!visual || visualPlacement !== 'top') && meta && (
               <div className={s.resourceMeta}>{meta}</div>
             )}
           </div>

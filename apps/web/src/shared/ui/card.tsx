@@ -23,6 +23,7 @@ export const Card = ({
     )
       return;
     if (!(event.target instanceof Element)) return;
+    if (!event.currentTarget.contains(event.target)) return;
     const control = event.target.closest('a, button, input, textarea, select, label, [tabindex]');
     if (control && event.currentTarget.contains(control)) return;
     const selection = globalThis.getSelection();

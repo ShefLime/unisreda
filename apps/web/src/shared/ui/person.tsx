@@ -1,4 +1,5 @@
 import { Text } from './primitives';
+import { TextAction } from './text-action';
 import s from './styles.module.css';
 import { Tooltip } from './tooltip';
 export const Avatar = ({
@@ -32,6 +33,7 @@ export const PersonIdentity = ({
   presence,
   presenceLabel,
   prominent = false,
+  onOpen,
 }: {
   name: string;
   detail?: string;
@@ -39,27 +41,31 @@ export const PersonIdentity = ({
   presence?: 'online' | 'offline' | 'unknown';
   presenceLabel?: string;
   prominent?: boolean;
-}) => (
-  <div className={[s.personIdentity, surface ? s.personSurface : ''].join(' ')}>
-    <Avatar name={name} presence={presence} />
-    <div>
-      <Text strong size={prominent ? 'lg' : 'md'}>
-        {name}
-      </Text>
-      {detail && (
-        <Text size={prominent ? 'md' : 'sm'} tone="muted">
-          {detail}
+  onOpen?: () => void;
+}) => {
+  const content = (
+    <span className={[s.personIdentity, surface ? s.personSurface : ''].join(' ')}>
+      <Avatar name={name} presence={presence} />
+      <span className={s.personIdentityCopy}>
+        <Text as="span" strong size={prominent ? 'lg' : 'md'}>
+          {name}
         </Text>
-      )}
-      {presence && presenceLabel && (
-        <span className={s.presence} data-status={presence}>
-          <span aria-hidden="true" className={s.presenceDot} />
-          {presenceLabel}
-        </span>
-      )}
-    </div>
-  </div>
-);
+        {detail && (
+          <Text as="span" size={prominent ? 'md' : 'sm'}>
+            {detail}
+          </Text>
+        )}
+        {presence && presenceLabel && (
+          <span className={s.presence} data-status={presence}>
+            <span aria-hidden="true" className={s.presenceDot} />
+            {presenceLabel}
+          </span>
+        )}
+      </span>
+    </span>
+  );
+  return onOpen ? <TextAction onClick={onOpen}>{content}</TextAction> : content;
+};
 export const AvatarGroup = ({
   people,
 }: {

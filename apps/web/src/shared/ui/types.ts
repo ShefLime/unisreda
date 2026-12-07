@@ -96,7 +96,7 @@ export interface ISelectProps {
   error?: string | undefined;
   label: string;
   value: string;
-  options: readonly { value: string; label: string }[];
+  options: readonly { value: string; label: string; leading?: ReactNode }[];
   onChange: (value: string) => void;
   disabled?: boolean;
 }

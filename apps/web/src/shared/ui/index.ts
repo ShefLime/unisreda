@@ -75,4 +75,6 @@ export { Milestone } from './milestone';
 export { LearningContent } from './learning-content';
 export type { IKeyFact } from './key-facts';
 
-export { LanguageFlag } from './language-flag';
+export { FlagArtwork, LanguageFlag } from './language-flag';
+
+export { Tooltip } from './tooltip';

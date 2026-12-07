@@ -706,5 +706,8 @@
   "messageDateUnknown": "Date not recorded",
   "roomRecentlyActive": "Recently active",
   "roomActiveWeek": "Active this week",
-  "roomQuiet": "No recent messages"
+  "roomQuiet": "No recent messages",
+  "languageChinese": "Chinese",
+  "translationEditorHint": "Translations are saved with the material. Changing the original clears their approval.",
+  "translationKeepDraft": "Keep as draft"
 }

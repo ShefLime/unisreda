@@ -60,8 +60,10 @@ export const Table = ({
   rows,
   label,
   actionLabel,
+  columnWidths,
 }: {
   actionLabel?: string;
+  columnWidths?: readonly string[];
   headers: string[];
   rows: ReactNode[][];
   label: string;
@@ -69,9 +71,20 @@ export const Table = ({
   return (
     <ScrollRegion label={label}>
       <table
-        className={[s.table, headers.length >= 5 ? s.tableWide : ''].join(' ')}
+        className={[
+          s.table,
+          headers.length >= 5 ? s.tableWide : '',
+          columnWidths ? s.tableFixed : '',
+        ].join(' ')}
         aria-label={label}
       >
+        {columnWidths && (
+          <colgroup>
+            {columnWidths.map((width, index) => (
+              <col key={index} style={{ width }} />
+            ))}
+          </colgroup>
+        )}
         <thead>
           <tr>
             {headers.map((header) => (

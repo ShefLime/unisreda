@@ -1,17 +1,14 @@
-import { Button } from '@/shared/ui';
+import { LanguageFlag } from '@/shared/ui';
 import { useLocale } from './i18n';
 export const LanguageToggle = () => {
   const { t, locale, setLocale } = useLocale();
   return (
-    <Button
-      tone="quiet"
-      square
-      ariaLabel={t('switchLanguage')}
+    <LanguageFlag
+      code={locale.toUpperCase()}
+      label={`${t('switchLanguage')}: ${t(locale === 'ru' ? 'languageRussian' : 'languageEnglish')}`}
       onClick={() => {
         void setLocale(locale === 'ru' ? 'en' : 'ru');
       }}
-    >
-      {t('languageName')}
-    </Button>
+    />
   );
 };

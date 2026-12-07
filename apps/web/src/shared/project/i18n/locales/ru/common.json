@@ -706,5 +706,8 @@
   "messageDateUnknown": "Дата не сохранена",
   "roomRecentlyActive": "Общались недавно",
   "roomActiveWeek": "Общались на этой неделе",
-  "roomQuiet": "Давно без сообщений"
+  "roomQuiet": "Давно без сообщений",
+  "languageChinese": "Китайский",
+  "translationEditorHint": "Переводы сохранятся вместе с материалом. Изменение оригинала снимает их утверждение.",
+  "translationKeepDraft": "Оставить черновиком"
 }
