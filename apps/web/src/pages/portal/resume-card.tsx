@@ -3,7 +3,7 @@ import { LessonArtwork } from '@/entities/lesson';
 import { readText } from '@/shared/lib/data';
 import { formatDate } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
-import { Badge, IconButton, Grid, ResourceCard, Stack, Text } from '@/shared/ui';
+import { Badge, IconButton, ResourceCard, Stack, Text } from '@/shared/ui';
 import type { IPortalContext } from './types';
 import { ActivityArtwork } from './activity-artwork';
 export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
@@ -55,12 +55,11 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
     );
   if (!assignment && !target) return null;
   return (
-    <Grid columns={assignment && showLast ? 2 : 1}>
+    <>
       {assignment && (
         <ResourceCard
           visualPlacement="background"
           onOpen={() => ctx.go('assignment', assignment.id, assignment.courseId)}
-          emphasis
           visual={<LessonArtwork title={assignmentTitle(assignment, locale)} />}
           title={assignmentTitle(assignment, locale)}
           kind={<Text size="sm">{course(assignment.courseId)}</Text>}
@@ -152,6 +151,6 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
           }
         />
       )}
-    </Grid>
+    </>
   );
 };

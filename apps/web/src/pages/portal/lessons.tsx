@@ -51,7 +51,7 @@ export const LessonCatalog = ({ ctx }: { ctx: IPortalContext }) => {
       }
     >
       <Stack>
-        <Grid columns={2}>
+        <Grid columns={3}>
           {rows.map((row) => (
             <LessonTile
               key={row.id}

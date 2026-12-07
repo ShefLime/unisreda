@@ -52,7 +52,7 @@ export const TeacherHome = ({ ctx }: { ctx: IPortalContext }) => {
       >
         <KeyFacts prominent items={facts} />
       </ResourceCard>
-      <Grid columns={2}>
+      <Grid columns={3}>
         {ctx.data.course.rows.map((row) => (
           <CourseSummaryCard key={row.id} ctx={ctx} course={row} />
         ))}

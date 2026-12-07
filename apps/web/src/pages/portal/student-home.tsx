@@ -25,8 +25,8 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
   );
   return (
     <Stack>
-      <ResumeCard ctx={ctx} />
       <Grid columns={2}>
+        <ResumeCard ctx={ctx} />
         {lesson && (
           <ResourceCard
             onOpen={() => ctx.go('lesson', lesson.id, lesson.courseId)}
