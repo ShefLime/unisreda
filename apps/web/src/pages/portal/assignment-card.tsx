@@ -4,7 +4,7 @@ import { PolicySummary } from '@/entities/assistant';
 import { readText } from '@/shared/lib/data';
 import { sentencePreview } from '@/shared/lib/text';
 import { useLocale } from '@/shared/project';
-import { Badge, Button, Row, Stack, Text, KeyFacts } from '@/shared/ui';
+import { Badge, IconButton, Row, Stack, Text, KeyFacts } from '@/shared/ui';
 import type { IPortalContext } from './types';
 import type { assignmentQueue } from './assignment-queue';
 export const AssignmentCard = ({
@@ -62,9 +62,7 @@ export const AssignmentCard = ({
       }
       openAction={
         ctx.role === 'student' && state === 'revision' ? (
-          <Button tone="secondary" size="sm" onClick={onOpen}>
-            {t('reviseWork')}
-          </Button>
+          <IconButton icon="edit" label={t('reviseWork')} onClick={onOpen} />
         ) : undefined
       }
       footer={<KeyFacts compact items={facts} />}

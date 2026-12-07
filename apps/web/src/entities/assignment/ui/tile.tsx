@@ -28,7 +28,6 @@ export const AssignmentTile = ({
   return (
     <ResourceCard
       centerBody
-      footerActionsFirst
       onOpen={actions ? undefined : onOpen}
       title={assignmentTitle(item, locale)}
       meta={meta}
