@@ -61,3 +61,14 @@
   gap: var(--unis-space-sm);
   align-items: center;
 }
+
+.messageBubble {
+  position: relative;
+  padding: var(--unis-space-md);
+  border-radius: var(--unis-radius);
+  background: var(--unis-color-background);
+}
+.topicPreview p {
+  font-weight: 600;
+  color: color-mix(in srgb, var(--unis-color-text) 85%, var(--unis-color-muted));
+}

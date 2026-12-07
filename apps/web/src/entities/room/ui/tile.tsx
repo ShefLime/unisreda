@@ -5,7 +5,7 @@ import type { ReactNode } from 'react';
 import { readText } from '@/shared/lib/data';
 import { sentencePreview } from '@/shared/lib/text';
 import { LanguageMarker, useLocale } from '@/shared/project';
-import { Badge, IconButton, ResourceCard, Row, Stack, Text } from '@/shared/ui';
+import { Badge, IconButton, ResourceCard, Row, Text } from '@/shared/ui';
 import type { IRoom } from '../data/types';
 export const RoomTile = ({
   item,
@@ -56,7 +56,7 @@ export const RoomTile = ({
       }
       footer={
         <div className={s.topicPreview}>
-          <Text>{readText(item.topic, locale)}</Text>
+          <Text strong>{readText(item.topic, locale)}</Text>
         </div>
       }
       actions={
@@ -71,10 +71,7 @@ export const RoomTile = ({
       }
     >
       {children}
-      <Stack compact>
-        <Text size="sm" tone="muted">
-          {t('latestMessage')}
-        </Text>
+      <div className={s.messageBubble} aria-label={t('latestMessage')}>
         <div className={s.messagePreview}>
           <Text size="sm">
             {item.messages.length
@@ -82,7 +79,7 @@ export const RoomTile = ({
               : t('emptyChat')}
           </Text>
         </div>
-      </Stack>
+      </div>
     </ResourceCard>
   );
 };
