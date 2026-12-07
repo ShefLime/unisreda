@@ -709,5 +709,6 @@
   "roomQuiet": "Давно без сообщений",
   "languageChinese": "Китайский",
   "translationEditorHint": "Переводы сохранятся вместе с материалом. Изменение оригинала снимает их утверждение.",
-  "translationKeepDraft": "Оставить черновиком"
+  "translationKeepDraft": "Оставить черновиком",
+  "latestChatMessage": "Последнее в чате"
 }

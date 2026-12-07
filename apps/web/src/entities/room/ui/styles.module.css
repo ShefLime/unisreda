@@ -72,3 +72,8 @@
   font-weight: 600;
   color: color-mix(in srgb, var(--unis-color-text) 85%, var(--unis-color-muted));
 }
+
+.messageBubble {
+  display: grid;
+  gap: var(--unis-space-xs);
+}

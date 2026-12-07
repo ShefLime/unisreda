@@ -709,5 +709,6 @@
   "roomQuiet": "No recent messages",
   "languageChinese": "Chinese",
   "translationEditorHint": "Translations are saved with the material. Changing the original clears their approval.",
-  "translationKeepDraft": "Keep as draft"
+  "translationKeepDraft": "Keep as draft",
+  "latestChatMessage": "Latest in chat"
 }

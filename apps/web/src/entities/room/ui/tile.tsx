@@ -5,7 +5,7 @@ import type { ReactNode } from 'react';
 import { readText } from '@/shared/lib/data';
 import { sentencePreview } from '@/shared/lib/text';
 import { LanguageMarker, useLocale } from '@/shared/project';
-import { Badge, IconButton, ResourceCard, Row, Text } from '@/shared/ui';
+import { Badge, Icon, IconButton, ResourceCard, Row, Text } from '@/shared/ui';
 import type { IRoom } from '../data/types';
 export const RoomTile = ({
   item,
@@ -72,6 +72,14 @@ export const RoomTile = ({
     >
       {children}
       <div className={s.messageBubble} aria-label={t('latestMessage')}>
+        {item.messages.length > 0 && (
+          <Row>
+            <Icon name="message" size={16} />
+            <Text size="sm" tone="muted">
+              {t('latestChatMessage')}
+            </Text>
+          </Row>
+        )}
         <div className={s.messagePreview}>
           <Text size="sm">
             {item.messages.length
