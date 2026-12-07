@@ -4,7 +4,7 @@ import { PolicySummary } from '@/entities/assistant';
 import { readText } from '@/shared/lib/data';
 import { sentencePreview } from '@/shared/lib/text';
 import { useLocale } from '@/shared/project';
-import { Badge, IconButton, Row, Stack, Text, KeyFacts } from '@/shared/ui';
+import { Badge, IconButton, Row, SourcePreview, Stack, Text, KeyFacts } from '@/shared/ui';
 import type { IPortalContext } from './types';
 import type { assignmentQueue } from './assignment-queue';
 export const AssignmentCard = ({
@@ -68,7 +68,10 @@ export const AssignmentCard = ({
       footer={<KeyFacts compact plain items={facts} />}
     >
       <Stack compact>
-        <Text>{sentencePreview(readText(row.instructions, locale), locale, 1)}</Text>
+        <SourcePreview
+          tone="accent"
+          text={sentencePreview(readText(row.instructions, locale), locale, 1)}
+        />
         {work?.feedback && state !== 'revision' && (
           <Text size="sm" strong>
             {t('feedbackAvailable')}
