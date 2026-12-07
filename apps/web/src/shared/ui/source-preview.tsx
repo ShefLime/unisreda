@@ -2,14 +2,14 @@ import { Text } from './primitives';
 import s from './styles.module.css';
 export const SourcePreview = ({
   text,
-  fileName,
-  image,
+  fileName = '',
+  image = '',
   tone = 'neutral',
 }: {
   text: string;
-  fileName: string;
-  image: string;
-  tone?: 'neutral' | 'positive' | 'warning';
+  fileName?: string;
+  image?: string;
+  tone?: 'neutral' | 'positive' | 'warning' | 'accent';
 }) => {
   const hasImage = /^data:image\/(png|jpeg|webp);base64,/u.test(image);
   return (

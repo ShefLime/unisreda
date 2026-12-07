@@ -28,6 +28,7 @@ export const ResourceCard = ({
   titleHref,
   titleAction,
   alignActionsToLastLine = false,
+  actionsPlacement = 'footer',
 }: {
   title: string;
   description?: string | undefined;
@@ -51,9 +52,20 @@ export const ResourceCard = ({
   titleHref?: string;
   titleAction?: () => void;
   alignActionsToLastLine?: boolean;
+  actionsPlacement?: 'footer' | 'title' | 'spread-footer';
 }) => {
   const overlay = Boolean(visual && visualPlacement === 'top' && overlayTitle);
-  const actionContent = actions && <div className={s.resourceActions}>{actions}</div>;
+  const titleActions = actionsPlacement === 'title' && !overlay;
+  const actionContent = actions && (
+    <div
+      className={[
+        s.resourceActions,
+        actionsPlacement === 'spread-footer' ? s.resourceActionsSpread : '',
+      ].join(' ')}
+    >
+      {actions}
+    </div>
+  );
   return (
     <Card
       onOpen={onOpen}
@@ -86,7 +98,11 @@ export const ResourceCard = ({
             </div>
           ))}
         {!overlay && (
-          <div className={s.resourceHeader}>
+          <div
+            className={[s.resourceHeader, titleActions ? s.resourceHeaderTitleActions : ''].join(
+              ' ',
+            )}
+          >
             <div
               className={[s.resourceTitle, titleLines === 2 ? s.resourceTitleTwoLines : ''].join(
                 ' ',
@@ -108,6 +124,7 @@ export const ResourceCard = ({
             {(!visual || visualPlacement !== 'top') && meta && (
               <div className={s.resourceMeta}>{meta}</div>
             )}
+            {titleActions && actionContent}
           </div>
         )}
         {(description || children) && (
@@ -120,7 +137,7 @@ export const ResourceCard = ({
             {children}
           </div>
         )}
-        {(footer || actions) && (
+        {(footer || (!titleActions && actions)) && (
           <div
             className={[
               s.resourceFooter,

@@ -1131,17 +1131,21 @@
   .resourceFlow .resourceFooterContent {
     flex-basis: 100%;
   }
-  .resourceHeader:has(.resourceTitle > :nth-child(2)) {
+  .resourceHeader:not(.resourceHeaderTitleActions):has(.resourceTitle > :nth-child(2)) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
   }
-  .resourceHeader:has(.resourceTitle > :nth-child(2)) .resourceTitle {
+  .resourceHeader:not(.resourceHeaderTitleActions):has(.resourceTitle > :nth-child(2))
+    .resourceTitle {
     display: contents;
   }
-  .resourceHeader:has(.resourceTitle > :nth-child(2)) .resourceTitle > h2 {
+  .resourceHeader:not(.resourceHeaderTitleActions):has(.resourceTitle > :nth-child(2))
+    .resourceTitle
+    > h2 {
     grid-column: 1 / -1;
   }
-  .resourceHeader:has(.resourceTitle > :nth-child(2)) .resourceMeta {
+  .resourceHeader:not(.resourceHeaderTitleActions):has(.resourceTitle > :nth-child(2))
+    .resourceMeta {
     grid-column: 2;
     grid-row: 1;
     max-inline-size: 12rem;
@@ -2262,9 +2266,8 @@
   inset-block-start: 0;
   inset-inline-end: 0;
   max-inline-size: min(100%, 20rem);
-  padding: var(--ui-space-2);
-  border-radius: var(--ui-radius);
-  background: var(--ui-color-surface);
+  padding: 0;
+  background: transparent;
 }
 .resourceBackground .resourceTitle {
   max-inline-size: 100%;
@@ -2325,4 +2328,53 @@
 .tableFixed td,
 .tableFixed th {
   overflow-wrap: anywhere;
+}
+
+.resourceBackground .resourceMeta .textAction {
+  color: var(--ui-color-text);
+}
+.resourceBackground:has(.coverImage) .resourceBackdrop::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(
+    to left,
+    var(--ui-color-surface) 0,
+    var(--ui-color-surface) min(12rem, 70%),
+    transparent min(22rem, 100%)
+  );
+}
+.resourceHeaderTitleActions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--ui-space-4);
+  align-items: center;
+}
+.resourceHeaderTitleActions .resourceTitle {
+  display: contents;
+}
+.resourceHeaderTitleActions .resourceTitle > :first-child {
+  grid-column: 1;
+  grid-row: 1;
+}
+.resourceHeaderTitleActions .resourceTitle > .heading {
+  grid-column: 1;
+  grid-row: 2;
+}
+.resourceHeaderTitleActions .resourceMeta {
+  grid-column: 2;
+  grid-row: 1;
+  max-inline-size: 100%;
+}
+.resourceHeaderTitleActions > .resourceActions {
+  grid-column: 2;
+  grid-row: 2;
+}
+.resourceActions.resourceActionsSpread {
+  inline-size: 100%;
+  justify-content: space-between;
+}
+.sourcePreview[data-tone='accent'] .sourceExcerpt {
+  background: color-mix(in srgb, var(--ui-color-accent-soft) 65%, var(--ui-color-background));
 }
