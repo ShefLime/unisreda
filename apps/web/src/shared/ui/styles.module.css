@@ -2208,7 +2208,7 @@
 .resourceBackground .resource {
   position: relative;
   isolation: isolate;
-  padding-block-start: clamp(8rem, 35cqi, 13rem);
+  padding-block-start: max(8rem, calc(100cqi / 3 + var(--ui-space-4)));
 }
 .resourceBackdrop {
   position: absolute;
@@ -2224,6 +2224,13 @@
   block-size: 100%;
   min-block-size: 0;
   aspect-ratio: auto;
+}
+.resourceBackdrop > .sceneIllustration {
+  align-items: start;
+}
+.resourceBackdrop svg:not(.flagArtwork) {
+  block-size: auto;
+  aspect-ratio: 3 / 1;
 }
 .resourceBackdrop::after {
   content: '';
@@ -2251,6 +2258,10 @@
 }
 .resourceBackground .resourceTitle {
   max-inline-size: 100%;
+}
+.resourceBackground .resourceMeta .row {
+  flex-direction: row;
+  flex-wrap: nowrap;
 }
 .resourceBackground .resourceBody {
   color: var(--ui-color-text);
