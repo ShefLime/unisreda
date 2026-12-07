@@ -11,6 +11,7 @@ import { formatDate } from '@/shared/lib/date';
 import {
   Badge,
   Button,
+  IconButton,
   Card,
   Checkbox,
   Dialog,
@@ -110,14 +111,14 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
                 }
                 onOpen={() => ctx.go('practice', practiceTopicKey(course.id, topic.id), course.id)}
                 actions={
-                  <Button
-                    tone="secondary"
+                  <IconButton
+                    icon="play"
+                    label={`${t('startTraining')}: ${readText(topic.title, locale)}`}
+                    tooltip={t('startTraining')}
                     onClick={() =>
                       ctx.go('practice', practiceTopicKey(course.id, topic.id), course.id)
                     }
-                  >
-                    {t('startTraining')}
-                  </Button>
+                  />
                 }
               />
             );

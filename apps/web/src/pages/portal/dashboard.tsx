@@ -2,7 +2,16 @@ import { CourseSummaryCard } from './course-status';
 import { learningInsights } from './learning-insights';
 
 import { useLocale } from '@/shared/project';
-import { Button, Grid, Row, Stack, KeyFacts, ResourceCard, SceneIllustration } from '@/shared/ui';
+import {
+  IconButton,
+  Button,
+  Grid,
+  Row,
+  Stack,
+  KeyFacts,
+  ResourceCard,
+  SceneIllustration,
+} from '@/shared/ui';
 import type { IKeyFact } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export { StudentHome } from './student-home';
@@ -31,9 +40,11 @@ export const TeacherHome = ({ ctx }: { ctx: IPortalContext }) => {
         visualPlacement="aside"
         footer={
           <Row>
-            <Button tone={queue ? 'primary' : 'secondary'} onClick={() => ctx.go('review', '', '')}>
-              {t('reviewWorks')}
-            </Button>
+            <IconButton
+              icon="practice"
+              label={t('reviewWorks')}
+              onClick={() => ctx.go('review', '', '')}
+            />
             {attention.length > 0 && (
               <Button
                 tone="warning"

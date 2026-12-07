@@ -6,7 +6,7 @@ import { readText } from '@/shared/lib/data';
 import { courseIcon, useLocale } from '@/shared/project';
 import {
   Badge,
-  Button,
+  IconButton,
   CollectionPanel,
   EmptyState,
   Grid,
@@ -136,12 +136,12 @@ export const ReviewQueue = ({ ctx }: { ctx: IPortalContext }) => {
                   </Text>
                 }
                 actions={
-                  <Button
-                    ariaLabel={`${t('reviewAction')}: ${student ? readText(student.name, locale) : row.studentId}`}
+                  <IconButton
+                    icon="practice"
+                    label={`${t('reviewAction')}: ${student ? readText(student.name, locale) : row.studentId}`}
+                    tooltip={t('reviewAction')}
                     onClick={openReview}
-                  >
-                    {t('reviewAction')}
-                  </Button>
+                  />
                 }
               >
                 <Text strong>

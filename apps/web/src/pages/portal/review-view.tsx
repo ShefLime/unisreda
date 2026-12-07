@@ -2,7 +2,7 @@ import { SubmissionReview } from '@/entities/submission';
 import { assignmentTitle } from '@/entities/assignment';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { Button, EmptyState, Row, Stack, Heading, Badge, Text } from '@/shared/ui';
+import { IconButton, EmptyState, Row, Stack, Heading, Badge, Text } from '@/shared/ui';
 import { reviewOrigin, reviewRows } from './review-context';
 import type { IPortalContext } from './types';
 export const ReviewView = ({ ctx }: { ctx: IPortalContext }) => {
@@ -53,18 +53,18 @@ export const ReviewView = ({ ctx }: { ctx: IPortalContext }) => {
         </Row>
         <Row>
           {previous && (
-            <Button tone="secondary" onClick={() => open(previous.id, previous.assignmentId)}>
-              {t('previousWork')}
-            </Button>
+            <IconButton
+              icon="chevron-left"
+              label={t('previousWork')}
+              onClick={() => open(previous.id, previous.assignmentId)}
+            />
           )}
           {next && (
-            <Button
-              tone="secondary"
-              trailingIcon="arrow"
+            <IconButton
+              icon="arrow"
+              label={t('nextWork')}
               onClick={() => open(next.id, next.assignmentId)}
-            >
-              {t('nextWork')}
-            </Button>
+            />
           )}
         </Row>
       </Row>

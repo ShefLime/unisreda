@@ -4,7 +4,7 @@ import { getLearningWeek } from '@/entities/learning';
 import { formatDate, useNow } from '@/shared/lib/date';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { Button, ContentSection, Grid, ResourceCard, Stack, Text } from '@/shared/ui';
+import { IconButton, ContentSection, Grid, ResourceCard, Stack, Text } from '@/shared/ui';
 import { ResumeCard } from './resume-card';
 import { CourseSummaryCard } from './course-status';
 import { learningSnapshot } from './learning-metrics';
@@ -45,14 +45,12 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
               </Text>
             }
             actions={
-              <Button
-                tone="secondary"
-                trailingIcon="arrow"
-                ariaLabel={`${t('openLesson')}: ${readText(lesson.title, locale)}`}
+              <IconButton
+                icon="arrow"
+                label={`${t('openLesson')}: ${readText(lesson.title, locale)}`}
+                tooltip={t('openLesson')}
                 onClick={() => ctx.go('lesson', lesson.id, lesson.courseId)}
-              >
-                {t('open')}
-              </Button>
+              />
             }
           />
         )}
@@ -72,12 +70,12 @@ export const StudentHome = ({ ctx }: { ctx: IPortalContext }) => {
               </Text>
             }
             actions={
-              <Button
-                tone="secondary"
+              <IconButton
+                icon="play"
+                label={`${t('startTraining')}: ${readText(practice.title, locale)}`}
+                tooltip={t('startTraining')}
                 onClick={() => ctx.go('practice-run', practice.id, practice.courseId)}
-              >
-                {t('startTraining')}
-              </Button>
+              />
             }
           />
         )}

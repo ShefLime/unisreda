@@ -2,7 +2,7 @@ import { getWeakTopics } from '@/entities/learning';
 import { learningSnapshot } from './learning-metrics';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
-import { Button, ContentSection, Grid, ResourceCard, ResourceContext, Text } from '@/shared/ui';
+import { IconButton, ContentSection, Grid, ResourceCard, ResourceContext, Text } from '@/shared/ui';
 import type { IPortalContext } from './types';
 const sessionFormats = [
   { key: 'quickReview', kind: 'cards' },
@@ -53,13 +53,12 @@ export const TutorSessions = ({ ctx }: { ctx: IPortalContext }) => {
                 </Text>
               }
               actions={
-                <Button
-                  tone="secondary"
-                  trailingIcon="arrow"
+                <IconButton
+                  icon="play"
+                  label={`${t('startTraining')}: ${readText(practice.title, locale)}`}
+                  tooltip={t('startTraining')}
                   onClick={() => ctx.go('practice-run', practice.id, practice.courseId)}
-                >
-                  {t('startTraining')}
-                </Button>
+                />
               }
             />
           ) : null;

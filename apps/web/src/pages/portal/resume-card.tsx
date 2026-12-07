@@ -3,7 +3,7 @@ import { LessonArtwork } from '@/entities/lesson';
 import { readText } from '@/shared/lib/data';
 import { formatDate } from '@/shared/lib/date';
 import { useLocale } from '@/shared/project';
-import { Badge, Button, Grid, ResourceCard, Stack, Text } from '@/shared/ui';
+import { Badge, IconButton, Grid, ResourceCard, Stack, Text } from '@/shared/ui';
 import type { IPortalContext } from './types';
 import { ActivityArtwork } from './activity-artwork';
 export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
@@ -59,6 +59,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
       {assignment && (
         <ResourceCard
           stackFooter
+          visualPlacement="background"
           onOpen={() => ctx.go('assignment', assignment.id, assignment.courseId)}
           emphasis
           visual={<LessonArtwork title={assignmentTitle(assignment, locale)} />}
@@ -78,20 +79,18 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
             </Stack>
           }
           actions={
-            <Button
-              tone="secondary"
-              size="sm"
-              trailingIcon="arrow"
+            <IconButton
+              icon={work?.status === 'revision' ? 'edit' : 'arrow'}
+              label={t(work?.status === 'revision' ? 'reviseWork' : 'openAssignment')}
               onClick={() => ctx.go('assignment', assignment.id, assignment.courseId)}
-            >
-              {t(work?.status === 'revision' ? 'reviseWork' : 'openAssignment')}
-            </Button>
+            />
           }
         />
       )}
       {showLast && target && last && (
         <ResourceCard
           stackFooter
+          visualPlacement="background"
           onOpen={() =>
             ctx.go(
               last.kind === 'practice' ? 'practice-run' : last.kind,
@@ -141,9 +140,9 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
             </Stack>
           }
           actions={
-            <Button
-              tone={assignment ? 'secondary' : 'primary'}
-              trailingIcon="arrow"
+            <IconButton
+              icon="play"
+              label={t('continue')}
               onClick={() =>
                 ctx.go(
                   last.kind === 'practice' ? 'practice-run' : last.kind,
@@ -151,9 +150,7 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
                   last.courseId,
                 )
               }
-            >
-              {t('continue')}
-            </Button>
+            />
           }
         />
       )}
