@@ -2243,9 +2243,15 @@
     var(--ui-color-surface)
   );
 }
-.resourceBackdrop .coverLabel,
-.resourceBackdrop .coverMark {
+.resourceBackdrop .coverLabel {
   display: none;
+}
+.resourceBackdrop .coverMark {
+  display: block;
+  position: absolute;
+  inset-block-start: var(--ui-space-6);
+  inset-inline-start: var(--ui-space-4);
+  font-size: clamp(2.25rem, 12cqi, 4rem);
 }
 .resourceBackground .resourceMeta {
   position: absolute;
