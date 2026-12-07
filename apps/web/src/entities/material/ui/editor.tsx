@@ -35,7 +35,7 @@ export const MaterialEditor = ({
   onCancel: () => void;
 }) => {
   const { t, label, locale } = useLocale();
-  const languageOptions = useLanguageOptions();
+  const languageOptions = useLanguageOptions(false);
   const [title, setTitle] = useState(initial ? readText(initial.title, locale) : '');
   const [body, setBody] = useState(
     initial ? readText(initial.body, initial.language === 'EN' ? 'en' : 'ru') : '',

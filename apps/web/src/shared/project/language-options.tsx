@@ -15,12 +15,12 @@ export const useLanguageName = () => {
               ? t('all')
               : code;
 };
-export const useLanguageOptions = () => {
+export const useLanguageOptions = (withFlags = true) => {
   const name = useLanguageName();
   return (codes: readonly string[]) =>
     codes.map((code) => ({
       value: code,
       label: name(code),
-      leading: code === 'all' ? undefined : <FlagArtwork code={code} />,
+      leading: withFlags && code !== 'all' ? <FlagArtwork code={code} /> : undefined,
     }));
 };

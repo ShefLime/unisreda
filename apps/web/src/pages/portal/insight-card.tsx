@@ -99,6 +99,9 @@ export const InsightCard = ({
         }
         actions={
           <>
+            <Text size="sm" tone="muted">
+              15 {t('minutes')}
+            </Text>
             <Row>
               <IconButton
                 icon="plus"
@@ -108,9 +111,6 @@ export const InsightCard = ({
               />
               <IconButton icon="chevron" label={t('details')} onClick={() => setOpened(true)} />
             </Row>
-            <Text size="sm" tone="muted">
-              15 {t('minutes')}
-            </Text>
           </>
         }
       >

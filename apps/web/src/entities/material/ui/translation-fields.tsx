@@ -14,7 +14,7 @@ export const MaterialTranslationFields = ({
   onChange: (value: IMaterialTranslation[]) => void;
 }) => {
   const { t, label } = useLocale();
-  const languageOptions = useLanguageOptions();
+  const languageOptions = useLanguageOptions(false);
   const [selected, setSelected] = useState(originalLanguage === 'EN' ? 'RU' : 'EN');
   const languages = materialTranslationLanguages.filter(
     (language) => language !== originalLanguage,

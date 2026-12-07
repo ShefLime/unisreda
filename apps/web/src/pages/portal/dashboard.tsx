@@ -2,7 +2,7 @@ import { CourseSummaryCard } from './course-status';
 import { learningInsights } from './learning-insights';
 
 import { useLocale } from '@/shared/project';
-import { Button, Grid, Row, Stack, KeyFacts, ResourceCard, SceneIllustration } from '@/shared/ui';
+import { Button, Grid, Row, Stack, KeyFacts, ResourceCard } from '@/shared/ui';
 import type { IKeyFact } from '@/shared/ui';
 import type { IPortalContext } from './types';
 export { StudentHome } from './student-home';
@@ -27,8 +27,6 @@ export const TeacherHome = ({ ctx }: { ctx: IPortalContext }) => {
       <ResourceCard
         title={t('attention')}
         titleSize="md"
-        visual={<SceneIllustration scene="study" />}
-        visualPlacement="aside"
         footer={
           <Row>
             <Button
