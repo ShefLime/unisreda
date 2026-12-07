@@ -1,215 +1,169 @@
-# release 2 (no backend release) - visual learning workspace
+# Релиз 2: изменения относительно релиза 1
 
-The second frontend variant retains the Sky palette, Mantine theme, existing learning
-flows, and both color schemes. It is distributed on `ivatra/release_2`; `main` and
-`ivatra/release_1` retain release 1.
+Дата выпуска: **7 декабря 2026 года**. Привязки к релизу бэкенда нет.
 
-## Course cards and covers
+- **Релиз 1:** `main` и `ivatra/release_1`.
+- **Релиз 2:** отдельная ветка `ivatra/release_2`, без слияния в `main`.
+- **Сравниваемые версии:** релиз 1 — `20b0803`, интерфейс релиза 2 — `93d8cf7`.
+- [Сравнить код выпущенных версий](https://github.com/ShefLime/unisreda/compare/20b08034a09968b7fbce1737d784297c744ad144...93d8cf749ba87040d70401b963ee92daedfb9d88).
 
-- Course titles and descriptions use larger existing typography sizes on both dashboards
-  and in the course catalogue.
-- The cover editor includes the existing abstract artwork and two ready-made subject
-  scenes per discipline. Selecting a preset updates the preview; Save persists the optional
-  `coverStyle` key. Cancel preserves the previous selection. A custom upload remains available.
-- Teachers can upload a JPG, PNG, or WebP cover up to 5 MB, adjust its position and zoom,
-  apply the crop, save it, or restore the default abstract artwork.
-- The crop preview and displayed image share an 8:3 ratio. Cancelling the editor preserves
-  the saved image. Unapplied crops block saving, including after a failed replacement upload.
-- Uploaded images are resized and compressed in the browser. The current mock collection
-  stores the resulting data URL in the optional `coverImage` field.
+Релиз 2 развивает интерфейс и удобство работы. Курсы, занятия, задания, ручная проверка,
+шесть форматов практики, прогресс и комнаты уже были в релизе 1. Ниже перечислены
+изменения этих сценариев, а не заново добавленные разделы портала.
 
-Review: `teacher/courses/all/` → edit-cover icon → upload → adjust → Apply crop → Save.
-Open `student/courses/all/` in the same browser origin to inspect the result.
+## Основные отличия
 
-## Lesson artwork
+| Область                  | В релизе 1                                             | В релизе 2                                                                                                        |
+| ------------------------ | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
+| Обложки курсов и занятий | Встроенные изображения без редактора обложки           | Готовые варианты, загрузка своей картинки, кадрирование и восстановление обложки                                  |
+| Карточки                 | Прежние размеры, расположение текста и действий        | Больше визуальных ориентиров, выразительнее статусы, единые размеры и адаптивная сетка                            |
+| Материалы                | Название, метаданные и действия                        | Дополнительно выдержка текста, превью изображения и редактирование переводов внутри формы                         |
+| Комнаты                  | Прежняя компоновка обсуждения и вспомогательных блоков | Общая панель темы и переписки, превью последней реплики, ручной перевод сообщений и словарь                       |
+| Аналитика                | Учебные показатели и таблица активности комнат         | Приоритет тем, где нужна поддержка, цветные показатели, выровненные карточки, переходы в комнаты и дата сообщения |
+| Доставка                 | Образ релиза 1, основной стенд на порту 8080           | Отдельный образ `unisreda:release-2`, проект `unisreda-release2`, порт 8082                                       |
 
-- Lesson editors support the same upload, crop, preview, and reset workflow.
-- Default artwork now follows individual lesson topics instead of repeating one image
-  across every lesson in a discipline.
-- Mathematics includes separate examples for the chain rule, products, and function
-  analysis, with plots calculated from the displayed functions.
-- Law includes distinct treaty, legal-position, and case-note illustrations. Language
-  lessons have separate negotiation, compromise, and meeting-follow-up scenes.
-- A known topic is selected locally from the lesson title in Russian or English.
-  Unknown topics receive a neutral initial-based cover; no generated image or remote
-  model is claimed. A teacher-uploaded image takes precedence.
-- Lesson lists and detail pages distinguish the duration of the whole lesson from the
-  linked practice duration. Both values come from their own records; a 90-minute lesson
-  can contain a 10- or 12-minute quiz. The fixture durations have not been changed.
+Небесная палитра, светлая и тёмная темы, русский и английский языки интерфейса сохранены.
 
-Review: `teacher/lessons/all/` → Edit → cover controls → Save draft. Publication remains
-a separate action. Inspect the student course sections `course/math/lessons`,
-`course/law/lessons`, and `course/english/lessons`.
+## Курсы, занятия и обложки
 
-## Home pages and practice formats
+- Заголовки и описания курсов стали крупнее. Преподаватель и языки находятся справа
+  сверху; имя открывает сведения о преподавателе и его курсах. Белая плашка за ними убрана.
+- Для дисциплин доступны абстрактная обложка и два готовых предметных варианта.
+- В редакторе курса или занятия можно загрузить JPG, PNG или WebP до 5 МБ, изменить
+  масштаб и положение, применить кадрирование и сохранить результат. Соотношение сторон
+  кадра — 8:3. Отмена сохраняет прежнюю обложку; неприменённый кадр блокирует сохранение.
+- Загрузка своей картинки имеет приоритет над встроенной иллюстрацией. Изображение
+  уменьшается и сжимается в браузере.
+- Иллюстрации занятий различаются по теме: производные и графики, договоры и правовая
+  позиция, переговоры и компромисс. Для неизвестной темы используется нейтральная обложка.
+- Каталог занятий и курсы преподавателя помещают до трёх карточек в ряд на широком
+  экране; на средней ширине — две, на телефоне — одну.
+- Длительность занятия и связанного квиза показаны отдельно. Исходные значения не
+  менялись: например, занятие 90 минут может содержать квиз на 10 или 12 минут.
 
-- The student's priority assignment and last opened activity use subject artwork with a local
-  contrast gradient. A custom lesson image takes precedence for the resumed lesson.
-  The teacher's review summary has no supporting illustration. Existing actions,
-  counts, and the weekly summary remain.
-- Home recommendations and upcoming lessons use the same subject artwork, including the
-  derivative formula and graph. Subject illustrations scale to the full card width at their natural
-  aspect ratio, including full-row cards, without a height cap. Custom lesson covers keep
-  their image presentation.
-- Quiz, flashcard, case/task, mistake-review, oral, and exam practice have distinct compact
-  illustrations. The catalogue and practice introduction use the same format artwork.
-  Duration, attempts, AI policy, answer controls, and grading behavior are unchanged.
+## Главные страницы, тьютор и практика
 
-Review: `student/home/all/`, `teacher/home/all/`, and `student/course/law/practice`.
+- Приоритетное задание, последняя активность и рекомендации студента собраны в одну
+  адаптивную сетку. Если отдельной последней активности нет, задание и рекомендация
+  находятся рядом. Действия расположены рядом с датой, без пустой нижней строки.
+- У приоритетной карточки убрана голубая заливка под сроком. Иллюстрации сохраняют
+  чёткость; локальный градиент защищает читаемость текста.
+- На главной преподавателя сохранена текстовая кнопка «Проверить работы», увеличен
+  акцент на количестве работ. Декоративная картинка из блока внимания удалена.
+- В недельной сводке подписи показателей крупнее значений, иконки увеличены, числовые
+  результаты больше не выделены синим. У заголовка сводки на главной нет иконки,
+  а в тьюторе она есть — как у соседних разделов.
+- Даты учебных целей выделены календарными бейджами. В карточках слабых тем статус
+  находится сверху, заголовок и действие — ниже в одной строке.
+- Шесть существующих форматов практики получили разные иллюстрации в каталоге и на
+  вводном экране. Варианты ответа чередуют спокойный фон, сохраняя выделение выбора.
+  Правила попыток, длительности и оценивания не изменены.
 
-## Material cards
+## Задания, проверка и прогресс
 
-- Cards display readable excerpts from existing material text.
-- Attached PNG, JPEG, and WebP images have an actual thumbnail; file names remain visible.
-  Other attachments retain their normal detail and download workflow. PDF contents are
-  not extracted or represented as generated previews.
-- Excerpts use the full content width, with secondary actions below them.
+- Описание задания в списке выделено мягким фоном. Срок и максимум баллов в карточках
+  списка показаны без отдельных плашек; внутри задания белые блоки с рамкой сохранены.
+- Цвет даты показывает срочность, а пояснение «срок прошёл», «сегодня» или «скоро»
+  появляется при наведении и фокусе. Отдельной постоянной строки просрочки нет.
+  Сданные и принятые работы не выделяются как требующие действия.
+- Повторяющиеся действия заменены иконками с доступными названиями и подсказками:
+  открыть, продолжить, начать тренировку, проверить и исправить по замечаниям.
+  Верхние кнопки создания и действия сохранения или публикации оценки сохраняют текст.
+- Имя студента в очереди открывает его работу. Переходы к соседним работам оформлены
+  стрелками; текст возврата на доработку не обрезается.
+- В прогрессе увеличены заголовки дисциплин и верхние иконки тренировки. Действия
+  выровнены по одной оси с таблицей; кнопки сохраняют размер 44×44 пикселя.
+- В профиле студента столбцы теории, применения и задач имеют одинаковые пропорции
+  для всех дисциплин. Активность и результаты выделены согласованными цветами.
 
-Review: `teacher/knowledge/all/` and `student/course/law/materials`.
+## Материалы и переводы
 
-## Empty materials and review queues
+- Карточки материалов показывают выдержку текста без повторной иконки файла.
+  Для вложенных PNG, JPEG и WebP есть превью; имя файла остаётся видимым.
+  Содержимое PDF не извлекается и не выдаётся за готовое превью.
+- Тип материала и состояние публикации различаются цветом: например, «Методичка»
+  не использует тот же цвет, что «Опубликовано».
+- Переводы редактируются внутри формы материала. Там выбирается язык, вводится текст
+  и явно подтверждается перевод. Оригинал и переводы сохраняются одним действием.
+- Отмена формы не записывает изменения. Изменение исходного текста или его языка снимает
+  прежнее утверждение перевода. Публикация остаётся отдельным действием преподавателя.
+- Языки оригинала и переводов в редакторе подписаны полными названиями без флагов.
+- Пустая коллекция и поиск без результатов имеют разные объяснения и действия.
+  Неудачный поиск предлагает сбросить фильтр, а не объявляет коллекцию пустой.
 
-- A genuinely empty material collection displays a small library illustration and role-specific
-  guidance. Teachers can open the material editor; students can return to the course overview.
-  An unsuccessful search instead offers to clear the search, without claiming the collection is empty.
-- An empty pending-review queue uses a completed-checklist illustration. It reports all work
-  reviewed only when previously reviewed submissions exist in the selected courses. A collection with no
-  submissions has a distinct no-new-work message. Search and other status filters do not imply
-  that grading has been completed. The action opens existing submissions or assignments.
+## Комнаты и языковая помощь
 
-## Room discussion and translation
+- Тема и переписка объединены в общую панель с полем отправки. На широком экране
+  заметки, языковая помощь и аудиоинструменты расположены рядом; материалы и словарь — ниже.
+- У карточек обеих ролей одинаковое расположение счётчика сообщений справа сверху.
+  Подсказка объясняет иконку. Превью последней реплики подписано «Последнее в чате».
+- Тема обсуждения выделена полужирным шрифтом. «В сети» заменено на «онлайн».
+- Перевод отдельного сообщения открывается под оригиналом. Его можно сменить или скрыть,
+  не меняя остальные сообщения. Для всей текущей переписки есть отдельное явное действие.
+- Массовый перевод не запускается автоматически. Новые сообщения не переводятся сами;
+  сообщения на целевом языке не дублируются. Оригиналы остаются видимыми.
+- Для подготовленных реплик доступны локальные переводы RU/EN/FR. Для неизвестного текста
+  показано ограничение сервиса. Некоторые подчёркнутые слова открывают словарь с пояснением;
+  это локальный набор терминов, а не перевод или поиск произвольного текста через внешний API.
+- Отправка сообщений, сохранение заметок, режим наблюдателя и проверка ссылки встречи сохранены.
 
-- The topic and conversation share one panel, with a message stream and integrated composer.
-- Notes, language help, and audio tools sit beside the conversation on wide screens.
-  Participants use a compact list; materials and glossary are grouped below the chat.
-- Room cards show the actual mock message count alongside the existing presence indicator.
-- A message's translation icon opens a compact language menu. Selecting a language inserts
-  its translation directly below the original. Each message can use a different target
-  language; changing or hiding a translation leaves the original and other messages intact.
-- Translate all messages explicitly applies a chosen language to the current conversation
-  snapshot. Its control is replaced in place by Hide all translations. Per-message translation
-  and hide controls are absent in this mode and return after it is disabled. Original messages
-  stay visible. Newly sent messages are not translated automatically; a hint explains how to
-  include them by disabling and enabling the mode again. Messages already in the target
-  language are not duplicated.
-- Inline translation headings show the target language without an example label.
-- Prepared RU, EN, and FR fixture translations demonstrate the interaction. Unknown user
-  messages show an explicit unavailable state. The interface does not pretend to call a
-  translation service and does not translate the entire conversation automatically.
-- Underlined words in prepared translations open a keyboard-accessible dictionary popover
-  with RU, EN, and FR equivalents and a contextual explanation. Escape closes it and restores
-  focus. The local dictionary covers selected terms; arbitrary words and remote dictionary
-  lookup are not represented as available.
-- Existing message sending, saved notes, observer mode, and meeting-link validation remain.
+## Аналитика и общие элементы интерфейса
 
-Review: `student/room/law/room-ru` → translation icon → English or French → inline result
-→ change language or Hide translation. Repeat in `student/room/law/room-fr` with Russian.
-Use Translate all messages in the discussion heading to apply one language to all current
-messages, inspect an underlined word, then use Hide all translations to return to individual
-translation controls.
+- Темы, где студентам нужна поддержка, показаны первыми. Цвета различают низкий,
+  промежуточный и высокий результат. Отсутствующий показатель не превращается в ноль.
+- Число студентов с результатами показано отдельно от качества ответов. Метрики прижаты
+  к нижней части карточек и не зависят от длины описания.
+- Подготовка дополнительной практики обозначена плюсом и создаёт редактируемый черновик.
+  Автоматической публикации практики или оценок нет. Время находится слева, действия справа.
+- Название комнаты в таблице активности открывает соответствующую комнату. У новых
+  сообщений сохраняется дата последней реплики. Для старых записей без даты показано,
+  что она не сохранена; прочитанность сообщений не выдумывается.
+- Фильтры и верхние кнопки увеличены до 48 пикселей по высоте, подписи и текст полей —
+  до 16 пикселей. Сетки, отступы, иконки и состояния используют общие токены.
+- Языки контента обозначены флагами с доступными названиями и курсором pointer.
+  Исключения: общий переключатель интерфейса остаётся текстовым RU/EN, а языки в
+  редакторе материала — полными названиями без флагов.
+- Ссылки программы курса выделены цветом и шрифтом без лишней стрелки. Роль и имя
+  преподавателя открывают его карточку. Описание курса стало контрастнее.
+- На стартовой странице добавлено указание, что УниСреда — проект МГИМО.
 
-## Teacher analytics
+## Запуск и совместимость
 
-- Topics needing support appear before topics without identified support needs.
-- Cards expose existing theory, application, and problem-solving metrics and identify the
-  number of students with results. Missing metrics remain missing rather than becoming zero.
-- Prepare practice creates an editable draft using the existing flow; it does not publish
-  generated content or grades. Detailed evidence remains available from the card action.
+Релизы запускаются отдельно. Для релиза 2 используется образ `unisreda:release-2`,
+проект Compose `unisreda-release2` и порт 8082. Релиз 1 при этом не заменяется.
 
-Review: `teacher/analytics/all/` → Details or Prepare practice.
+Готовый Docker-комплект содержит архив образа, Compose, инструкцию и контрольную сумму.
+После распаковки в одной папке:
 
-## Consistent visual hierarchy and card layout
+```powershell
+docker load --input unisreda-release-2.tar.gz
+docker compose -p unisreda-release2 up -d --no-build
+```
 
-- Catalogue artwork is fully opaque, with titles below the image and no white title overlay.
-  Home resume and course cards use artwork across about 85% of the card background, with
-  a local gradient protecting readable foreground text. Custom images remain supported.
-  The last activity can use a different illustration from a priority assignment on the same topic.
-- Assignment descriptions sit in the card body. Icon actions sit to the right of centered
-  due-date and points facts, which have no separate fill or border in catalogue cards. The
-  assignment detail keeps bordered surface facts. Descriptions use a tinted excerpt. Revision uses an edit icon
-  with a tooltip. Weekly summary labels and icons are larger than the neutral result values.
-  Footer metadata and bottom-aligned lesson actions use shared typography and spacing tokens.
-  Home resume actions share the metadata row; tutor topic actions share the heading row.
-  Course teacher names and flags sit directly over the cover without a white metadata plate.
-  The weekly summary heading has no decorative icon on Home and uses a chart icon in the tutor,
-  matching the surrounding sections. Metric icons remain on both screens.
-  Home priority, recent, and recommended work share one responsive grid. Teacher courses and
-  lessons use up to three columns; medium screens reduce the column count before copy becomes
-  cramped. Grid minimum widths share one token. The priority card has a neutral surface.
-  Toolbar filters and creation buttons use 48 px controls with 16 px labels and input text.
-  Progress course headings and their practice icons are larger than the table equivalents while
-  retaining the same action axis. The teacher attention summary focuses on counts and actions.
-- Course progress and its next deadline are grouped at the bottom. Deadlines distinguish
-  today, tomorrow, two days away, and overdue with semantic colors and hover/focus explanations.
-  There is no permanently displayed overdue line. Submitted
-  and accepted work does not receive an action-required urgency treatment.
-- The last opened card includes the assignment deadline, lesson date, or actual last-opened
-  time as appropriate. Course context occupies the same cover position on both home cards.
-- Tutor sections and discipline captions have distinct icons. Goal dates use calendar badges;
-  topic status stays in the upper right. Answer options alternate subtle backgrounds while
-  retaining the selected state. Sidebar collapse uses an accessible icon-only control.
-- Teacher attention counts and course teacher identity use larger type. Review status is
-  highlighted; student names open their review with a student breadcrumb. Group names open
-  the same profile from both desktop rows and compact cards. Profile result tables share fixed
-  column proportions across disciplines. Results and activity use consistent semantic indicators.
-  Language flags are used in cards, profiles, course overviews, and room translation controls;
-  full language names remain available. Material editor language selectors use text labels.
-  The interface-language control uses quiet RU/EN text. Flag controls use a pointer.
-  Teacher names and role blocks open teacher details with their actual languages and courses.
-- Course program links signal navigation through accent typography without a trailing arrow.
-  Material excerpts are centered and omit a repeated file icon; material type and publication
-  state use different tones.
-- Analytics scores distinguish low, developing, and strong results. Coverage is colored and
-  explicitly described as the number of students with results, separate from answer quality.
-  Metrics align at the bottom of paired cards. Preparing practice uses a plus icon with a
-  duration-aware tooltip, with duration on the left and actions on the right. Repeated open, resume,
-  practice, and review actions use labelled icon controls; the teacher home review action,
-  toolbar creation, and consequential form submissions retain visible labels.
-- Room cards use the same upper-right message counter for both roles, with a hover/focus
-  explanation and an actual last-message bubble with a compact latest-in-chat caption. Discussion
-  topics use semibold text below the main heading. The Russian presence label is “онлайн”.
-  Analytics room names open the room. New messages save optional `lastMessageAt` timestamps;
-  the activity table shows their date and recency. Older records without a timestamp explicitly
-  say that the date was not recorded. No read/unread state is inferred.
-- The welcome page identifies the product as a MGIMO project.
+Адрес: <http://localhost:8082/>. Получателю не нужны Node.js и сборка исходников.
+Контейнер работает без root, с файловой системой только для чтения и проверкой `/healthz`.
+Подробнее о сборке из исходников — в [README](../../README.md#container-deployment).
 
-Review: `student/home/all/`, `student/assignments/all/`, `student/tutor/all/`,
-`teacher/groups/all/`, `teacher/review/all/`, and `teacher/analytics/all/`.
+## Что не изменилось и какие ограничения остались
 
-## Material translation editing and cover service placeholder
+- Реальный бэкенд не подключён; новых серверных контрактов и подтверждённой привязки
+  к backend release нет. Данные остаются локальными для адреса и порта браузера.
+- Серверные авторизация, синхронизация комнат, хранение файлов и внешние сервисы
+  генерации или перевода не подключены.
+- В редакторе обложки есть поле описания, но промпт не отправляется на сервер.
+  Пока можно выбрать и сохранить локальный вариант. Реальная генерация требует подключения сервиса.
+- Новые поля обложек необязательны: старые локальные записи продолжают работать без них.
+- Ограничения копирования действуют в прежних сценариях: активные вопросы практики
+  и редактируемые ответы студента. Чаты, заметки и формы преподавателя не ограничены ими.
+- Краткая анимация обложек отключается при предпочтении уменьшенного движения.
+- Иллюстрированные инструкции, макет и PDF содержат снимки предыдущего интерфейса;
+  их нельзя считать точным визуальным описанием релиза 2.
 
-- Translation editing is inside the material editor. Language selection, draft text, and explicit
-  approval are saved together with the material. Cancelling the parent editor discards changes.
-  Changing source text or its language clears earlier approvals; a subsequent explicit approval
-  can confirm the revised translation. Publication remains a separate teacher action.
-- Empty search results group the explanation and centered accented reset action.
-- Course and lesson cover editors include a prompt field. The visible message says that the
-  generation service is not connected and the prompt is not sent to a server. A local cover
-  option can be selected and saved by the parent form. Changing the prompt clears the sample;
-  cancellation preserves the saved cover. No remote model generation is represented as active.
+## Проверка выпущенной версии
 
-Review: `teacher/knowledge/all/` → Edit → Translations → select language → edit/approve →
-Save draft. For covers use `teacher/courses/all/` → cover editor → Create cover with AI, or a
-lesson editor. Real model generation remains deferred until backend integration.
-
-## Motion, compatibility, and delivery
-
-- Cover changes have a brief reveal transition that is disabled for reduced-motion users.
-- Existing clipboard restrictions remain limited to active question practice and editable
-  student assignment answers. Room messages, notes, and teacher forms remain unrestricted.
-- Existing MGIMO sidebar identity and navigation are retained.
-- There are no new backend endpoints or confirmed backend release dependencies. Optional
-  cover fields preserve older mock records. Current data remains local to each browser origin.
-- The runtime-only Dockerfile packages an already built `apps/web/dist`. It contains no
-  Node.js installation, dependency installation, or frontend build stage. Compose uses
-  `unisreda:release-2`; recipients can load the prepared image and start with `--no-build`.
-
-## Validation
-
-Validation covers type checking, architecture lint, RU/EN dictionaries, formatting,
-production build, the existing startup test, and headless interaction checks for covers,
-material images, room tools, translation, and analytics navigation. Both themes and narrow
-and wide layouts are included. Visual preference remains subject to interface review.
-
-The illustrated walkthroughs and exported diagram/PDF describe the previous approved
-interface. Their screenshots will be refreshed after the second variant is visually approved.
+Для интерфейса релиза 2 выполнены `pnpm verify` — типы, lint, RU/EN, форматирование
+и production-сборка — и существующий стартовый e2e. Проверены сценарии обложек,
+материалов, переводов, комнат, аналитики и переходов, обе темы и адаптивная компоновка.
+У Docker проверены загрузка образа, доступность страниц и ресурсов, перезапуск с
+сохранением браузерного черновика и запуск без root. Эти проверки не означают
+подключение или проверку реального бэкенда.

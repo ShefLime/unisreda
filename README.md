@@ -120,7 +120,7 @@ Direct dependency versions are exact, and pnpm-lock.yaml records the complete de
 
 ## Releases
 
-[Release 2 changes and review routes](docs/releases/release-2.md).
+[Release 1 → Release 2 changelog (Russian)](docs/releases/release-2.md).
 
 Release workflow in `ShefLime/unisreda`: `ivatra/release_N` → pull request into `main`.
 Release 2 is distributed separately from `ivatra/release_2`. It is not merged into `main`;
