@@ -2,7 +2,7 @@ import { PublicationActions } from './publication-actions';
 import { CollectionPanel } from '@/shared/ui';
 import { readText } from '@/shared/lib/data';
 import { useState } from 'react';
-import { MaterialEditor, MaterialTile, MaterialTranslationDialog } from '@/entities/material';
+import { MaterialEditor, MaterialTile } from '@/entities/material';
 import type { IMaterial } from '@/entities/material';
 
 import { useLocale } from '@/shared/project';
@@ -28,7 +28,6 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
   const [opened, setOpened] = useState(false);
   const [courseId, setCourseId] = useState(ctx.courseId || 'law');
   const [search, setSearch] = useState('');
-  const [translationId, setTranslationId] = useState('');
   const openNewMaterial = () => {
     setEditor(undefined);
     setCourseId(ctx.courseId || 'law');
@@ -99,11 +98,6 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
                 ctx.role === 'teacher' && (
                   <>
                     <IconButton
-                      icon="translate"
-                      label={t('translations')}
-                      onClick={() => setTranslationId(row.id)}
-                    />
-                    <IconButton
                       icon="edit"
                       label={t('edit')}
                       onClick={() => {
@@ -148,11 +142,6 @@ export const MaterialCatalog = ({ ctx }: { ctx: IPortalContext }) => {
             }
           />
         )}
-        <MaterialTranslationDialog
-          item={ctx.data.material.rows.find((row) => row.id === translationId)}
-          onSave={(row) => ctx.run(() => ctx.data.material.save(row))}
-          onClose={() => setTranslationId('')}
-        />
         <Dialog
           opened={opened}
           title={t(editor ? 'edit' : 'newMaterial')}

@@ -1,9 +1,10 @@
+import { MaterialTranslationFields } from './translation-fields';
 import type { ReactNode } from 'react';
 import { materialTranslations } from '../model/translations';
 import { useState } from 'react';
 import { createId, localText, readText } from '@/shared/lib/data';
 import { readFile } from '@/shared/lib/files';
-import { useLocale } from '@/shared/project';
+import { useLanguageOptions, useLocale } from '@/shared/project';
 import {
   Button,
   Checkbox,
@@ -34,6 +35,7 @@ export const MaterialEditor = ({
   onCancel: () => void;
 }) => {
   const { t, label, locale } = useLocale();
+  const languageOptions = useLanguageOptions();
   const [title, setTitle] = useState(initial ? readText(initial.title, locale) : '');
   const [body, setBody] = useState(
     initial ? readText(initial.body, initial.language === 'EN' ? 'en' : 'ru') : '',
@@ -51,13 +53,24 @@ export const MaterialEditor = ({
   });
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const [translations, setTranslations] = useState(initial ? materialTranslations(initial) : []);
+  const invalidateTranslations = () =>
+    setTranslations((rows) => rows.map((row) => ({ ...row, status: 'missing' })));
+  const changeBody = (value: string) => {
+    setBody(value);
+    invalidateTranslations();
+  };
+  const changeLanguage = (value: string) => {
+    setLanguage(value);
+    invalidateTranslations();
+  };
   const load = async (value: File | undefined) => {
     if (!value) return;
     try {
       const loaded = await readFile(value);
       setFile(loaded);
       if (!title) setTitle(loaded.name);
-      if (loaded.text) setBody(loaded.text);
+      if (loaded.text) changeBody(loaded.text);
     } catch {
       setError(t('fileUnsupported'));
     }
@@ -83,24 +96,14 @@ export const MaterialEditor = ({
       published: false,
       aiAllowed,
       language,
-      translations: initial
-        ? materialTranslations(initial).map((translation) => ({
-            ...translation,
-            status:
-              language === initial.language &&
-              body === readText(initial.body, initial.language === 'EN' ? 'en' : 'ru')
-                ? translation.status
-                : 'missing',
-          }))
-        : [],
+      translations: translations.filter((row) => row.language !== language),
       translationLanguage: initial?.translationLanguage ?? 'EN',
-      translationBody: initial?.translationBody ?? '',
+      translationBody:
+        translations.find((row) => row.language === (initial?.translationLanguage ?? 'EN'))?.body ??
+        '',
       translationStatus:
-        initial &&
-        language === initial.language &&
-        body === readText(initial.body, initial.language === 'EN' ? 'en' : 'ru')
-          ? initial.translationStatus
-          : 'missing',
+        translations.find((row) => row.language === (initial?.translationLanguage ?? 'EN'))
+          ?.status ?? 'missing',
       fileName: file.name,
       fileData: file.data,
     });
@@ -139,14 +142,14 @@ export const MaterialEditor = ({
       </Text>
       <TextInput label={t('title')} value={title} onChange={setTitle} required />
       <Select label={t('kind')} value={kind} onChange={setKind} options={options} />
-      <Textarea label={t('body')} value={body} onChange={setBody} />
+      <Textarea label={t('body')} value={body} onChange={changeBody} />
       <Disclosure title={t('details')}>
         <TextInput label={t('topic')} value={topic} onChange={setTopic} />
         <Select
           label={t('originalLanguage')}
           value={language}
-          onChange={setLanguage}
-          options={['RU', 'EN', 'FR', 'CN'].map((value) => ({ value, label: value }))}
+          onChange={changeLanguage}
+          options={languageOptions(['RU', 'EN', 'FR', 'CN'])}
         />
         <Checkbox
           label={t('studentAccess')}
@@ -155,6 +158,11 @@ export const MaterialEditor = ({
         />
         <Checkbox label={t('aiAccess')} checked={aiAllowed} onChange={setAiAllowed} />
       </Disclosure>
+      <MaterialTranslationFields
+        originalLanguage={language}
+        value={translations}
+        onChange={setTranslations}
+      />
       {error && (
         <Notice title={t('operationFailed')} tone="danger">
           {error}
