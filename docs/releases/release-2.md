@@ -119,14 +119,17 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
 
 ## Consistent visual hierarchy and card layout
 
-- Resource titles sit over subdued covers with a solid readable backing. Cards retain their
-  actions, metadata, custom uploads, and keyboard behavior. The last activity can use a
-  different illustration from a priority assignment about the same topic.
-- Assignment descriptions sit in the card body. Actions appear above the centered due-date
-  and points facts. Weekly summary facts are centered as well. Larger footer metadata and
-  bottom-aligned lesson actions use shared typography and spacing tokens.
+- Catalogue artwork is fully opaque, with titles below the image and no white title overlay.
+  Home resume and course cards use artwork across about 85% of the card background, with
+  a local gradient protecting readable foreground text. Custom images remain supported.
+  The last activity can use a different illustration from a priority assignment on the same topic.
+- Assignment descriptions sit in the card body. Icon actions sit to the right of centered
+  due-date and points facts, which have no separate fill or border. Revision uses an edit icon
+  with a tooltip. Weekly summary labels and icons are larger than the neutral result values.
+  Footer metadata and bottom-aligned lesson actions use shared typography and spacing tokens.
 - Course progress and its next deadline are grouped at the bottom. Deadlines distinguish
-  today, tomorrow, two days away, and overdue with text as well as semantic colors. Submitted
+  today, tomorrow, two days away, and overdue with semantic colors and hover/focus explanations.
+  There is no permanently displayed overdue line. Submitted
   and accepted work does not receive an action-required urgency treatment.
 - The last opened card includes the assignment deadline, lesson date, or actual last-opened
   time as appropriate. Course context occupies the same cover position on both home cards.
@@ -135,15 +138,22 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
   retaining the selected state. Sidebar collapse uses an accessible icon-only control.
 - Teacher attention counts and course teacher identity use larger type. Review status is
   highlighted; student names open their review with a student breadcrumb. Group names open
-  the same profile from both desktop rows and compact cards. Results and activity use
-  consistent semantic indicators. Language flags have full language names on hover/focus.
+  the same profile from both desktop rows and compact cards. Profile result tables share fixed
+  column proportions across disciplines. Results and activity use consistent semantic indicators.
+  Language flags are used in cards, profiles, course overviews, selectors, translations, and the
+  interface-language control; full language names remain available. Flag controls use a pointer.
+  Teacher names and role blocks open teacher details with their actual languages and courses.
 - Course program links signal navigation through accent typography without a trailing arrow.
   Material excerpts are centered and omit a repeated file icon; material type and publication
   state use different tones.
 - Analytics scores distinguish low, developing, and strong results. Coverage is colored and
   explicitly described as the number of students with results, separate from answer quality.
+  Metrics align at the bottom of paired cards. Preparing practice uses a plus icon with a
+  duration-aware tooltip. Repeated open, resume, practice, and review actions use labelled icon
+  controls; toolbar creation and consequential form submissions retain visible labels.
 - Room cards use the same upper-right message counter for both roles, with a hover/focus
-  explanation and an actual last-message preview. The Russian presence label is “онлайн”.
+  explanation and an actual last-message bubble without a repeated visible label. Discussion
+  topics use semibold text below the main heading. The Russian presence label is “онлайн”.
   Analytics room names open the room. New messages save optional `lastMessageAt` timestamps;
   the activity table shows their date and recency. Older records without a timestamp explicitly
   say that the date was not recorded. No read/unread state is inferred.
@@ -152,19 +162,21 @@ Review: `teacher/analytics/all/` → Details or Prepare practice.
 Review: `student/home/all/`, `student/assignments/all/`, `student/tutor/all/`,
 `teacher/groups/all/`, `teacher/review/all/`, and `teacher/analytics/all/`.
 
-## Material translation and cover prompt prototype
+## Material translation editing and cover service placeholder
 
-- Each teacher material card has a translation action for that exact material. The editor
-  retains draft and explicit approval behavior and excludes the original language.
+- Translation editing is inside the material editor. Language selection, draft text, and explicit
+  approval are saved together with the material. Cancelling the parent editor discards changes.
+  Changing source text or its language clears earlier approvals; a subsequent explicit approval
+  can confirm the revised translation. Publication remains a separate teacher action.
 - Empty search results group the explanation and centered accented reset action.
-- Course and lesson cover editors include a prompt prototype. Its visible notice explains
-  that no generation service is connected and the prompt is not sent anywhere. Show demo
-  cover creates a local illustration; Use this cover selects it, and the parent Save persists
-  it. Changing the prompt clears the sample. Cancellation preserves the saved cover.
+- Course and lesson cover editors include a prompt field. The visible message says that the
+  generation service is not connected and the prompt is not sent to a server. A local cover
+  option can be selected and saved by the parent form. Changing the prompt clears the sample;
+  cancellation preserves the saved cover. No remote model generation is represented as active.
 
-Review: `teacher/knowledge/all/` → translation action, or search for an absent term → reset.
-For covers use `teacher/courses/all/` → cover editor → Create cover with AI, or open a lesson
-editor. Real model generation remains deferred until backend integration.
+Review: `teacher/knowledge/all/` → Edit → Translations → select language → edit/approve →
+Save draft. For covers use `teacher/courses/all/` → cover editor → Create cover with AI, or a
+lesson editor. Real model generation remains deferred until backend integration.
 
 ## Motion, compatibility, and delivery
 
