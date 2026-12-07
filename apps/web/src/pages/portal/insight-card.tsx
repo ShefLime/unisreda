@@ -70,6 +70,7 @@ export const InsightCard = ({
           </Row>
         }
         stackFooter
+        actionsPlacement="spread-footer"
         footer={
           <>
             {insight.observedStudents > 0 && (
@@ -97,18 +98,20 @@ export const InsightCard = ({
           </>
         }
         actions={
-          <Row>
+          <>
+            <Row>
+              <IconButton
+                icon="plus"
+                label={t('createExtraPractice15')}
+                loading={busy}
+                onClick={onReinforce}
+              />
+              <IconButton icon="chevron" label={t('details')} onClick={() => setOpened(true)} />
+            </Row>
             <Text size="sm" tone="muted">
               15 {t('minutes')}
             </Text>
-            <IconButton
-              icon="plus"
-              label={t('createExtraPractice15')}
-              loading={busy}
-              onClick={onReinforce}
-            />
-            <IconButton icon="chevron" label={t('details')} onClick={() => setOpened(true)} />
-          </Row>
+          </>
         }
       >
         <Text>{label(`insight-${insight.reason}`)}</Text>

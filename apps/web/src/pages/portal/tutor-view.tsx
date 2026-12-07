@@ -93,6 +93,7 @@ export const TutorView = ({ ctx }: { ctx: IPortalContext }) => {
             const value = metric.total;
             return (
               <ResourceCard
+                actionsPlacement="title"
                 key={course.id + topic.id}
                 title={readText(topic.title, locale)}
                 kind={

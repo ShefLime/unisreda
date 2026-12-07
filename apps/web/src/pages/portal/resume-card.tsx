@@ -58,7 +58,6 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
     <Grid columns={assignment && showLast ? 2 : 1}>
       {assignment && (
         <ResourceCard
-          stackFooter
           visualPlacement="background"
           onOpen={() => ctx.go('assignment', assignment.id, assignment.courseId)}
           emphasis
@@ -89,7 +88,6 @@ export const ResumeCard = ({ ctx }: { ctx: IPortalContext }) => {
       )}
       {showLast && target && last && (
         <ResourceCard
-          stackFooter
           visualPlacement="background"
           onOpen={() =>
             ctx.go(

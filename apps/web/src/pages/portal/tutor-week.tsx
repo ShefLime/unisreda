@@ -26,7 +26,7 @@ export const TutorWeek = ({
   ];
   return (
     <Card>
-      <ContentSection title={t('weeklySummary')} icon="chart">
+      <ContentSection title={t('weeklySummary')}>
         <KeyFacts labelFirst items={facts} />
       </ContentSection>
     </Card>
