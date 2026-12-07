@@ -1,3 +1,4 @@
+import s from './styles.module.css';
 import { readText } from '@/shared/lib/data';
 import { useLocale } from '@/shared/project';
 import { IconButton, Card, EmptyState, Heading, Row, Stack, Toolbar } from '@/shared/ui';
@@ -13,18 +14,20 @@ export const ProgressOverview = ({ ctx }: { ctx: IPortalContext }) => {
       <Toolbar filters={ctx.filter} />
       <Stack>
         {courses.map((course) => (
-          <Card key={course.id}>
+          <Card key={course.id} className={s.progressCourseCard}>
             <Stack>
               <Row justify="between">
                 <Heading level={2} size="sm">
                   {readText(course.title, locale)}
                 </Heading>
-                <IconButton
-                  icon="play"
-                  label={`${t('startTraining')}: ${readText(course.title, locale)}`}
-                  tooltip={t('startTraining')}
-                  onClick={() => ctx.go('practice', '', course.id)}
-                />
+                <div className={s.progressHeaderAction}>
+                  <IconButton
+                    icon="practice"
+                    label={`${t('startTraining')}: ${readText(course.title, locale)}`}
+                    tooltip={t('startTraining')}
+                    onClick={() => ctx.go('practice', '', course.id)}
+                  />
+                </div>
               </Row>
               <TopicResults ctx={ctx} courseId={course.id} studentId={ctx.identity.userId} />
             </Stack>

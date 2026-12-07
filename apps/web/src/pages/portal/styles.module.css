@@ -225,3 +225,10 @@
   gap: var(--unis-space-sm);
   color: var(--unis-color-assistance);
 }
+
+.progressCourseCard {
+  container-type: inline-size;
+}
+.progressHeaderAction {
+  margin-inline-end: max(0px, calc(7cqi - var(--ui-control-size) - var(--ui-space-3)));
+}
